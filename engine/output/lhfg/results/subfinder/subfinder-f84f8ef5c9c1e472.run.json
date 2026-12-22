@@ -6,5 +6,14 @@
     "-silent",
     "-all"
   ],
-  "error": "[Errno 2] No such file or directory: 'subfinder'"
+  "status": "done",
+  "exit_code": 0,
+  "stdout": "admin.meeshosupply.com\nfarmiso.meeshosupply.com\nsupplier.meeshosupply.com\nadmin-v2.stg.meeshosupply.com\nauth.meeshosupply.com\nfarmiso-gcp.meeshosupply.com\nstatic.meeshosupply.com\nadmin-internal.meeshosupply.com\nadmin-v2.meeshosupply.com\n",
+  "stderr": "",
+  "tool": "subfinder",
+  "targets": [
+    "*.meeshosupply.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-f84f8ef5c9c1e472.txt",
+  "updated_at": "2026-12-22T00:12:16.073728"
 }

@@ -45,15 +45,11 @@ def run_tool(command, **kwargs):
                 Path(str(command[0])).name,
             ],
             cwd=ENGINE_DIR,
-            capture_output=True,
-            text=True,
             env=env,
         )
         if installer.returncode:
-            reason = (installer.stderr or installer.stdout or "").strip()
             raise FileNotFoundError(
                 f"{command[0]} is missing; automatic installation failed "
-                f"(exit {installer.returncode})"
-                + (f": {reason[-1500:]}" if reason else "")
+                f"(exit {installer.returncode}); see installer output above"
             )
         return subprocess.run(command, env=env, **kwargs)

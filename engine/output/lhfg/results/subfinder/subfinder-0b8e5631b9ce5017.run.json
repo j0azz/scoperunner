@@ -6,5 +6,14 @@
     "-silent",
     "-all"
   ],
-  "error": "[Errno 2] No such file or directory: 'subfinder'"
+  "status": "done",
+  "exit_code": 0,
+  "stdout": "mas-studio.meeshoaiservices.ai\nprd.meeshoaiservices.ai\nghost-cms.meeshoaiservices.ai\nadmin.prd.meeshoaiservices.ai\npre-prod-agent-assist.meeshoaiservices.ai\nstg.meeshoaiservices.ai\nai-agent-assist-bfsi.stg.meeshoaiservices.ai\nbfsi.int.meeshoaiservices.ai\njanus-bfsi.int.meeshoaiservices.ai\njanus-bfsi.stg.meeshoaiservices.ai\nimages.meeshoaiservices.ai\nwww.meeshoaiservices.ai\nwww.chat-internal.meeshoaiservices.ai\nagent-assist.meeshoaiservices.ai\nbfsi.prd.meeshoaiservices.ai\nbfsi.stg.meeshoaiservices.ai\ndoota-ext-bfsi.stg.meeshoaiservices.ai\nint.meeshoaiservices.ai\nai-agent-assist-bfsi.int.meeshoaiservices.ai\nwww.agent-assist.meeshoaiservices.ai\nadmin.int.meeshoaiservices.ai\nchat-internal.meeshoaiservices.ai\ndoota-ext-bfsi.int.meeshoaiservices.ai\nint-agent-assist.meeshoaiservices.ai\n",
+  "stderr": "",
+  "tool": "subfinder",
+  "targets": [
+    "*.meeshoaiservices.ai"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-0b8e5631b9ce5017.txt",
+  "updated_at": "2026-12-22T00:10:57.921254"
 }

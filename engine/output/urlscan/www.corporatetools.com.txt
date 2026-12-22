@@ -1,4 +1,234 @@
 {
-  "status": 429,
-  "message": "Rate limit for 'search' exceeded. Limit is 100 per hour. Reset in 2566 seconds. Note that you are currently using the API as an anonymous user. To use the API with your user or team quotas, please set the Api-Key HTTP header."
+  "results": [
+    {
+      "canonical": {
+        "task": {
+          "url": "corporatetools.com"
+        },
+        "page": {
+          "url": "corporatetools.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "automatic",
+        "domain": "corporatetools.com",
+        "apexDomain": "corporatetools.com",
+        "time": "2026-12-09T14:35:22.419Z",
+        "source": "certstream-suspicious",
+        "uuid": "01a25b3a-dccb-774f-af05-a30b32003a36",
+        "url": "https://corporatetools.com/"
+      },
+      "stats": {
+        "uniqIPs": 11,
+        "uniqCountries": 4,
+        "dataLength": 3984293,
+        "encodedDataLength": 2219012,
+        "requests": 36
+      },
+      "page": {
+        "country": "US",
+        "server": "cloudflare",
+        "redirected": "parent-domain",
+        "ip": "2606:4700::6812:c5b",
+        "apexDomainAgeDays": 4080,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Corporate Tools - Identity Management Software",
+        "url": "https://www.corporatetools.com/",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 44,
+        "domainAgeDays": 3470,
+        "tlsValidFrom": "2026-10-25T21:15:58.000Z",
+        "domain": "www.corporatetools.com",
+        "apexDomain": "corporatetools.com",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a25b3a-dccb-774f-af05-a30b32003a36",
+      "_score": null,
+      "sort": [
+        1796826922419,
+        "01a25b3a-dccb-774f-af05-a30b32003a36"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a25b3a-dccb-774f-af05-a30b32003a36/",
+      "screenshot": "https://urlscan.io/screenshots/01a25b3a-dccb-774f-af05-a30b32003a36.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "corporatetools.com"
+        },
+        "page": {
+          "url": "corporatetools.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "www.corporatetools.com",
+        "apexDomain": "corporatetools.com",
+        "time": "2026-12-03T08:21:30.517Z",
+        "uuid": "01a23afe-48f5-722a-a661-71921b0befd8",
+        "url": "https://www.corporatetools.com/"
+      },
+      "stats": {
+        "uniqIPs": 9,
+        "uniqCountries": 2,
+        "dataLength": 3979255,
+        "encodedDataLength": 2217234,
+        "requests": 35
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "104.18.13.91",
+        "apexDomainAgeDays": 4074,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Corporate Tools - Identity Management Software",
+        "url": "https://www.corporatetools.com/",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 38,
+        "domainAgeDays": 3464,
+        "tlsValidFrom": "2026-10-25T21:15:58.000Z",
+        "domain": "www.corporatetools.com",
+        "apexDomain": "corporatetools.com",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a23afe-48f5-722a-a661-71921b0befd8",
+      "_score": null,
+      "sort": [
+        1796286090517,
+        "01a23afe-48f5-722a-a661-71921b0befd8"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a23afe-48f5-722a-a661-71921b0befd8/",
+      "screenshot": "https://urlscan.io/screenshots/01a23afe-48f5-722a-a661-71921b0befd8.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "corporatetools.com"
+        },
+        "page": {
+          "url": "corporatetools.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "corporatetools.com",
+        "apexDomain": "corporatetools.com",
+        "time": "2026-12-02T08:23:05.784Z",
+        "uuid": "01a235d9-7753-77ef-82d6-3ecdddc5ddc0",
+        "url": "http://corporatetools.com/",
+        "tags": [
+          "tranco_l76g4"
+        ]
+      },
+      "stats": {
+        "uniqIPs": 10,
+        "uniqCountries": 3,
+        "dataLength": 3968341,
+        "encodedDataLength": 2215434,
+        "requests": 35
+      },
+      "page": {
+        "country": "US",
+        "server": "cloudflare",
+        "redirected": "parent-domain",
+        "ip": "2606:4700::6812:c5b",
+        "apexDomainAgeDays": 4073,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Corporate Tools - Identity Management Software",
+        "url": "https://www.corporatetools.com/",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 37,
+        "domainAgeDays": 3463,
+        "tlsValidFrom": "2026-10-25T21:15:58.000Z",
+        "domain": "www.corporatetools.com",
+        "apexDomain": "corporatetools.com",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a235d9-7753-77ef-82d6-3ecdddc5ddc0",
+      "_score": null,
+      "sort": [
+        1796199785784,
+        "01a235d9-7753-77ef-82d6-3ecdddc5ddc0"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a235d9-7753-77ef-82d6-3ecdddc5ddc0/",
+      "screenshot": "https://urlscan.io/screenshots/01a235d9-7753-77ef-82d6-3ecdddc5ddc0.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "corporatetools.com"
+        },
+        "page": {
+          "url": "corporatetools.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "automatic",
+        "domain": "www.corporatetools.com",
+        "apexDomain": "corporatetools.com",
+        "time": "2026-11-24T16:13:54.430Z",
+        "source": "certstream-suspicious",
+        "uuid": "01a20e54-7e04-77ec-9185-8e30f549761c",
+        "url": "https://www.corporatetools.com/"
+      },
+      "stats": {
+        "uniqIPs": 9,
+        "uniqCountries": 3,
+        "dataLength": 3685952,
+        "encodedDataLength": 1932559,
+        "requests": 33
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "104.18.12.91",
+        "apexDomainAgeDays": 4065,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Corporate Tools - Identity Management Software",
+        "url": "https://www.corporatetools.com/",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 29,
+        "domainAgeDays": 3456,
+        "tlsValidFrom": "2026-10-25T21:15:58.000Z",
+        "domain": "www.corporatetools.com",
+        "apexDomain": "corporatetools.com",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a20e54-7e04-77ec-9185-8e30f549761c",
+      "_score": null,
+      "sort": [
+        1795536834430,
+        "01a20e54-7e04-77ec-9185-8e30f549761c"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a20e54-7e04-77ec-9185-8e30f549761c/",
+      "screenshot": "https://urlscan.io/screenshots/01a20e54-7e04-77ec-9185-8e30f549761c.png"
+    }
+  ],
+  "total": 4,
+  "took": 235,
+  "has_more": false,
+  "search_date_limit_days": 30
 }

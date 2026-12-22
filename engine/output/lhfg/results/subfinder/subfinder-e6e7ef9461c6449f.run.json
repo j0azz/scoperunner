@@ -6,5 +6,11 @@
     "-silent",
     "-all"
   ],
-  "error": "[Errno 2] No such file or directory: 'subfinder'"
+  "status": "running",
+  "tool": "subfinder",
+  "targets": [
+    "*.cp.dyson.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-e6e7ef9461c6449f.txt",
+  "started_at": "2026-12-22T00:24:24.543623"
 }

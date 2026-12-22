@@ -15,28 +15,28 @@
   },
   "tools": {
     "subfinder": {
-      "status": "failed",
-      "target": "*.mlstatic.com",
-      "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/subfinder/_.mlstatic.com.txt",
-      "duration_seconds": 0.23
+      "status": "done",
+      "target": "*.corporatetools.com",
+      "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/subfinder/_.corporatetools.com.txt",
+      "duration_seconds": 32.15
     },
     "amass_passive": {
-      "status": "failed",
-      "target": "*.mlstatic.com",
-      "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/amass_passive/_.mlstatic.com.txt",
-      "duration_seconds": 0.181
+      "status": "done",
+      "target": "*.onlineaccount.net",
+      "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/amass_passive/_.onlineaccount.net.txt",
+      "duration_seconds": 511.238
     },
     "crtsh": {
       "status": "done",
-      "target": "*.kangu.tech",
-      "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/crtsh/_.kangu.tech.txt",
-      "duration_seconds": 7.246
+      "target": "*.onlineaccount.net",
+      "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/crtsh/_.onlineaccount.net.txt",
+      "duration_seconds": 6.713
     },
     "certspotter": {
       "status": "done",
-      "target": "*.kangu.tech",
-      "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.kangu.tech.txt",
-      "duration_seconds": 0.619
+      "target": "*.onlineaccount.net",
+      "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.onlineaccount.net.txt",
+      "duration_seconds": 0.916
     },
     "theharvester": {
       "mode": "passive",
@@ -50,9 +50,9 @@
     },
     "urlscan": {
       "status": "done",
-      "target": "api.mercadolibre.com",
-      "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/urlscan/api.mercadolibre.com.txt",
-      "duration_seconds": 0.73
+      "target": "www.corporatetools.com",
+      "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/urlscan/www.corporatetools.com.txt",
+      "duration_seconds": 1.313
     },
     "dns_records": {
       "mode": "active",
@@ -95,5 +95,5 @@
       "status": "skipped: active mode disabled"
     }
   },
-  "updated_at": "2026-12-21T22:16:10.057346"
+  "updated_at": "2026-12-21T23:27:45.892539"
 }

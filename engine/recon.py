@@ -49,6 +49,7 @@ WORDLIST = str(next(
 NMAP_TIMEOUT = 600
 PLATFORM_HOSTS = ("hackerone.com", "bugcrowd.com")
 last_parse_summary: dict = {}
+active_execution: dict = {}
 
 # ─── State ────────────────────────────────────────────────────────────────────
 
@@ -58,6 +59,8 @@ targets: list[dict] = []
 completed: list[str] = []  # log of "tool/target" entries
 STATUS_DIR = OUTPUT_DIR / ".status"
 CHECKPOINT_FILE = STATUS_DIR / "recon.checkpoint.json"
+EXECUTIONS_FILE = STATUS_DIR / "recon.commands.jsonl"
+CURRENT_COMMAND_FILE = STATUS_DIR / "recon.current_command.json"
 
 
 def load_checkpoint():
@@ -300,17 +303,54 @@ def out_path(tool: str, target: str) -> Path:
     return d / f"{sanitize(target)}.txt"
 
 
+def _record_command(cmd, status, started_at, **details):
+    EXECUTIONS_FILE.parent.mkdir(parents=True, exist_ok=True)
+    record = {
+        "procedure": active_execution.get("tool", "recon"),
+        "status": status,
+        "targets": [active_execution.get("target", "")],
+        "command": [str(part) for part in cmd],
+        "started_at": started_at,
+        "timestamp": datetime.datetime.now().isoformat(),
+        **details,
+    }
+    with EXECUTIONS_FILE.open("a", encoding="utf-8") as output:
+        output.write(json.dumps(record, ensure_ascii=False) + "\n")
+
+
 def run(cmd: list[str], timeout: int = 300, **kwargs) -> str:
+    started_at = datetime.datetime.now().isoformat()
+    CURRENT_COMMAND_FILE.parent.mkdir(parents=True, exist_ok=True)
+    current = {
+        "procedure": active_execution.get("tool", "recon"),
+        "status": "running",
+        "targets": [active_execution.get("target", "")],
+        "command": [str(part) for part in cmd],
+        "started_at": started_at,
+        "timestamp": started_at,
+    }
+    temporary = CURRENT_COMMAND_FILE.with_suffix(".tmp")
+    temporary.write_text(json.dumps(current, ensure_ascii=False), encoding="utf-8")
+    temporary.replace(CURRENT_COMMAND_FILE)
     try:
         r = run_tool(
             cmd, capture_output=True, text=True, timeout=timeout, **kwargs)
+        _record_command(
+            cmd, "done" if r.returncode == 0 else "failed", started_at,
+            exit_code=r.returncode,
+        )
         return (r.stdout + "\n" + r.stderr).strip()
-    except subprocess.TimeoutExpired:
+    except subprocess.TimeoutExpired as error:
+        _record_command(cmd, "failed", started_at, error=f"timeout after {timeout}s")
         return f"[TIMEOUT after {timeout}s]"
     except FileNotFoundError as error:
+        _record_command(cmd, "failed", started_at, error=str(error))
         return f"[ERROR: {error}]"
     except Exception as e:
+        _record_command(cmd, "failed", started_at, error=str(e))
         return f"[ERROR: {e}]"
+    finally:
+        CURRENT_COMMAND_FILE.unlink(missing_ok=True)
 
 
 def write_output(tool: str, target: str, content: str):
@@ -560,6 +600,7 @@ def _compatible_tools(target: dict, requested: list[str]) -> list[str]:
 
 
 def _exec_tool(tool_name: str, t: dict):
+    global active_execution
     tool_fn, _ = TOOLS[tool_name]
     key = checkpoint_key(tool_name, t["raw"])
     checkpoint = load_checkpoint()
@@ -588,6 +629,7 @@ def _exec_tool(tool_name: str, t: dict):
     set_status(f"{tool_name}: running {t['raw']}")
     print(f"  → {tool_name}/{t['raw']} ...", end=" ", flush=True)
     start = time.time()
+    active_execution = {"tool": tool_name, "target": t["raw"]}
     try:
         tool_fn(t)
         output_text = output.read_text(encoding="utf-8", errors="replace")
@@ -626,6 +668,8 @@ def _exec_tool(tool_name: str, t: dict):
         }
         save_checkpoint(checkpoint)
         set_subtask(tool_name, "failed", str(e))
+    finally:
+        active_execution = {}
     print(f"({time.time() - start:.1f}s)")
 
 

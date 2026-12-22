@@ -101,6 +101,11 @@ msg_color = 0
 detail_subtask: str | None = None
 results_view = False
 results_view_lines: list[str] = []
+results_view_levels: list[list[str]] = []
+results_view_level = 0
+results_view_scroll = 0
+results_view_horizontal = 0
+waiting_prompts: dict[str, str] = {}
 asset_readiness_cache: tuple[tuple, bool, str] | None = None
 
 SUBTASKS = {
@@ -215,6 +220,7 @@ def save_workflow() -> None:
                 "session": state.get("tmux_session"),
                 "exit_code": state.get("exit_code"),
                 "log_file": state.get("log_file"),
+                "command": state.get("command"),
                 "started_at": (state["started_at"].isoformat()
                                if state.get("started_at") else None),
                 "finished_at": (state["finished_at"].isoformat()
@@ -234,7 +240,7 @@ def _cleanup() -> None:
     for state in stage_state.values():
         if state.get("tmux_session"):
             sessions.add(state["tmux_session"])
-        if state.get("status") in ("running", "idle"):
+        if state.get("status") in ("running", "idle", "waiting"):
             state.update({"status": "queued",
                           "current_task": "interrupted; resumable"})
     for state in subtask_sessions.values():
@@ -265,6 +271,7 @@ def init_state() -> None:
             "tmux_session": None,
             "exit_code": None,
             "log_file": None,
+            "command": None,
             "current_task": "-",
             "started_at": None,
             "finished_at": None,
@@ -325,6 +332,7 @@ def restore_workflow(resume: bool) -> bool:
         )
         state["exit_code"] = prior.get("exit_code")
         state["log_file"] = prior.get("log_file")
+        state["command"] = prior.get("command")
         state["started_at"] = None
         state["finished_at"] = None
         state["tmux_session"] = None
@@ -428,6 +436,71 @@ def capture_pane(session: str) -> list[str]:
     while lines and not lines[-1].strip():
         lines.pop()
     return lines[-100:] if lines else ["(empty)"]
+
+
+WAITING_PROMPT_PATTERNS = (
+    re.compile(r"\bpassword(?: for [^:]+)?\s*:\s*(?:.*)?$", re.I),
+    re.compile(r"\bpassphrase\s*:\s*(?:.*)?$", re.I),
+    re.compile(r"\b(?:api\s*key|token|username|user name)\s*:\s*(?:.*)?$", re.I),
+    re.compile(
+        r"\b(?:enter|please enter|input|provide|type|choose|select|confirm|"
+        r"continue|proceed|press)\b.*(?:[:?]|\bto continue)\s*(?:\[[^\]]+\])?$",
+        re.I,
+    ),
+    re.compile(r"\b(?:choice|option|response|value)\b.*[:?>]\s*$", re.I),
+    re.compile(r"\b(?:continue|proceed|are you sure)\?\s*(?:\[[^\]]+\])?$", re.I),
+    re.compile(r".+\?\s*(?:\[[^\]]+\])?$"),
+    re.compile(r"\[(?:y/n|y/N|Y/n|Y/N)\]\s*$"),
+)
+
+
+def detect_waiting_prompt(lines: list[str]) -> str | None:
+    for line in reversed(lines):
+        text = re.sub(r"\x1b\[[0-?]*[ -/]*[@-~]", "", line).strip()
+        if not text:
+            continue
+        if any(pattern.search(text) for pattern in WAITING_PROMPT_PATTERNS):
+            return text[:180]
+        return None
+    return None
+
+
+def waiting_session_for_tab(tab: int) -> tuple[str, str] | None:
+    if not 1 <= tab <= len(STAGES):
+        return None
+    stage = STAGES[tab - 1]["name"]
+    state = stage_state.get(stage, {})
+    session = state.get("tmux_session")
+    if state.get("status") == "waiting" and session:
+        return session, state.get("current_task", "waiting for input")
+    for key, subtask in subtask_sessions.items():
+        if (key.startswith(f"{stage}/") and subtask.get("status") == "waiting"
+                and subtask.get("session")):
+            return subtask["session"], subtask.get("task", "waiting for input")
+    return None
+
+
+def restore_stage_after_subtask_wait(stage: str, finished_key: str,
+                                    subtask: dict) -> None:
+    if any(
+        key != finished_key and key.startswith(f"{stage}/")
+        and state.get("status") == "waiting"
+        for key, state in subtask_sessions.items()
+    ):
+        return
+    stage_state[stage]["status"] = subtask.get("parent_status", "done")
+    stage_state[stage]["current_task"] = subtask.get(
+        "parent_task", stage_state[stage]["current_task"])
+
+
+def send_waiting_input(session: str, text: str) -> None:
+    if text:
+        result = _run(["tmux", "send-keys", "-t", session, "-l", text])
+        if result.returncode:
+            raise RuntimeError(result.stderr.strip() or "Could not send stage input")
+    result = _run(["tmux", "send-keys", "-t", session, "Enter"])
+    if result.returncode:
+        raise RuntimeError(result.stderr.strip() or "Could not submit stage input")
 
 
 def load_json(path: Path, default):
@@ -728,7 +801,7 @@ def dependency_wait_reason(names: list[str]) -> str:
 
 def spawn_stage(name: str) -> bool:
     state = stage_state[name]
-    if state["status"] in ("running", "idle"):
+    if state["status"] in ("running", "idle", "waiting"):
         return False
 
     info = next(stage for stage in STAGES if stage["name"] == name)
@@ -764,9 +837,9 @@ def spawn_stage(name: str) -> bool:
 
     command = _stage_command(name, scope_file, log_file)
     state["log_file"] = str(log_file)
+    state["command"] = command
     wrapper = (
         f"cd {shlex.quote(str(ROOT))}; "
-        f"export PATH={shlex.quote(str(Path(python).parent))}:$PATH; "
         f"export BOUNTYFLOW_RUN_ID={shlex.quote(run_id)} "
         f"BOUNTYFLOW_RESUME={'1' if resume_mode else '0'}; "
         f"set -o pipefail; {command}; rc=$?; "
@@ -825,7 +898,7 @@ def spawn_subtask(stage: str, subtask: str) -> tuple[bool, str]:
         return False, f"Unknown or non-isolated subtask: {stage}/{subtask}"
     if stage == "discovery":
         return False, "radar.py runs as one continuous process; platform subtasks are not isolated"
-    if stage_state[stage]["status"] == "running":
+    if stage_state[stage]["status"] in ("running", "waiting"):
         return False, f"{stage} is already running; stop it before starting an isolated subtask"
     dependencies = next(item["deps"] for item in STAGES if item["name"] == stage)
     pending = [dep for dep in dependencies if not dependency_ready(dep)]
@@ -887,6 +960,9 @@ def spawn_subtask(stage: str, subtask: str) -> tuple[bool, str]:
     subtask_sessions[key] = {
         "status": "running",
         "task": "starting",
+        "command": command,
+        "parent_status": stage_state[stage]["status"],
+        "parent_task": stage_state[stage]["current_task"],
         "session": session,
         "exit_code": None,
         "exit_file": str(exit_file),
@@ -899,7 +975,7 @@ def spawn_subtask(stage: str, subtask: str) -> tuple[bool, str]:
 
 def kill_stage(name: str) -> bool:
     state = stage_state[name]
-    if state["status"] not in ("running", "idle", "queued"):
+    if state["status"] not in ("running", "idle", "waiting", "queued"):
         return False
 
     session = state["tmux_session"]
@@ -921,7 +997,7 @@ def update_statuses() -> None:
 
     subtask_changed = False
     for key, state in subtask_sessions.items():
-        if state.get("status") != "running":
+        if state.get("status") not in ("running", "waiting"):
             continue
         session = state.get("session")
         dead, _ = tmux_pane_state(session) if session else (True, None)
@@ -933,6 +1009,8 @@ def update_statuses() -> None:
             except (OSError, ValueError):
                 pass
         if dead or not tmux_session_exists(session):
+            if session:
+                waiting_prompts.pop(session, None)
             status = "done" if exit_code == 0 else "failed"
             state.update({
                 "status": status,
@@ -943,15 +1021,39 @@ def update_statuses() -> None:
             })
             stage, subtask = key.split("/", 1)
             save_subtask(stage, subtask, status, state["task"])
+            restore_stage_after_subtask_wait(stage, key, state)
             subtask_changed = True
         else:
+            prompt = detect_waiting_prompt(capture_pane(session))
+            if prompt:
+                waiting_prompts[session] = prompt
+                state.update({
+                    "status": "waiting",
+                    "task": f"waiting for input: {prompt}",
+                })
+                stage, subtask = key.split("/", 1)
+                stage_state[stage].update({
+                    "status": "waiting",
+                    "current_task": f"{subtask} waiting for input: {prompt}",
+                })
+                save_subtask(stage, subtask, "waiting", state["task"])
+                subtask_changed = True
+                continue
+            waiting_prompts.pop(session, None)
+            if state.get("status") == "waiting":
+                state["status"] = "running"
+                state["task"] = "resuming after input"
             stage, subtask = key.split("/", 1)
+            restore_stage_after_subtask_wait(stage, key, state)
+            if state.get("task") == "resuming after input":
+                save_subtask(stage, subtask, "running", state["task"])
             progress = load_subtasks(stage).get(subtask, {})
             if progress:
                 state["task"] = progress.get("task", state.get("task", "running"))
                 subtask_changed = True
 
     for name, state in stage_state.items():
+        prior_status = state["status"]
         status_file_task = read_status(name)
         if name == "discovery" and state["status"] in ("running", "idle"):
             if status_file_task.startswith("idle:"):
@@ -961,12 +1063,19 @@ def update_statuses() -> None:
                 state["status"] = "running"
                 state["current_task"] = status_file_task.partition(":")[2].strip()
         elif (status_file_task and status_file_task not in ("-", "starting")
-              and state["status"] == "running"):
+              and state["status"] in ("running", "waiting")):
             state["current_task"] = status_file_task
 
-        if state["status"] not in ("running", "idle"):
+        if state["status"] not in ("running", "idle", "waiting"):
             continue
         session = state["tmux_session"]
+        if (state["status"] == "waiting" and not session
+                and any(
+                    key.startswith(f"{name}/")
+                    and subtask.get("status") == "waiting"
+                    for key, subtask in subtask_sessions.items()
+                )):
+            continue
         dead, _ = tmux_pane_state(session) if session else (False, None)
         exit_file = STATUS_DIR / f"{name}.exit"
         exit_code = None
@@ -977,6 +1086,8 @@ def update_statuses() -> None:
                 pass
 
         if dead or not session or not tmux_session_exists(session):
+            if session:
+                waiting_prompts.pop(session, None)
             state["exit_code"] = exit_code
             state["finished_at"] = datetime.now()
             if exit_code == 0:
@@ -993,8 +1104,20 @@ def update_statuses() -> None:
 
         else:
             task = read_status(name)
-            if name != "discovery" and task and task != "-":
+            prompt = detect_waiting_prompt(capture_pane(session))
+            if prompt:
+                waiting_prompts[session] = prompt
+                state["status"] = "waiting"
+                state["current_task"] = f"waiting for input: {prompt}"
+            else:
+                waiting_prompts.pop(session, None)
+                if state["status"] == "waiting":
+                    state["status"] = "running"
+            if (state["status"] == "running" and name != "discovery"
+                    and task and task != "-"):
                 state["current_task"] = task
+            if state["status"] != prior_status:
+                save_workflow()
 
     for stage in STAGES:
         name = stage["name"]
@@ -1234,9 +1357,225 @@ def collect_tab_results(tab: int) -> list[str]:
     return lines + ["No results available."]
 
 
+def _read_jsonl(path: Path) -> list[dict]:
+    records = []
+    try:
+        with path.open(encoding="utf-8") as source:
+            for line in source:
+                try:
+                    value = json.loads(line)
+                except json.JSONDecodeError:
+                    continue
+                if isinstance(value, dict):
+                    records.append(value)
+    except OSError:
+        return []
+    return records
+
+
+def _execution_records(stage: str) -> list[dict]:
+    records = []
+    if stage == "discovery":
+        for platform in ("hackerone", "bugcrowd"):
+            inventory = load_json(ASSET_DIR / f"{platform}_assets.json", {})
+            programs = inventory.get("programs", {}) if isinstance(inventory, dict) else {}
+            if not isinstance(programs, dict):
+                continue
+            for slug, record in programs.items():
+                if not isinstance(record, dict):
+                    continue
+                url = record.get("asset_source")
+                records.append({
+                    "procedure": f"{platform}/{slug} asset CSV fetch",
+                    "status": record.get("status", "unknown"),
+                    "targets": [slug],
+                    "command": f"GET {url}" if url else None,
+                    "detail": f"{record.get('asset_count', 0)} in-scope assets",
+                    "timestamp": record.get("updated_at", ""),
+                })
+        return records
+
+    if stage == "recon":
+        records = _read_jsonl(STATUS_DIR / "recon.commands.jsonl")
+        current = load_json(STATUS_DIR / "recon.current_command.json", None)
+        if isinstance(current, dict):
+            records.append(current)
+    elif stage == "lhfg":
+        roots = [OUTPUT_DIR / "lhfg" / "results"]
+        for root in roots:
+            if root.exists():
+                for path in root.rglob("*.run.json"):
+                    value = load_json(path, {})
+                    if isinstance(value, dict):
+                        value.setdefault("procedure", value.get("tool", path.parent.name))
+                        value.setdefault("detail", path.name)
+                        value.setdefault("status", (
+                            "done" if value.get("exit_code") == 0 else "failed"
+                        ))
+                        records.append(value)
+    elif stage == "vulnassess":
+        date_dirs = sorted(
+            (path for path in REPORT_DIR.iterdir()
+             if path.is_dir() and path.name[:8].isdigit()),
+            key=lambda path: path.stat().st_mtime,
+        ) if REPORT_DIR.exists() else []
+        if date_dirs:
+            root = date_dirs[-1] / "vulnassess" / "results"
+            if root.exists():
+                for path in root.rglob("*.run.json"):
+                    value = load_json(path, {})
+                    if isinstance(value, dict):
+                        value.setdefault("procedure", value.get("tool", path.parent.name))
+                        value.setdefault("detail", path.name)
+                        value.setdefault("status", (
+                            "done" if value.get("exit_code") == 0 else "failed"
+                        ))
+                        records.append(value)
+    elif stage == "codesec":
+        root = REPORT_DIR / "codesec"
+        if root.exists():
+            for path in root.rglob("*.json"):
+                value = load_json(path, {})
+                if not isinstance(value, dict):
+                    continue
+                if "command" not in value and value.get("runner"):
+                    value["command"] = [
+                        sys.executable, value["runner"],
+                        value.get("source", ""), value.get("report", ""),
+                    ]
+                if value.get("command"):
+                    value.setdefault(
+                        "procedure",
+                        f"{value.get('program', path.parent.name)}/"
+                        f"{value.get('language', path.stem)}",
+                    )
+                    value.setdefault("detail", path.name)
+                    value.setdefault("status", (
+                        "done" if value.get("exit_code") == 0 else "failed"
+                    ))
+                    records.append(value)
+
+    for key, subtask in subtask_sessions.items():
+        if key.startswith(f"{stage}/") and subtask.get("command"):
+            records.append({
+                "procedure": key,
+                "status": subtask.get("status", "unknown"),
+                "targets": [],
+                "command": subtask["command"],
+                "detail": subtask.get("task", ""),
+                "timestamp": subtask.get("started_at", ""),
+            })
+
+    state = stage_state.get(stage, {})
+    stage_command = state.get("command")
+    if stage_command and not any(item.get("command") == stage_command for item in records):
+        records.append({
+            "procedure": f"{stage} stage process",
+            "status": state.get("status", "unknown"),
+            "targets": [],
+            "command": stage_command,
+            "detail": state.get("current_task", ""),
+            "timestamp": "",
+        })
+    return records
+
+
+def collect_tab_result_levels(tab: int) -> list[list[str]]:
+    summary = collect_tab_results(tab)
+    if tab == 0:
+        stages = [stage["name"] for stage in STAGES]
+        records = [
+            record
+            for name in stages
+            for record in _execution_records(name)
+        ]
+    elif tab == len(STAGES) + 1:
+        records = []
+        for entry in load_insights():
+            if isinstance(entry, dict):
+                records.append({
+                    "procedure": entry.get("type", "insight"),
+                    "status": "recorded",
+                    "targets": [entry.get("source_target", "")],
+                    "command": entry.get("command"),
+                    "detail": entry.get("message", ""),
+                })
+        for entry in pending_approvals():
+            if isinstance(entry, dict):
+                records.append({
+                    "procedure": entry.get("tool", "approval"),
+                    "status": entry.get("status", "pending"),
+                    "targets": [entry.get("target", "")],
+                    "command": entry.get("command"),
+                    "detail": entry.get("id", ""),
+                })
+    elif 1 <= tab <= len(STAGES):
+        stage = STAGES[tab - 1]["name"]
+        records = _execution_records(stage)
+    else:
+        records = []
+
+    if not records:
+        return [
+            summary,
+            ["Procedures", "No execution records available."],
+            ["Executions", "No execution records available."],
+            ["Exact commands / requests", "No command was recorded for this tab yet."],
+        ]
+
+    records.sort(key=lambda item: str(
+        item.get("timestamp") or item.get("updated_at")
+        or item.get("started_at") or ""
+    ))
+    by_procedure: dict[str, list[dict]] = {}
+    for record in records:
+        procedure = str(record.get("procedure") or record.get("tool") or "procedure")
+        by_procedure.setdefault(procedure, []).append(record)
+
+    procedures = ["Procedures"]
+    for procedure, entries in sorted(by_procedure.items()):
+        latest = entries[-1]
+        procedures.append(
+            f"{procedure}: {len(entries)} execution(s); "
+            f"latest status={latest.get('status', 'unknown')}"
+        )
+
+    executions = ["Executions"]
+    for index, record in enumerate(records, 1):
+        targets = record.get("targets", [])
+        target_text = ", ".join(str(item) for item in targets if item) or "n/a"
+        detail = record.get("detail", "")
+        executions.append(
+            f"{index}. {record.get('procedure', record.get('tool', 'procedure'))} | "
+            f"{record.get('status', 'unknown')} | targets: {target_text}"
+            + (f" | {detail}" if detail else "")
+        )
+
+    commands = ["Exact commands / requests"]
+    for index, record in enumerate(records, 1):
+        command = record.get("command")
+        if isinstance(command, (list, tuple)):
+            command_text = shlex.join([str(part) for part in command])
+        elif command:
+            command_text = str(command)
+        else:
+            command_text = "(not recorded for this execution)"
+        target_text = ", ".join(
+            str(item) for item in record.get("targets", []) if item
+        ) or "n/a"
+        commands.append(
+            f"{index}. {record.get('procedure', record.get('tool', 'procedure'))} "
+            f"[{record.get('status', 'unknown')}; target={target_text}]"
+        )
+        commands.append(f"   {command_text}")
+
+    return [summary, procedures, executions, commands]
+
+
 def handle_command(command: str) -> tuple[str, int] | None:
     global current_tab, recon_mode, detail_subtask
-    global results_view, results_view_lines
+    global results_view, results_view_lines, results_view_levels
+    global results_view_level, results_view_scroll, results_view_horizontal
     parts = shlex.split(command)
     if not parts:
         return None
@@ -1244,7 +1583,18 @@ def handle_command(command: str) -> tuple[str, int] | None:
 
     if action in ("r", "results"):
         results_view = not results_view
-        results_view_lines = collect_tab_results(current_tab) if results_view else []
+        if results_view:
+            results_view_levels = collect_tab_result_levels(current_tab)
+            results_view_level = 0
+            results_view_scroll = 0
+            results_view_horizontal = 0
+            results_view_lines = results_view_levels[results_view_level]
+        else:
+            results_view_levels = []
+            results_view_level = 0
+            results_view_scroll = 0
+            results_view_horizontal = 0
+            results_view_lines = []
         return (
             "Showing current-tab results" if results_view else "Results view closed",
             curses.color_pair(3),
@@ -1252,6 +1602,8 @@ def handle_command(command: str) -> tuple[str, int] | None:
     if results_view:
         results_view = False
         results_view_lines = []
+        results_view_levels = []
+        results_view_level = results_view_scroll = 0
 
     if action in ("quit", "exit", "q"):
         raise KeyboardInterrupt
@@ -1278,7 +1630,7 @@ def handle_command(command: str) -> tuple[str, int] | None:
             if name not in stage_state:
                 return f"Unknown stage: {name}", curses.color_pair(4)
             state = stage_state[name]
-            if state["status"] in ("running", "idle"):
+            if state["status"] in ("running", "idle", "waiting"):
                 return f"{name} is already running", curses.color_pair(4)
             info = next(stage for stage in STAGES if stage["name"] == name)
             pending = [dep for dep in info["deps"]
@@ -1332,7 +1684,7 @@ def handle_command(command: str) -> tuple[str, int] | None:
             return f"Unknown stage: {name}", curses.color_pair(4)
         state = stage_state[name]
         session = state.get("tmux_session")
-        if state["status"] not in ("running", "idle") or not session or not tmux_session_exists(session):
+        if state["status"] not in ("running", "idle", "waiting") or not session or not tmux_session_exists(session):
             return f"No active session for {name}", curses.color_pair(4)
         text = " ".join(parts[2:])
         subprocess.run(["tmux", "send-keys", "-t", session, "-l", text])
@@ -1566,6 +1918,14 @@ def render_tab_bar(stdscr, row: int, width: int) -> int:
     return current_row + 1
 
 
+def current_input_display() -> str:
+    waiting = waiting_session_for_tab(current_tab)
+    if (waiting and re.search(
+            r"password|passphrase|api\s*key|token", waiting[1], re.I)):
+        return "*" * len(input_buf)
+    return input_buf
+
+
 def safe_addstr(stdscr, row: int, column: int, text: str, color=0) -> None:
     height, width = stdscr.getmaxyx()
     if row < 0 or row >= height or column >= width:
@@ -1590,13 +1950,14 @@ def render_dashboard(stdscr, height: int, width: int) -> None:
         "pending": curses.color_pair(5),
         "running": curses.color_pair(2) | curses.A_BOLD,
         "idle": curses.color_pair(6),
+        "waiting": curses.color_pair(5) | curses.A_BOLD,
         "done": curses.color_pair(3),
         "failed": curses.color_pair(4),
         "killed": curses.color_pair(4),
         "queued": curses.color_pair(7),
     }
-    icons = {"pending": "o", "running": "*", "idle": "~", "done": "+", "failed": "x",
-             "killed": "x", "queued": "~"}
+    icons = {"pending": "o", "running": "*", "idle": "~", "waiting": "?",
+             "done": "+", "failed": "x", "killed": "x", "queued": "~"}
 
     for index, stage in enumerate(STAGES):
         row = header_row + 1 + index
@@ -1631,7 +1992,7 @@ def render_dashboard(stdscr, height: int, width: int) -> None:
     if msg:
         safe_addstr(stdscr, row + 2, 2, msg, msg_color)
     safe_addstr(stdscr, height - 2, 2, "r: results", curses.color_pair(7))
-    prompt = "> " + input_buf
+    prompt = "> " + current_input_display()
     safe_addstr(stdscr, height - 1, 0, prompt, curses.A_BOLD)
     stdscr.move(height - 1, min(len(prompt), width - 1))
 
@@ -1646,6 +2007,7 @@ def render_stage_view(stdscr, height: int, width: int, tab: int) -> None:
     header_row = render_tab_bar(stdscr, 0, width)
     color = {
         "running": curses.color_pair(2) | curses.A_BOLD,
+        "waiting": curses.color_pair(5) | curses.A_BOLD,
         "idle": curses.color_pair(6),
         "done": curses.color_pair(3),
         "failed": curses.color_pair(4),
@@ -1705,7 +2067,7 @@ def render_stage_view(stdscr, height: int, width: int, tab: int) -> None:
     safe_addstr(stdscr, height - 1, 0,
                 "> " + input_buf,
                 curses.A_BOLD)
-    stdscr.move(height - 1, min(len("> " + input_buf), width - 1))
+    stdscr.move(height - 1, min(len("> " + current_input_display()), width - 1))
 
 
 def render_autonomous_view(stdscr, height: int, width: int) -> None:
@@ -1743,7 +2105,7 @@ def render_autonomous_view(stdscr, height: int, width: int) -> None:
             break
 
     safe_addstr(stdscr, height - 2, 2, "r: results", curses.color_pair(7))
-    prompt = "> " + input_buf
+    prompt = "> " + current_input_display()
     safe_addstr(stdscr, height - 1, 0, prompt, curses.A_BOLD)
     stdscr.move(height - 1, min(len(prompt), width - 1))
 
@@ -1752,22 +2114,36 @@ def render_results_view(stdscr, height: int, width: int, tab: int) -> None:
     header_row = render_tab_bar(stdscr, 0, width)
     name = ("dashboard" if tab == 0 else "autonomous"
             if tab == len(STAGES) + 1 else STAGES[tab - 1]["name"])
-    safe_addstr(stdscr, header_row, 2, f"RESULTS: {name}",
+    levels = ("summary", "procedures", "executions", "exact commands")
+    level_name = levels[min(results_view_level, len(levels) - 1)]
+    safe_addstr(stdscr, header_row, 2, f"RESULTS: {name} / {level_name}",
                 curses.color_pair(6) | curses.A_BOLD)
     safe_addstr(stdscr, header_row + 1, 2, "-" * min(width - 4, 80),
                 curses.color_pair(6))
-    visible = results_view_lines[-max(1, height - header_row - 5):]
+    page_size = max(1, height - header_row - 5)
+    max_scroll = max(0, len(results_view_lines) - page_size)
+    scroll = min(results_view_scroll, max_scroll)
+    visible = results_view_lines[scroll:scroll + page_size]
     for index, line in enumerate(visible):
-        safe_addstr(stdscr, header_row + 2 + index, 2, line)
-    safe_addstr(stdscr, height - 2, 2, "r / Esc: return to tab",
+        safe_addstr(
+            stdscr, header_row + 2 + index, 2,
+            line[results_view_horizontal:results_view_horizontal + width - 4],
+        )
+    safe_addstr(stdscr, height - 2, 2,
+                f"r: close | i: drill down | o: back/exit | "
+                f"up/down: scroll | left/right: command "
+                f"({scroll + 1}-{min(scroll + page_size, len(results_view_lines))}"
+                f"/{len(results_view_lines)})",
                 curses.color_pair(7))
-    prompt = "> " + input_buf
+    prompt = "> " + current_input_display()
     safe_addstr(stdscr, height - 1, 0, prompt, curses.A_BOLD)
     stdscr.move(height - 1, min(len(prompt), width - 1))
 
 
 def run_tui(stdscr) -> None:
     global current_tab, input_buf, msg, msg_color, results_view, results_view_lines
+    global results_view_levels, results_view_level, results_view_scroll
+    global results_view_horizontal
     curses.curs_set(0)
     curses.noecho()
     curses.cbreak()
@@ -1793,45 +2169,124 @@ def run_tui(stdscr) -> None:
 
         key = stdscr.getch()
         if key != -1:
+            waiting_input = waiting_session_for_tab(current_tab)
             if key == 9:
                 current_tab = (current_tab + 1) % (max_tab + 1)
+                input_buf = ""
                 results_view = False
                 results_view_lines = []
+                results_view_levels = []
+                results_view_level = results_view_scroll = 0
+                results_view_horizontal = 0
                 msg = ""
             elif key == curses.KEY_BTAB:
                 current_tab = (current_tab - 1) % (max_tab + 1)
+                input_buf = ""
                 results_view = False
                 results_view_lines = []
+                results_view_levels = []
+                results_view_level = results_view_scroll = 0
+                results_view_horizontal = 0
                 msg = ""
-            elif not input_buf and key in [ord(str(index)) for index in range(max_tab + 1)]:
+            elif (not input_buf and (results_view or not waiting_input)
+                  and key in [ord(str(index)) for index in range(max_tab + 1)]):
                 current_tab = key - ord("0")
+                input_buf = ""
                 results_view = False
                 results_view_lines = []
+                results_view_levels = []
+                results_view_level = results_view_scroll = 0
+                results_view_horizontal = 0
                 msg = ""
-            elif not input_buf and key == ord("r"):
+            elif (not input_buf and key == ord("r")
+                  and (results_view or not waiting_input)):
                 result = handle_command("r")
                 if result:
                     msg, msg_color = result
+            elif results_view and not input_buf and key == ord("i"):
+                if results_view_levels and results_view_level + 1 < len(results_view_levels):
+                    results_view_level += 1
+                    results_view_lines = results_view_levels[results_view_level]
+                    results_view_scroll = 0
+                    results_view_horizontal = 0
+                else:
+                    msg, msg_color = (
+                        "Already at the most detailed results level",
+                        curses.color_pair(5),
+                    )
+            elif results_view and not input_buf and key == ord("o"):
+                if results_view_level > 0:
+                    results_view_level -= 1
+                    results_view_lines = results_view_levels[results_view_level]
+                    results_view_scroll = 0
+                    results_view_horizontal = 0
+                else:
+                    results_view = False
+                    results_view_lines = []
+                    results_view_levels = []
+                    results_view_level = results_view_scroll = 0
+                    results_view_horizontal = 0
             elif key == 27 and results_view:
                 results_view = False
                 results_view_lines = []
-            elif key == ord("q") and not input_buf:
+                results_view_levels = []
+                results_view_level = results_view_scroll = 0
+                results_view_horizontal = 0
+            elif (key == ord("q") and not input_buf
+                  and (results_view or not waiting_input)):
                 if results_view:
                     results_view = False
                     results_view_lines = []
+                    results_view_levels = []
+                    results_view_level = results_view_scroll = 0
+                    results_view_horizontal = 0
                 elif current_tab != 0:
                     current_tab = 0
                     msg = ""
                 else:
                     raise KeyboardInterrupt
             elif key in (curses.KEY_ENTER, 10, 13):
-                command = input_buf.strip()
+                entered = input_buf
+                command = entered.strip()
                 input_buf = ""
-                if command:
+                if waiting_input and not results_view:
+                    try:
+                        send_waiting_input(waiting_input[0], entered)
+                        sensitive = re.search(
+                            r"password|passphrase|api\s*key|token",
+                            waiting_input[1], re.I)
+                        msg = (
+                            "Input sent to waiting stage"
+                            if sensitive or not command else
+                            f"Input sent to waiting stage: {command[:80]}"
+                        )
+                        msg_color = curses.color_pair(3)
+                    except RuntimeError as error:
+                        msg = f"Could not send stage input: {error}"
+                        msg_color = curses.color_pair(4)
+                elif command:
                     result = handle_command(command)
                     if result:
                         msg, msg_color = result
                     update_statuses()
+            elif results_view and key in (
+                curses.KEY_UP, curses.KEY_DOWN, curses.KEY_PPAGE, curses.KEY_NPAGE
+            ):
+                page_size = max(1, stdscr.getmaxyx()[0] - 7)
+                max_scroll = max(0, len(results_view_lines) - page_size)
+                if key == curses.KEY_UP:
+                    results_view_scroll = max(0, results_view_scroll - 1)
+                elif key == curses.KEY_DOWN:
+                    results_view_scroll = min(max_scroll, results_view_scroll + 1)
+                elif key == curses.KEY_PPAGE:
+                    results_view_scroll = max(0, results_view_scroll - page_size)
+                else:
+                    results_view_scroll = min(max_scroll, results_view_scroll + page_size)
+            elif results_view and key in (curses.KEY_LEFT, curses.KEY_RIGHT):
+                if key == curses.KEY_LEFT:
+                    results_view_horizontal = max(0, results_view_horizontal - 20)
+                else:
+                    results_view_horizontal += 20
             elif key in (curses.KEY_BACKSPACE, 127, 8):
                 input_buf = input_buf[:-1]
             elif 32 <= key < 127:

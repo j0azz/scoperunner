@@ -320,6 +320,17 @@ def _run_command(tool, command, output_file, target_file, pending, tasks,
                  checkpoint, timeout):
     targets = [target for _, target in pending]
     set_status(_activity_message(tool, "running", targets), tool, "running")
+    run_file = output_file.with_suffix(".run.json")
+    details = {
+        "command": command,
+        "status": "running",
+        "tool": tool,
+        "targets": [target["identifier"] for _, target in pending],
+        "target_file": str(target_file),
+        "output_file": str(output_file),
+        "started_at": datetime.now().isoformat(),
+    }
+    _atomic_json(run_file, details)
     try:
         result = run_tool(
             command, capture_output=True, text=True, timeout=timeout)
@@ -346,13 +357,14 @@ def _run_command(tool, command, output_file, target_file, pending, tasks,
         details = {"command": command, "error": str(error)}
 
     details.update({
+        "status": state,
         "tool": tool,
         "targets": [target["identifier"] for _, target in pending],
         "target_file": str(target_file),
         "output_file": str(output_file),
         "updated_at": datetime.now().isoformat(),
     })
-    _atomic_json(output_file.with_suffix(".run.json"), details)
+    _atomic_json(run_file, details)
     for key, target in pending:
         tasks[key] = {
             "fingerprint": target["fingerprint"],
@@ -414,6 +426,16 @@ def _wildcard_targets(targets, tasks, checkpoint, copies, source_signature):
             output_dir.mkdir(parents=True, exist_ok=True)
             output_file = output_dir / f"subfinder-{task_digest}.txt"
             command = ["subfinder", "-d", target["host"], "-silent", "-all"]
+            run_file = output_file.with_suffix(".run.json")
+            details = {
+                "command": command,
+                "status": "running",
+                "tool": "subfinder",
+                "targets": [target["identifier"]],
+                "output_file": str(output_file),
+                "started_at": datetime.now().isoformat(),
+            }
+            _atomic_json(run_file, details)
             set_status(
                 _activity_message("subfinder", "running", [target]),
                 "subfinder", "running")
@@ -424,6 +446,7 @@ def _wildcard_targets(targets, tasks, checkpoint, copies, source_signature):
                 output_text = result.stdout
                 details = {
                     "command": command,
+                    "status": status,
                     "exit_code": result.returncode,
                     "stdout": result.stdout,
                     "stderr": result.stderr,
@@ -450,7 +473,14 @@ def _wildcard_targets(targets, tasks, checkpoint, copies, source_signature):
             names = sorted(set(names))
             output_file.write_text("\n".join(names) + ("\n" if names else ""),
                                    encoding="utf-8")
-            _atomic_json(output_file.with_suffix(".run.json"), details)
+            details.update({
+                "status": status,
+                "tool": "subfinder",
+                "targets": [target["identifier"]],
+                "output_file": str(output_file),
+                "updated_at": datetime.now().isoformat(),
+            })
+            _atomic_json(run_file, details)
             tasks[key] = {
                 "fingerprint": target["fingerprint"],
                 "status": status,

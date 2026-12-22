@@ -1,12 +1,12 @@
 {
   "schema": "bountyflow.bbp-programs.v1",
   "platform": "bugcrowd",
-  "updated_at": "2026-12-22T02:01:14.289243+00:00",
+  "updated_at": "2026-12-22T03:17:56.586215+00:00",
   "programs": [
     {
       "slug": "Optus_Managed_Bug_Bounty",
       "name": "Optus Managed Bug Bounty",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/optus-mbb-og",
       "source": {
         "name": "Optus Managed Bug Bounty",
         "tagline": "SingTel Optus is one of the largest telecommunications companies in Australia, Optus provides mobile, telephony, internet, satellite, entertainment and business network services each day. Please submit your findings to this Bug Bounty Program",
@@ -42,7 +42,7 @@
     {
       "slug": "PlanetHoster_Bug_Bounty",
       "name": "PlanetHoster Bug Bounty ",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/planethosterinc",
       "source": {
         "name": "PlanetHoster Bug Bounty ",
         "tagline": "PlanetHoster invites you to test their web hosting platform!",
@@ -78,7 +78,7 @@
     {
       "slug": "Bitso_Managed_Bug_Bounty_Engagement",
       "name": "Bitso Managed Bug Bounty Engagement",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/bitso-mbb-og",
       "source": {
         "name": "Bitso Managed Bug Bounty Engagement",
         "tagline": "Bitso is Latin America’s leading Financial Services company powered by crypto.",
@@ -114,7 +114,7 @@
     {
       "slug": "Vinted_Bug_Bounty",
       "name": "Vinted Bug Bounty",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/vinted-uab-mbb",
       "source": {
         "name": "Vinted Bug Bounty",
         "tagline": "Vinted is a leading peer-to-peer re-commerce platform dedicated to making second-hand fashion and lifestyle items the first choice across Europe.",
@@ -150,7 +150,7 @@
     {
       "slug": "HostGator_LATAM_Bug_Bounty",
       "name": "HostGator LATAM Bug Bounty",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/hostgator-latam-bb",
       "source": {
         "name": "HostGator LATAM Bug Bounty",
         "tagline": "HostGator LATAM is the division of the global web hosting provider HostGator that serves Latin American markets, offering localized web hosting solutions, including shared hosting, WordPress hosting, and VPS hosting, tailored to the needs of businesses and individuals in the region.",
@@ -186,7 +186,7 @@
     {
       "slug": "Web.com_Bug_Bounty",
       "name": "Web.com Bug Bounty",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/webdotcom",
       "source": {
         "name": "Web.com Bug Bounty",
         "tagline": "You say it. We build it. It's as easy as Web.com! ",
@@ -222,7 +222,7 @@
     {
       "slug": "Nubank_Brasil_Managed_Bug_Bounty_Program",
       "name": "Nubank Brasil Managed Bug Bounty Program",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/nubank",
       "source": {
         "name": "Nubank Brasil Managed Bug Bounty Program",
         "tagline": "Nubank Brasil is in a mission to fight complexity to empower people in their daily lives by reinventing financial services. Please submit your findings to this Bug Bounty Program.",
@@ -258,7 +258,7 @@
     {
       "slug": "LaunchDarkly_Managed_Bug_Bounty_Engagement",
       "name": "LaunchDarkly Managed Bug Bounty Engagement",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/launchdarkly-mbb-og",
       "source": {
         "name": "LaunchDarkly Managed Bug Bounty Engagement",
         "tagline": "Move at AI speed. Stay in control. ",
@@ -294,7 +294,7 @@
     {
       "slug": "MATLAB_Online_-_Ongoing_Bug_Bounty_Engagement",
       "name": "MATLAB Online - Ongoing Bug Bounty Engagement",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/matlab-online",
       "source": {
         "name": "MATLAB Online - Ongoing Bug Bounty Engagement",
         "tagline": "MATLAB Online extends the capabilities of MATLAB and Simulink to the cloud",
@@ -330,7 +330,7 @@
     {
       "slug": "Rapyd",
       "name": "Rapyd",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/rapyd",
       "source": {
         "name": "Rapyd",
         "tagline": "We provide APIs that help integrate local payments and Fintech capabilities.",
@@ -366,7 +366,7 @@
     {
       "slug": "Safety_Bug_Bounty",
       "name": "Safety Bug Bounty",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/openai-safety",
       "source": {
         "name": "Safety Bug Bounty",
         "tagline": "The OpenAI Safety Bug Bounty Program is designed to complement our existing Security Bug Bounty Program by rewarding for safety and abuse issues that pose risks to OpenAI users. ",
@@ -402,7 +402,7 @@
     {
       "slug": "eToro_Managed_Bug_Bounty_Engagement",
       "name": "eToro Managed Bug Bounty Engagement",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/etoro-mbb-og",
       "source": {
         "name": "eToro Managed Bug Bounty Engagement",
         "tagline": "The world's leading social Investment network",
@@ -438,7 +438,7 @@
     {
       "slug": "Moovit_Managed_Bug_Bounty_Program",
       "name": "Moovit Managed Bug Bounty Program",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/moovit-mbb-og",
       "source": {
         "name": "Moovit Managed Bug Bounty Program",
         "tagline": "Moovit is a leading Mobility as a Service (MaaS) solutions company and the #1 urban mobility app. Please submit your findings to this Bug Bounty Program.",
@@ -474,7 +474,7 @@
     {
       "slug": "Fireblocks_Web_Managed_Bug_Bounty_Engagement",
       "name": "Fireblocks Web Managed Bug Bounty Engagement",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/fireblocks-mbb-og",
       "source": {
         "name": "Fireblocks Web Managed Bug Bounty Engagement",
         "tagline": "Fireblocks is a user-friendly platform that enables the creation of blockchain-based products and manages daily digital asset operations.",
@@ -510,7 +510,7 @@
     {
       "slug": "Blockchain.com_Managed_Bug_Bounty_Engagement",
       "name": "Blockchain.com Managed Bug Bounty Engagement",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/blockchain-dot-com",
       "source": {
         "name": "Blockchain.com Managed Bug Bounty Engagement",
         "tagline": "The world’s leading crypto finance house serving people, projects, protocols and institutions since 2011.",
@@ -546,7 +546,7 @@
     {
       "slug": "Magic_Labs_Managed_Bug_Bounty_Engagement",
       "name": "Magic Labs Managed Bug Bounty Engagement",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/magiclabs-mbb-og",
       "source": {
         "name": "Magic Labs Managed Bug Bounty Engagement",
         "tagline": "Magic Labs provides web3 wallet infrastructure to make it easier for users to access decentralized applications.",
@@ -582,7 +582,7 @@
     {
       "slug": "Chime_Managed_Bug_Bounty_Engagement",
       "name": "Chime Managed Bug Bounty Engagement",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/chime",
       "source": {
         "name": "Chime Managed Bug Bounty Engagement",
         "tagline": "We unite everyday people to unlock their financial progress!",
@@ -618,7 +618,7 @@
     {
       "slug": "Zendesk_Managed_Bug_Bounty_Engagement",
       "name": "Zendesk Managed Bug Bounty Engagement",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/zendesk",
       "source": {
         "name": "Zendesk Managed Bug Bounty Engagement",
         "tagline": "Zendesk aims to keep its Services safe for everyone and the security of our products & data is of utmost priority.",
@@ -654,7 +654,7 @@
     {
       "slug": "Klaviyo_Managed_Bug_Bounty",
       "name": "Klaviyo Managed Bug Bounty",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/klaviyo-og",
       "source": {
         "name": "Klaviyo Managed Bug Bounty",
         "tagline": "Klaviyo looks forward to working with the Security community to find security vulnerabilities in order to keep our business and customers safe.",
@@ -690,7 +690,7 @@
     {
       "slug": "Okta",
       "name": "Okta",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/okta",
       "source": {
         "name": "Okta",
         "tagline": "Cloud Identity and Mobility Management Service",
@@ -726,7 +726,7 @@
     {
       "slug": "OneTrust",
       "name": "OneTrust",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/onetrust",
       "source": {
         "name": "OneTrust",
         "tagline": "OneTrust helps companies build and demonstrate trust, measure and manage risk, and go beyond compliance. ",
@@ -762,7 +762,7 @@
     {
       "slug": "SnapNames_Bug_Bounty",
       "name": "SnapNames Bug Bounty",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/snapnames",
       "source": {
         "name": "SnapNames Bug Bounty",
         "tagline": "SnapNames is the web's domain name marketplace of choice throughout the world. We bring businesses global access to already-registered domains with the convenience of online and mobile shopping.",
@@ -798,7 +798,7 @@
     {
       "slug": "BitGo_Mobile_Apps_Bug_Bounty_Engagement",
       "name": "BitGo Mobile Apps Bug Bounty Engagement ",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/bitgo-mobileapps-mbb-og",
       "source": {
         "name": "BitGo Mobile Apps Bug Bounty Engagement ",
         "tagline": "BitGo offers secure, scalable solutions for the digital asset economy, including regulated custody, borrowing, lending, and core infrastructure for investors and builders.",
@@ -834,7 +834,7 @@
     {
       "slug": "Internet_Brands_Public",
       "name": "Internet Brands Public",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/internetbrands-public",
       "source": {
         "name": "Internet Brands Public",
         "tagline": "Internet Brands is an online media and technology company that serves businesses and consumers in four major categories: Automotive, Health, Legal, and Home/Travel.",
@@ -870,7 +870,7 @@
     {
       "slug": "YNAB",
       "name": "YNAB",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/ynab",
       "source": {
         "name": "YNAB",
         "tagline": "Download YNAB to get good with money and never worry about it again.",
@@ -906,7 +906,7 @@
     {
       "slug": "City_of_Vienna_Managed_Bug_Bounty",
       "name": "City of Vienna Managed Bug Bounty",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/city-of-vienna-mbb-og",
       "source": {
         "name": "City of Vienna Managed Bug Bounty",
         "tagline": "Please submit your finding to the City of Vienna's Bug Bounty!",
@@ -942,7 +942,7 @@
     {
       "slug": "Verisign_Bug_Bounty",
       "name": "Verisign Bug Bounty",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/verisign",
       "source": {
         "name": "Verisign Bug Bounty",
         "tagline": "A global provider of critical internet infrastructure and domain name registry services.",
@@ -978,7 +978,7 @@
     {
       "slug": "Just_Eat_Takeaway.com",
       "name": "Just Eat Takeaway.com",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/justeattakeaway",
       "source": {
         "name": "Just Eat Takeaway.com",
         "tagline": "Lead, Deliver, Care - Justeattakeaway.com",
@@ -1014,7 +1014,7 @@
     {
       "slug": "Under_Armour_Product_Security",
       "name": "Under Armour Product Security",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/underarmour",
       "source": {
         "name": "Under Armour Product Security",
         "tagline": "Under Armour’s vision is to inspire you with performance solutions you never knew you needed and can’t imagine living without.",
@@ -1050,7 +1050,7 @@
     {
       "slug": "Under_Armour_Corporate",
       "name": "Under Armour Corporate",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/underarmour-corp",
       "source": {
         "name": "Under Armour Corporate",
         "tagline": "Submit your finding to Under Armour's program!",
@@ -1086,7 +1086,7 @@
     {
       "slug": "Octopus_Deploy",
       "name": "Octopus Deploy",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/octopus-deploy",
       "source": {
         "name": "Octopus Deploy",
         "tagline": "Submit your finding to the program!",
@@ -1122,7 +1122,7 @@
     {
       "slug": "Gearset_Managed_Bug_Bounty",
       "name": "Gearset: Managed Bug Bounty",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/gearset-mbb",
       "source": {
         "name": "Gearset: Managed Bug Bounty",
         "tagline": "Industry-leading DevOps solutions for every Salesforce team",
@@ -1158,7 +1158,7 @@
     {
       "slug": "Viator",
       "name": "Viator",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/viator",
       "source": {
         "name": "Viator",
         "tagline": "Viator - Travel with an Insider",
@@ -1194,7 +1194,7 @@
     {
       "slug": "Tripadvisor",
       "name": "Tripadvisor ",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/tripadvisor-bb-og",
       "source": {
         "name": "Tripadvisor ",
         "tagline": "The world’s largest travel site. Know better. Book better. Go better.",
@@ -1230,7 +1230,7 @@
     {
       "slug": "Chipotle_Managed_Bug_Bounty_Engagement",
       "name": "Chipotle Managed Bug Bounty Engagement",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/chipotle-mbb-og",
       "source": {
         "name": "Chipotle Managed Bug Bounty Engagement",
         "tagline": "Chipotle Mexican Grill, Inc., a global restaurant chain, offers responsibly sourced, classically-cooked food with over 3,250 locations, renowned for its accessibility and sustainable business practices.",
@@ -1266,7 +1266,7 @@
     {
       "slug": "Ultra_Mobile_Mobile_Apps_Bug_Bounty_Engagement",
       "name": "Ultra Mobile Mobile Apps Bug Bounty Engagement",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/ultramobile-mobile-apps",
       "source": {
         "name": "Ultra Mobile Mobile Apps Bug Bounty Engagement",
         "tagline": "Ultra Mobile telecom company offers smarter wireless service, continuously improving products, service, and customer experience through a team of motivated, passionate, and creative individuals.",
@@ -1302,7 +1302,7 @@
     {
       "slug": "MyFitnessPal_Managed_Bug_Bounty",
       "name": "MyFitnessPal Managed Bug Bounty",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/myfitnesspal-mbb",
       "source": {
         "name": "MyFitnessPal Managed Bug Bounty",
         "tagline": "Nutrition tracking for real life",
@@ -1338,7 +1338,7 @@
     {
       "slug": "Aurory_Managed_Bug_Bounty_Engagement_Public",
       "name": "Aurory Managed Bug Bounty Engagement (Public)",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/aurory-mbb-og2",
       "source": {
         "name": "Aurory Managed Bug Bounty Engagement (Public)",
         "tagline": "On a mission to reshape gaming",
@@ -1374,7 +1374,7 @@
     {
       "slug": "iFood_Bug_Bounty_Program",
       "name": "iFood: Bug Bounty Program",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/ifood-og",
       "source": {
         "name": "iFood: Bug Bounty Program",
         "tagline": "iFood Bug Bounty Program",
@@ -1410,7 +1410,7 @@
     {
       "slug": "Ultra_Mobile_Public_ECOMM_2025_Bug_Bounty_Engagement",
       "name": "Ultra Mobile Public ECOMM 2025 Bug Bounty Engagement",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/ultramobile-ecomm",
       "source": {
         "name": "Ultra Mobile Public ECOMM 2025 Bug Bounty Engagement",
         "tagline": "Ultra Mobile is a telecom company with tech sensibilities, always iterating on our latest achievements to make better products, provide better service and better customer experience. Please submit your findings to this Bug Bounty Program.",
@@ -1446,7 +1446,7 @@
     {
       "slug": "Immutable_Bug_Bounty",
       "name": "Immutable Bug Bounty",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/immutable",
       "source": {
         "name": "Immutable Bug Bounty",
         "tagline": "The AI growth platform for games",
@@ -1482,7 +1482,7 @@
     {
       "slug": "Bolt_Technology_O",
       "name": "Bolt Technology OÜ",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/bolt-og",
       "source": {
         "name": "Bolt Technology OÜ",
         "tagline": "Ride hailing and scooter rental apps.",
@@ -1518,7 +1518,7 @@
     {
       "slug": "The_Trade_Desk",
       "name": "The Trade Desk",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/thetradedesk-mbb",
       "source": {
         "name": "The Trade Desk",
         "tagline": "Help us defend the platform driving the future of digital advertising.",
@@ -1554,7 +1554,7 @@
     {
       "slug": "Motorola_Mobility_Hardware_Engagement",
       "name": "Motorola Mobility Hardware Engagement",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/motorolamobility-iot",
       "source": {
         "name": "Motorola Mobility Hardware Engagement",
         "tagline": "Want in? Let’s get started on something different, together.",
@@ -1590,7 +1590,7 @@
     {
       "slug": "MGM_China_Holdings_Limited_Managed_Bug_Bounty_Program",
       "name": "MGM China Holdings Limited Managed Bug Bounty Program",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/mgmmacau-mbb-og",
       "source": {
         "name": "MGM China Holdings Limited Managed Bug Bounty Program",
         "tagline": "MGM China Holdings Limited is a leading developer, owner and operator of gaming and lodging resorts in the Greater China region. We are the holding company of MGM Grand Paradise, SA which holds one of the six gaming concessions/subconcessions to run casino games in Macau. MGM Grand Paradise, SA owns and operates MGM MACAU, the award-winning premium integrated resort located on the Macau Peninsula and MGM COTAI, a contemporary luxury integrated resort in Cotai, which opened in early 2018 and more than doubles our presence in Macau. ",
@@ -1626,7 +1626,7 @@
     {
       "slug": "CodeAI",
       "name": "CodeAI",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/codeorg",
       "source": {
         "name": "CodeAI",
         "tagline": "Computer Science and AI for every student in every school.",
@@ -1655,7 +1655,7 @@
     {
       "slug": "Bitpanda_Ongoing_Bug_Bounty",
       "name": "Bitpanda Ongoing Bug Bounty",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/bitpanda-og-bb",
       "source": {
         "name": "Bitpanda Ongoing Bug Bounty",
         "tagline": "Submit your findings to the program!",
@@ -1691,7 +1691,7 @@
     {
       "slug": "PNI_Media_-_Bug_Bounty",
       "name": "PNI Media - Bug Bounty",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/pnimedia-bb",
       "source": {
         "name": "PNI Media - Bug Bounty",
         "tagline": "Print, shipping, and marketing services in-store and online.",
@@ -1727,7 +1727,7 @@
     {
       "slug": "Lime",
       "name": "Lime",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/lime",
       "source": {
         "name": "Lime",
         "tagline": "Help secure Lime",
@@ -1763,7 +1763,7 @@
     {
       "slug": "TRM_Labs_Public_Bug_Bounty_Engagement",
       "name": "TRM Labs Public Bug Bounty Engagement",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/trm-labs-public-mbb",
       "source": {
         "name": "TRM Labs Public Bug Bounty Engagement",
         "tagline": "Digital Asset Compliance & Risk Management Platform",
@@ -1799,7 +1799,7 @@
     {
       "slug": "Lightspeed_Retail",
       "name": "Lightspeed Retail",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/lightspeed-retail",
       "source": {
         "name": "Lightspeed Retail",
         "tagline": "Welcome to the Lightspeed Retail Bug Bounty. We are committed to fostering a collaborative relationship with the global research community by actively recognizing and rewarding those who help fortify our retail platform.",
@@ -1835,7 +1835,7 @@
     {
       "slug": "Lightspeed_Hospitality",
       "name": "Lightspeed Hospitality",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/lightspeed-hospitality",
       "source": {
         "name": "Lightspeed Hospitality",
         "tagline": "Partner with the Lightspeed Security Team to pressure-test and secure the next generation of global hospitality and point-of-sale technology.",
@@ -1871,7 +1871,7 @@
     {
       "slug": "AXIS_OS",
       "name": "AXIS OS",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/axis-os-public",
       "source": {
         "name": "AXIS OS",
         "tagline": "AXIS OS is the Linux-based operating system that powers more than 250+ Axis network products such as cameras, intercoms, access control, body-worn and speakers.",
@@ -1907,7 +1907,7 @@
     {
       "slug": "Certinia_formerly_FinancialForce",
       "name": "Certinia (formerly FinancialForce)",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/financialforce",
       "source": {
         "name": "Certinia (formerly FinancialForce)",
         "tagline": "Certinia gives you a complete, customer-centric view of your business on the world's #1 cloud platform from Salesforce",
@@ -1943,7 +1943,7 @@
     {
       "slug": "OSL_Managed_Public_Bug_Bounty_Engagement",
       "name": "OSL Managed Public Bug Bounty Engagement ",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/osl-mbb-og1",
       "source": {
         "name": "OSL Managed Public Bug Bounty Engagement ",
         "tagline": "OSL is Asia’s leading stablecoin trading and payment infrastructure. Our mission is  — to reshape the global financial system and make money move as freely as information",
@@ -1979,7 +1979,7 @@
     {
       "slug": "Northwestern_Mutual_-_Public_Bug_Bounty",
       "name": "Northwestern Mutual - Public Bug Bounty",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/northwestern-mutual-mbb-og",
       "source": {
         "name": "Northwestern Mutual - Public Bug Bounty",
         "tagline": "For 160 years, we've helped our clients achieve financial security by building lifelong relationships to help them create and carry out their financial plans. Spend Your Life Living",
@@ -2015,7 +2015,7 @@
     {
       "slug": "Mattermost_Public_Bug_Bounty_Engagement",
       "name": "Mattermost Public Bug Bounty Engagement ",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/mattermost-mbb-public",
       "source": {
         "name": "Mattermost Public Bug Bounty Engagement ",
         "tagline": "Mattermost is a leading collaboration platform for mission-critical work, serving national security, government, and critical infrastructure enterprises, offering secure, secure, and integrated collaboration experiences across various platforms.",
@@ -2051,7 +2051,7 @@
     {
       "slug": "Glean_Technologies_Public_Engagement",
       "name": "Glean Technologies Public Engagement",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/glean-technologies-public",
       "source": {
         "name": "Glean Technologies Public Engagement",
         "tagline": "Glean is an AI-powered work assistant - across all your company's data.",
@@ -2087,7 +2087,7 @@
     {
       "slug": "Sophos",
       "name": "Sophos",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/sophos",
       "source": {
         "name": "Sophos",
         "tagline": "Responsible disclosure with rewards up to US$80,000",
@@ -2123,7 +2123,7 @@
     {
       "slug": "Rec_Room_Video_Games",
       "name": "Rec Room Video Games",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/recroom-og",
       "source": {
         "name": "Rec Room Video Games",
         "tagline": "Help secure Rec Room!",
@@ -2159,7 +2159,7 @@
     {
       "slug": "Centers_for_Medicare_Medicaid_Services_-_Public_Bug_Bounty_Program_2026",
       "name": "Centers for Medicare & Medicaid Services - Public Bug Bounty Program 2026",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/cms-bbpublic",
       "source": {
         "name": "Centers for Medicare & Medicaid Services - Public Bug Bounty Program 2026",
         "tagline": "CMS serves the public as a trusted partner and steward, dedicated to advancing health equity, expanding coverage, and improving health outcomes. ",
@@ -2195,7 +2195,7 @@
     {
       "slug": "Infinite_Athlete",
       "name": "Infinite Athlete",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/tempusex-public-mbb-og",
       "source": {
         "name": "Infinite Athlete",
         "tagline": "Infinite Athlete is the technological vanguard for the sports and entertainment industry. Merging sports, video, and data with innovation and accessibility, Tempus Ex technology enables the creation of new interactive experiences around live events.",
@@ -2231,7 +2231,7 @@
     {
       "slug": "Ibotta",
       "name": "Ibotta",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/ibotta",
       "source": {
         "name": "Ibotta",
         "tagline": "Mobile app providing cash back for users through in-app purchases, loyalty card integrations, payments, and receipt scanning.",
@@ -2267,7 +2267,7 @@
     {
       "slug": "Ultra_Mobile_Retailer_Portal_Bug_Bounty_Engagement",
       "name": "Ultra Mobile Retailer Portal Bug Bounty Engagement",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/ultramobile-retailer-portal",
       "source": {
         "name": "Ultra Mobile Retailer Portal Bug Bounty Engagement",
         "tagline": "Ultra Mobile is a telecom company with tech sensibilities, always iterating on our latest achievements to make better products, provide better service and better customer experience. Please submit your findings to this Bug Bounty Program.",
@@ -2303,7 +2303,7 @@
     {
       "slug": "New_Relic_Public_Bug_Bounty_Program",
       "name": "New Relic Public Bug Bounty Program",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/newrelic-mbb-og-public",
       "source": {
         "name": "New Relic Public Bug Bounty Program",
         "tagline": "Data for engineers to monitor, debug, and improve their entire stack.",
@@ -2339,7 +2339,7 @@
     {
       "slug": "SAP_Invitational_Bug_Bounty_Program",
       "name": "SAP Invitational Bug Bounty Program",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/sap-private-invite",
       "source": {
         "name": "SAP Invitational Bug Bounty Program",
         "tagline": "(SAP's Customers, Partners & Employees excluded)",
@@ -2375,7 +2375,7 @@
     {
       "slug": "Nextup.ai",
       "name": "Nextup.ai",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/nextupai",
       "source": {
         "name": "Nextup.ai",
         "tagline": "Please submit your finding to Nextup.ai's bug bounty program",
@@ -2411,7 +2411,7 @@
     {
       "slug": "Orderly_Network_Bug_Bounty_Program",
       "name": "Orderly Network: Bug Bounty Program",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/orderlynetwork-mbb-og",
       "source": {
         "name": "Orderly Network: Bug Bounty Program",
         "tagline": "Next-Generation Trading Infrastructure,Decentralized Orderbook Protocol for DeFi builders",
@@ -2447,7 +2447,7 @@
     {
       "slug": "Dell_Technologies_Products_Bug_Bounty_Program",
       "name": "Dell Technologies' Products Bug Bounty Program",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/dell-product",
       "source": {
         "name": "Dell Technologies' Products Bug Bounty Program",
         "tagline": "Submit your finding to Dell's Product Bug Bounty Program",
@@ -2483,7 +2483,7 @@
     {
       "slug": "APTIS",
       "name": "APTIS",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/epicsumup",
       "source": {
         "name": "APTIS",
         "tagline": "Submit your finding to APTIS's bug bounty",
@@ -2519,7 +2519,7 @@
     {
       "slug": "Akeles_Marketplace_Bug_Bounty",
       "name": "Akeles Marketplace Bug Bounty",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/akeles",
       "source": {
         "name": "Akeles Marketplace Bug Bounty",
         "tagline": "Submit your findings to our program ! ",
@@ -2555,7 +2555,7 @@
     {
       "slug": "Volkswagen",
       "name": "Volkswagen ",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/volkswagen-og",
       "source": {
         "name": "Volkswagen ",
         "tagline": "We are #ShapingMobility – for generations to come.",
@@ -2591,7 +2591,7 @@
     {
       "slug": "Nemetschek_Bulgaria",
       "name": "Nemetschek Bulgaria",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/nemetschek",
       "source": {
         "name": "Nemetschek Bulgaria",
         "tagline": "Submit your finding to Nemetshek Bulgaria bug bounty",
@@ -2627,7 +2627,7 @@
     {
       "slug": "SaaSJet",
       "name": "SaaSJet",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/saasjet",
       "source": {
         "name": "SaaSJet",
         "tagline": "SaaSJet's bug bounty program",
@@ -2663,7 +2663,7 @@
     {
       "slug": "Majid_Al_Futtaim_Properties",
       "name": "Majid Al Futtaim Properties",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/mallofemirates",
       "source": {
         "name": "Majid Al Futtaim Properties",
         "tagline": "MAFP - Mall of Emirates",
@@ -2699,7 +2699,7 @@
     {
       "slug": "Raley_Apps",
       "name": "Raley Apps",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/raleyapps",
       "source": {
         "name": "Raley Apps",
         "tagline": "Raley Apps Bug Bounty",
@@ -2735,7 +2735,7 @@
     {
       "slug": "Almarise_Marketplace_Managed_Bug_Bounty_Engagement",
       "name": "Almarise Marketplace Managed Bug Bounty Engagement ",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/almarise-market",
       "source": {
         "name": "Almarise Marketplace Managed Bug Bounty Engagement ",
         "tagline": "Please submit your findings to this Atlassian Marketplace managed bug bounty engagement",
@@ -2771,7 +2771,7 @@
     {
       "slug": "Kohl_s",
       "name": "Kohl's",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/kohls",
       "source": {
         "name": "Kohl's",
         "tagline": "Kohl's is committed to securing our customer's data, we value your feedback and will do everything possible to address any security issues you raise.",
@@ -2807,7 +2807,7 @@
     {
       "slug": "Recorded_Future_Public_Managed_Bug_Bounty_Engagement",
       "name": "Recorded Future Public Managed Bug Bounty Engagement",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/recorded-future-mbb-og",
       "source": {
         "name": "Recorded Future Public Managed Bug Bounty Engagement",
         "tagline": "Recorded Future empowers teams through custom threat reports, managed monitoring, workflow optimization, and global support to enhance security programs.",
@@ -2843,7 +2843,7 @@
     {
       "slug": "STAGIL_Marketplace_Bug_Bounty",
       "name": "STAGIL Marketplace Bug Bounty",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/stagil",
       "source": {
         "name": "STAGIL Marketplace Bug Bounty",
         "tagline": "Stagil develop your collaborative and modern Atlassian work environment with Jira, Confluence, Bitbucket, Opsgenie and more. Please submit your findings to this Bug Bounty Program.",
@@ -2879,7 +2879,7 @@
     {
       "slug": "Broken_Build_Bug_Bounty",
       "name": "Broken Build Bug Bounty",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/brokenbuild",
       "source": {
         "name": "Broken Build Bug Bounty",
         "tagline": "Report Broken Build Vulnerabilities!",
@@ -2915,7 +2915,7 @@
     {
       "slug": "Atlassian-Built_Apps",
       "name": "Atlassian-Built Apps",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/atlassianapps",
       "source": {
         "name": "Atlassian-Built Apps",
         "tagline": "Marketplace apps officially developed and supported by Atlassian",
@@ -2951,7 +2951,7 @@
     {
       "slug": "Sky_UK_ROI_Vulnerability_Disclosure_Program",
       "name": "Sky UK/ROI Vulnerability Disclosure Program",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/sky-plc-mbb-og",
       "source": {
         "name": "Sky UK/ROI Vulnerability Disclosure Program",
         "tagline": "Sky is one of Europe’s leading media and entertainment companies and is part of Comcast Corporation, a global media and technology company that connects people to moments and experiences that matter.",
@@ -2987,7 +2987,7 @@
     {
       "slug": "Craft_Coders_Marketplace_Bug_Bounty",
       "name": "Craft Coders Marketplace Bug Bounty",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/craftcoders",
       "source": {
         "name": "Craft Coders Marketplace Bug Bounty",
         "tagline": "Submit your report here!",
@@ -3023,7 +3023,7 @@
     {
       "slug": "Bytera_Marketplace_Managed_Bug_Bounty_Engagement",
       "name": "Bytera Marketplace Managed Bug Bounty Engagement",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/bytera-market",
       "source": {
         "name": "Bytera Marketplace Managed Bug Bounty Engagement",
         "tagline": "We craft powerful tools for the Atlassian ecosystem - helping teams analyze, and optimize their talent at scale",
@@ -3059,7 +3059,7 @@
     {
       "slug": "Quirk_Consulting_Marketplace_Bug_Bounty",
       "name": "Quirk Consulting Marketplace Bug Bounty",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/quirk-consulting",
       "source": {
         "name": "Quirk Consulting Marketplace Bug Bounty",
         "tagline": "Submit your report here!",
@@ -3095,7 +3095,7 @@
     {
       "slug": "BitGo_Managed_Public_Bug_Bounty_Engagement",
       "name": "BitGo Managed Public Bug Bounty Engagement ",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/bitgo-mbb-og-public",
       "source": {
         "name": "BitGo Managed Public Bug Bounty Engagement ",
         "tagline": "BitGo offers secure, scalable solutions for the digital asset economy, including regulated custody, borrowing, lending, and core infrastructure for investors and builders.",
@@ -3131,7 +3131,7 @@
     {
       "slug": "Jaanga_Marketplace_Bug_Bounty",
       "name": "Jaanga Marketplace Bug Bounty",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/JaangaInc-mbb-market",
       "source": {
         "name": "Jaanga Marketplace Bug Bounty",
         "tagline": "We’re an IT consulting firm dedicated to building lasting partnerships and providing expertise within the Atlassian ecosystem. ",
@@ -3167,7 +3167,7 @@
     {
       "slug": "Binance",
       "name": "Binance",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/binance",
       "source": {
         "name": "Binance",
         "tagline": "Cryptocurrency Exchange‎",
@@ -3203,7 +3203,7 @@
     {
       "slug": "CoinDesk_Data_-_Data_API",
       "name": "CoinDesk Data - Data API ",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/CCData-mbb-og",
       "source": {
         "name": "CoinDesk Data - Data API ",
         "tagline": "CoinDesk Data is a central authority for clear and concise information, offering unrivalled breadth, scope and depth of data, bridging the gap between the crypto asset and traditional financial markets.",
@@ -3239,7 +3239,7 @@
     {
       "slug": "Capable_for_Confluence_Managed_Bug_Bounty_Engagement",
       "name": "Capable for Confluence Managed Bug Bounty Engagement",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/capableforconfluence-market",
       "source": {
         "name": "Capable for Confluence Managed Bug Bounty Engagement",
         "tagline": "At Capable, we prioritize providing a secure and reliable environment within our apps. To uphold our high standards, we invite ethical researchers to help us identify and resolve potential security vulnerabilities.  Our Security Engagement Program rewards individuals who responsibly disclose vulnerabilities that directly impact Capable users by compromising data security or confidentiality.",
@@ -3275,7 +3275,7 @@
     {
       "slug": "MobilityStream_Bug_Bounty",
       "name": "MobilityStream Bug Bounty",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/mobilitystream",
       "source": {
         "name": "MobilityStream Bug Bounty",
         "tagline": "MobilityStream Bug Bounty",
@@ -3311,7 +3311,7 @@
     {
       "slug": "Majid_Al_Futtaim_Retail",
       "name": "Majid Al Futtaim Retail",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/carrefour",
       "source": {
         "name": "Majid Al Futtaim Retail",
         "tagline": "Carrefour UAE",
@@ -3347,7 +3347,7 @@
     {
       "slug": "Bullish_Exchange",
       "name": "Bullish Exchange",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/bullish-exchange",
       "source": {
         "name": "Bullish Exchange",
         "tagline": "Help Secure Bullish - a new breed of exchange",
@@ -3383,7 +3383,7 @@
     {
       "slug": "Origin_Energy",
       "name": "Origin Energy",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/originenergy-og1",
       "source": {
         "name": "Origin Energy",
         "tagline": "An electricity, natural gas, LPG and solar provider. A good energy company.",
@@ -3419,7 +3419,7 @@
     {
       "slug": "Quizlet",
       "name": "Quizlet",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/quizlet",
       "source": {
         "name": "Quizlet",
         "tagline": "Simple tools for learning anything. Improve your grades by studying with flashcards, games and more.",
@@ -3455,7 +3455,7 @@
     {
       "slug": "SecureDrop",
       "name": "SecureDrop",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/freedomofpress",
       "source": {
         "name": "SecureDrop",
         "tagline": "The open-source whistleblower submission system managed by Freedom of the Press Foundation",
@@ -3491,7 +3491,7 @@
     {
       "slug": "Opera_Public_Bug_Bounty",
       "name": "Opera Public Bug Bounty",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/opera",
       "source": {
         "name": "Opera Public Bug Bounty",
         "tagline": "Opera is a leading global internet brand with a large, engaged and growing base of over 380 million average monthly active users.",
@@ -3527,7 +3527,7 @@
     {
       "slug": "The_Hut_Group_Public_Managed_Bug_Bounty_Engagement",
       "name": "The Hut Group: Public Managed Bug Bounty Engagement",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/hutgroup-public",
       "source": {
         "name": "The Hut Group: Public Managed Bug Bounty Engagement",
         "tagline": "The Hut Group Bug Bounty Program",
@@ -3563,7 +3563,7 @@
     {
       "slug": "Hypixel_Studios_Managed_Bug_Bounty_Engagement",
       "name": "Hypixel Studios Managed Bug Bounty Engagement",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/hypixel-studios-mbb-og",
       "source": {
         "name": "Hypixel Studios Managed Bug Bounty Engagement",
         "tagline": "Computer Games ",
@@ -3599,7 +3599,7 @@
     {
       "slug": "OpenSea_Managed_Bug_Bounty_Program",
       "name": "OpenSea Managed Bug Bounty Program",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/opensea",
       "source": {
         "name": "OpenSea Managed Bug Bounty Program",
         "tagline": "OpenSea is building the world’s most trusted and inclusive NFT marketplace. Please submit your findings to this Bug Bounty Program.",
@@ -3635,7 +3635,7 @@
     {
       "slug": "Fireblocks_MPC_Managed_Bug_Bounty_Engagement",
       "name": "Fireblocks MPC Managed Bug Bounty Engagement",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/fireblocks-mbb-og2",
       "source": {
         "name": "Fireblocks MPC Managed Bug Bounty Engagement",
         "tagline": "Fireblocks is a user-friendly platform that enables the creation of blockchain-based products and manages daily digital asset operations.",
@@ -3669,9 +3669,45 @@
       }
     },
     {
+      "slug": "SimpliSafe_Managed_Bug_Bounty_Engagement",
+      "name": "SimpliSafe Managed Bug Bounty Engagement",
+      "url": "https://bugcrowd.com/engagements/simplisafe",
+      "source": {
+        "name": "SimpliSafe Managed Bug Bounty Engagement",
+        "tagline": "SimpliSafe designs award-winning smart home security systems that are wireless, affordable and user-friendly. Their seamless 24/7 professional monitoring protects 4 million people without the long-term contracts and sky-high prices of traditional alarm companies.",
+        "briefUrl": "/engagements/simplisafe",
+        "backgroundColor": "#eaa339",
+        "logoUrl": "https://logos.bugcrowdusercontent.com/logos/157e/50bd/b5a447d6/1a07685696e9b62d5c9083b993805278_simplisafe_logo.png",
+        "rewardSummary": {
+          "summary": "$175 - $6,000",
+          "hint": null,
+          "minReward": "$175",
+          "maxReward": "$6,000",
+          "compensationSummary": null,
+          "compensationHint": null
+        },
+        "isDemo": false,
+        "scopeRank": 4,
+        "isBanned": false,
+        "isFollowing": false,
+        "industryName": "Technology",
+        "accessStatus": "open",
+        "paymentAllocationUrl": null,
+        "badgeVariant": null,
+        "endsAt": null,
+        "productEngagementType": {
+          "label": "Bug Bounty",
+          "iconVariant": "bug-bounty"
+        },
+        "subscriptionUrl": "/simplisafe/engagement_subscribers",
+        "isPrivate": false,
+        "serviceLevel": "Platform"
+      }
+    },
+    {
       "slug": "OpenAI",
       "name": "OpenAI",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/openai",
       "source": {
         "name": "OpenAI",
         "tagline": "OpenAI is an AI research and deployment company. Our mission is to ensure that artificial general intelligence benefits all of humanity.",
@@ -3707,7 +3743,7 @@
     {
       "slug": "Aiven_Managed_Bug_Bounty",
       "name": "Aiven Managed Bug Bounty",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/aiven-mbb-og",
       "source": {
         "name": "Aiven Managed Bug Bounty",
         "tagline": "Aiven is a trusted open source data platform for everyone. Please submit your findings to this Bug Bounty program.",
@@ -3741,45 +3777,9 @@
       }
     },
     {
-      "slug": "SimpliSafe_Managed_Bug_Bounty_Engagement",
-      "name": "SimpliSafe Managed Bug Bounty Engagement",
-      "url": "",
-      "source": {
-        "name": "SimpliSafe Managed Bug Bounty Engagement",
-        "tagline": "SimpliSafe designs award-winning smart home security systems that are wireless, affordable and user-friendly. Their seamless 24/7 professional monitoring protects 4 million people without the long-term contracts and sky-high prices of traditional alarm companies.",
-        "briefUrl": "/engagements/simplisafe",
-        "backgroundColor": "#eaa339",
-        "logoUrl": "https://logos.bugcrowdusercontent.com/logos/157e/50bd/b5a447d6/1a07685696e9b62d5c9083b993805278_simplisafe_logo.png",
-        "rewardSummary": {
-          "summary": "$175 - $6,000",
-          "hint": null,
-          "minReward": "$175",
-          "maxReward": "$6,000",
-          "compensationSummary": null,
-          "compensationHint": null
-        },
-        "isDemo": false,
-        "scopeRank": 4,
-        "isBanned": false,
-        "isFollowing": false,
-        "industryName": "Technology",
-        "accessStatus": "open",
-        "paymentAllocationUrl": null,
-        "badgeVariant": null,
-        "endsAt": null,
-        "productEngagementType": {
-          "label": "Bug Bounty",
-          "iconVariant": "bug-bounty"
-        },
-        "subscriptionUrl": "/simplisafe/engagement_subscribers",
-        "isPrivate": false,
-        "serviceLevel": "Platform"
-      }
-    },
-    {
       "slug": "Block_Open_Source",
       "name": "Block Open Source",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/blockopensource",
       "source": {
         "name": "Block Open Source",
         "tagline": "Block OSS projects from Square, Cash App, and Afterpay Github organizations",
@@ -3815,7 +3815,7 @@
     {
       "slug": "Acorns_Grow_Inc",
       "name": "Acorns Grow, Inc.",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/acorns",
       "source": {
         "name": "Acorns Grow, Inc.",
         "tagline": "Acorns is a smart money app and debit card that helps kids grow their money skills — and their money — while they grow up.",
@@ -3851,7 +3851,7 @@
     {
       "slug": "Latitude_Financial_Services_Bug_Bounty",
       "name": "Latitude Financial Services Bug Bounty ",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/latitude-financial-service-bugbounty",
       "source": {
         "name": "Latitude Financial Services Bug Bounty ",
         "tagline": "We're revolutionising how people borrow money so our customers can live better with good money habits. Please submit your findings to this Bug Bounty Program.",
@@ -3887,7 +3887,7 @@
     {
       "slug": "Railsware",
       "name": "Railsware",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/railsware",
       "source": {
         "name": "Railsware",
         "tagline": "Railsware",
@@ -3923,7 +3923,7 @@
     {
       "slug": "Release_Management_by_Y2_ENGR",
       "name": "Release Management (by Y2 ENGR)",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/releasemanagement",
       "source": {
         "name": "Release Management (by Y2 ENGR)",
         "tagline": "Bug Bounty Program",
@@ -3959,7 +3959,7 @@
     {
       "slug": "FindOut_InfoVis_AB_-_Marketplace_Bug_Bounty_Program",
       "name": "FindOut InfoVis AB - Marketplace Bug Bounty Program",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/FindOut-infovis",
       "source": {
         "name": "FindOut InfoVis AB - Marketplace Bug Bounty Program",
         "tagline": "Please submit your findings to our program!",
@@ -3995,7 +3995,7 @@
     {
       "slug": "HeroCoders_Apps",
       "name": "HeroCoders Apps",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/herocoders",
       "source": {
         "name": "HeroCoders Apps",
         "tagline": "HeroCoder's bug bounty program",
@@ -4031,7 +4031,7 @@
     {
       "slug": "codecentric_AG_-_Marketplace_Bug_Bounty_Program",
       "name": "codecentric AG - Marketplace Bug Bounty Program",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/codecentric",
       "source": {
         "name": "codecentric AG - Marketplace Bug Bounty Program",
         "tagline": "As an expert in custom software development, codecentric AG is a leader in agile software development and innovative technologies in Germany.",
@@ -4067,7 +4067,7 @@
     {
       "slug": "J-Tricks_-_Marketplace_Bug_Bounty_Program",
       "name": "J-Tricks - Marketplace Bug Bounty Program",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/j-tricks",
       "source": {
         "name": "J-Tricks - Marketplace Bug Bounty Program",
         "tagline": "Proud developer of JQLT Tricks, Simplified Planner and Atla-Search Jira add-ons.",
@@ -4103,7 +4103,7 @@
     {
       "slug": "Dutch_Beginners_ZZP_Marketplace_Managed_Bug_Bounty_Engagement",
       "name": "Dutch Beginners ZZP Marketplace Managed Bug Bounty Engagement",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/dutch-beginners-market",
       "source": {
         "name": "Dutch Beginners ZZP Marketplace Managed Bug Bounty Engagement",
         "tagline": "Please submit your findings to this Managed Bug Bounty Engagement.",
@@ -4139,7 +4139,7 @@
     {
       "slug": "Prosus",
       "name": "Prosus",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/prosus-og",
       "source": {
         "name": "Prosus",
         "tagline": "Prosus",
@@ -4175,7 +4175,7 @@
     {
       "slug": "New_Blue_Website_NBW_-_VWFS_Bug_Bounty_Program",
       "name": "New Blue Website (NBW) - VWFS Bug Bounty Program",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/volkswagen-vwfs-mbb-og",
       "source": {
         "name": "New Blue Website (NBW) - VWFS Bug Bounty Program",
         "tagline": "VW Financial Services is the largest provider of automotive financial services worldwide.  VW Financial Services owe their success to our employees, who deploy their knowledge, talents and energy for the good of our company day in and day out.",
@@ -4211,7 +4211,7 @@
     {
       "slug": "Skroutz_Public_Managed_Bug_Bounty",
       "name": "Skroutz Public Managed Bug Bounty",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/skroutz",
       "source": {
         "name": "Skroutz Public Managed Bug Bounty",
         "tagline": "Skroutz",
@@ -4247,7 +4247,7 @@
     {
       "slug": "Kantega_SSO",
       "name": "Kantega SSO",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/kantega",
       "source": {
         "name": "Kantega SSO",
         "tagline": "Submit your finding to Kantega SSO's bug bounty",
@@ -4283,7 +4283,7 @@
     {
       "slug": "NEOGOV_Public_Assets",
       "name": "NEOGOV Public Assets",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/neohrms",
       "source": {
         "name": "NEOGOV Public Assets",
         "tagline": "Human Resource Software, SaaS & Cloud Solutions",
@@ -4319,7 +4319,7 @@
     {
       "slug": "ClassDojo",
       "name": "ClassDojo",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/classdojo",
       "source": {
         "name": "ClassDojo",
         "tagline": "ClassDojo is on a mission to help every teacher create an incredible classroom",
@@ -4353,45 +4353,9 @@
       }
     },
     {
-      "slug": "Navarambh",
-      "name": "Navarambh",
-      "url": "",
-      "source": {
-        "name": "Navarambh",
-        "tagline": "Submit your finding to Navarambh's ",
-        "briefUrl": "/engagements/navarambh",
-        "backgroundColor": "#ffffff",
-        "logoUrl": "https://logos.bugcrowdusercontent.com/logos/ccd4/6e7b/172a48b9/f16098c7984788359145ac587d9d0efa_navaram.png",
-        "rewardSummary": {
-          "summary": "$100 - $1,500",
-          "hint": null,
-          "minReward": "$100",
-          "maxReward": "$1,500",
-          "compensationSummary": null,
-          "compensationHint": null
-        },
-        "isDemo": false,
-        "scopeRank": 1,
-        "isBanned": false,
-        "isFollowing": false,
-        "industryName": null,
-        "accessStatus": "open",
-        "paymentAllocationUrl": null,
-        "badgeVariant": null,
-        "endsAt": null,
-        "productEngagementType": {
-          "label": "Bug Bounty",
-          "iconVariant": "bug-bounty"
-        },
-        "subscriptionUrl": "/navarambh/engagement_subscribers",
-        "isPrivate": false,
-        "serviceLevel": "Platform"
-      }
-    },
-    {
       "slug": "CoinDesk.com",
       "name": "CoinDesk.com",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/coindesk-mbb-og",
       "source": {
         "name": "CoinDesk.com",
         "tagline": "Help Secure CoinDesk - an award-winning media outlet that covers the cryptocurrency industry",
@@ -4427,7 +4391,7 @@
     {
       "slug": "VR_Public_Managed_Bug_Bounty_Engagement",
       "name": "VR Public Managed Bug Bounty Engagement",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/vr-group-mbb-og1",
       "source": {
         "name": "VR Public Managed Bug Bounty Engagement",
         "tagline": "VR, a Finnish state-owned company, focuses on responsible transport, ensuring smooth daily and leisure travel, transporting 23.4 million tonnes of goods in 2023, and promoting well-being through electric rail and city traffic.",
@@ -4463,7 +4427,7 @@
     {
       "slug": "AppFox",
       "name": "AppFox",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/automationconsultants",
       "source": {
         "name": "AppFox",
         "tagline": "Submit your bugs to AppFox",
@@ -4499,7 +4463,7 @@
     {
       "slug": "Asana",
       "name": "Asana",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/asana",
       "source": {
         "name": "Asana",
         "tagline": "We're empowering teams to do great things together.",
@@ -4535,7 +4499,7 @@
     {
       "slug": "Pexels",
       "name": "Pexels",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/pexels",
       "source": {
         "name": "Pexels",
         "tagline": "The best free stock photos, royalty free images & videos shared by creators. Help us secure Pexels, we are part of the Canva family!",
@@ -4571,7 +4535,7 @@
     {
       "slug": "ProjectBalm",
       "name": "ProjectBalm",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/projectbalm",
       "source": {
         "name": "ProjectBalm",
         "tagline": "Please submit your findings to Project Balm's bug bounty",
@@ -4607,7 +4571,7 @@
     {
       "slug": "Indeed",
       "name": "Indeed",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/indeed",
       "source": {
         "name": "Indeed",
         "tagline": "We help people get jobs.",
@@ -4643,7 +4607,7 @@
     {
       "slug": "Upwork",
       "name": "Upwork",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/upwork",
       "source": {
         "name": "Upwork",
         "tagline": "Upwork invites researchers to test our marketplace and apps to ensure a secure, vulnerability-free platform for our users",
@@ -4679,7 +4643,7 @@
     {
       "slug": "Glassdoor_Managed_Bug_Bounty_Engagement",
       "name": "Glassdoor Managed Bug Bounty Engagement",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/glassdoor-ogbb",
       "source": {
         "name": "Glassdoor Managed Bug Bounty Engagement",
         "tagline": "Find the right job for you, fast.",
@@ -4715,7 +4679,7 @@
     {
       "slug": "Flourish",
       "name": "Flourish",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/flourish",
       "source": {
         "name": "Flourish",
         "tagline": " Create stunning charts, maps and interactive content that engage and inspire - instantly. Help secure the Flourish, we are part of the Canva family!! ",
@@ -4751,7 +4715,7 @@
     {
       "slug": "REA_Group_realestate.com.au_realcommercial.com.au_property.com.au",
       "name": "REA Group | realestate.com.au, realcommercial.com.au, property.com.au",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/rea-mbb-og",
       "source": {
         "name": "REA Group | realestate.com.au, realcommercial.com.au, property.com.au",
         "tagline": "REA Group is a digital business with more than 3,300 people working to change the way the world experiences property. With brands like realestate.com.au, realcommercial.com.au, property.com.au, and others, we provide services such as property listings and data, valuation and estimates, home financing, and more.",
@@ -4787,7 +4751,7 @@
     {
       "slug": "RadBee_Ltd",
       "name": "RadBee Ltd.",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/radbee",
       "source": {
         "name": "RadBee Ltd.",
         "tagline": "RadBee Ltd",
@@ -4821,45 +4785,9 @@
       }
     },
     {
-      "slug": "Aelbox_Marketplace_Bug_Bounty",
-      "name": "Aelbox Marketplace Bug Bounty",
-      "url": "",
-      "source": {
-        "name": "Aelbox Marketplace Bug Bounty",
-        "tagline": "Submit to Aelbox!",
-        "briefUrl": "/engagements/aelbox",
-        "backgroundColor": "#ffffff",
-        "logoUrl": "https://logos.bugcrowdusercontent.com/logos/458d/f838/66a4af55/66e77d7672678960402f43acfb92fe4e_1524774447165.png",
-        "rewardSummary": {
-          "summary": "$100 - $1,500",
-          "hint": null,
-          "minReward": "$100",
-          "maxReward": "$1,500",
-          "compensationSummary": null,
-          "compensationHint": null
-        },
-        "isDemo": false,
-        "scopeRank": 1,
-        "isBanned": false,
-        "isFollowing": false,
-        "industryName": "Computer Software",
-        "accessStatus": "open",
-        "paymentAllocationUrl": null,
-        "badgeVariant": null,
-        "endsAt": null,
-        "productEngagementType": {
-          "label": "Bug Bounty",
-          "iconVariant": "bug-bounty"
-        },
-        "subscriptionUrl": "/aelbox/engagement_subscribers",
-        "isPrivate": false,
-        "serviceLevel": "Platform"
-      }
-    },
-    {
       "slug": "Bitdefender",
       "name": "Bitdefender",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/bitdefender",
       "source": {
         "name": "Bitdefender",
         "tagline": "Cybersecurity Solutions for Business and Personal Use",
@@ -4893,9 +4821,81 @@
       }
     },
     {
+      "slug": "Aelbox_Marketplace_Bug_Bounty",
+      "name": "Aelbox Marketplace Bug Bounty",
+      "url": "https://bugcrowd.com/engagements/aelbox",
+      "source": {
+        "name": "Aelbox Marketplace Bug Bounty",
+        "tagline": "Submit to Aelbox!",
+        "briefUrl": "/engagements/aelbox",
+        "backgroundColor": "#ffffff",
+        "logoUrl": "https://logos.bugcrowdusercontent.com/logos/458d/f838/66a4af55/66e77d7672678960402f43acfb92fe4e_1524774447165.png",
+        "rewardSummary": {
+          "summary": "$100 - $1,500",
+          "hint": null,
+          "minReward": "$100",
+          "maxReward": "$1,500",
+          "compensationSummary": null,
+          "compensationHint": null
+        },
+        "isDemo": false,
+        "scopeRank": 1,
+        "isBanned": false,
+        "isFollowing": false,
+        "industryName": "Computer Software",
+        "accessStatus": "open",
+        "paymentAllocationUrl": null,
+        "badgeVariant": null,
+        "endsAt": null,
+        "productEngagementType": {
+          "label": "Bug Bounty",
+          "iconVariant": "bug-bounty"
+        },
+        "subscriptionUrl": "/aelbox/engagement_subscribers",
+        "isPrivate": false,
+        "serviceLevel": "Platform"
+      }
+    },
+    {
+      "slug": "Navarambh",
+      "name": "Navarambh",
+      "url": "https://bugcrowd.com/engagements/navarambh",
+      "source": {
+        "name": "Navarambh",
+        "tagline": "Submit your finding to Navarambh's ",
+        "briefUrl": "/engagements/navarambh",
+        "backgroundColor": "#ffffff",
+        "logoUrl": "https://logos.bugcrowdusercontent.com/logos/ccd4/6e7b/172a48b9/f16098c7984788359145ac587d9d0efa_navaram.png",
+        "rewardSummary": {
+          "summary": "$100 - $1,500",
+          "hint": null,
+          "minReward": "$100",
+          "maxReward": "$1,500",
+          "compensationSummary": null,
+          "compensationHint": null
+        },
+        "isDemo": false,
+        "scopeRank": 1,
+        "isBanned": false,
+        "isFollowing": false,
+        "industryName": null,
+        "accessStatus": "open",
+        "paymentAllocationUrl": null,
+        "badgeVariant": null,
+        "endsAt": null,
+        "productEngagementType": {
+          "label": "Bug Bounty",
+          "iconVariant": "bug-bounty"
+        },
+        "subscriptionUrl": "/navarambh/engagement_subscribers",
+        "isPrivate": false,
+        "serviceLevel": "Platform"
+      }
+    },
+    {
       "slug": "oDesk",
       "name": "oDesk ",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/odesk",
       "source": {
         "name": "oDesk ",
         "tagline": "Get more done…",
@@ -4924,7 +4924,7 @@
     {
       "slug": "Kiteworks",
       "name": "Kiteworks",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/kiteworks-public",
       "source": {
         "name": "Kiteworks",
         "tagline": "Help Secure Kiteworks",
@@ -4960,7 +4960,7 @@
     {
       "slug": "Orderly_Network_Public_Managed_Bug_Bounty_Engagement",
       "name": "Orderly Network Public Managed Bug Bounty Engagement",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/orderlynetwork-mbb-og2",
       "source": {
         "name": "Orderly Network Public Managed Bug Bounty Engagement",
         "tagline": "Orderly Network is a CLOB infrastructure that unifies liquidity across blockchains, transforming DeFi by combining DEX transparency and composability with CEX speed and performance.",
@@ -4996,7 +4996,7 @@
     {
       "slug": "Directly",
       "name": "Directly",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/directly",
       "source": {
         "name": "Directly",
         "tagline": "CX Automation",
@@ -5032,7 +5032,7 @@
     {
       "slug": "TIDAL",
       "name": "TIDAL",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/tidal-bugbounty",
       "source": {
         "name": "TIDAL",
         "tagline": "TIDAL is a global music streaming platform bringing fans closer to artists through unique experiences and the highest sound quality.",
@@ -5068,7 +5068,7 @@
     {
       "slug": "Council_on_Foreign_Relations",
       "name": "Council on Foreign Relations",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/cfr",
       "source": {
         "name": "Council on Foreign Relations",
         "tagline": "“To afford a continuous conference on international questions affecting the United States...”",
@@ -5104,7 +5104,7 @@
     {
       "slug": "Shinetech_Software_Inc_Marketplace_Managed_Bug_Bounty_Engagement",
       "name": "Shinetech Software Inc Marketplace Managed Bug Bounty Engagement ",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/shinetech-software-market",
       "source": {
         "name": "Shinetech Software Inc Marketplace Managed Bug Bounty Engagement ",
         "tagline": "Please submit your findings to this Managed Bug Bounty Engagement.",
@@ -5140,7 +5140,7 @@
     {
       "slug": "Opsgenie",
       "name": "Opsgenie",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/opsgenie",
       "source": {
         "name": "Opsgenie",
         "tagline": "Opsgenie is a modern incident management platform for operating always-on services, empowering Dev & Ops teams to plan for service disruptions and stay in control during incidents.",
@@ -5176,7 +5176,7 @@
     {
       "slug": "StonikByte",
       "name": "StonikByte",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/stonikbyte",
       "source": {
         "name": "StonikByte",
         "tagline": "StonikByte's Bug Bounty",
@@ -5212,7 +5212,7 @@
     {
       "slug": "OST_Consulting_SRL_Marketplace_Managed_Bug_Bounty_Engagement",
       "name": "OST Consulting SRL Marketplace Managed Bug Bounty Engagement ",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/ost-consulting-market",
       "source": {
         "name": "OST Consulting SRL Marketplace Managed Bug Bounty Engagement ",
         "tagline": "Please submit your findings to this Managed Bug Bounty Engagement.",
@@ -5248,7 +5248,7 @@
     {
       "slug": "Entain_Public_Managed_Bug_Bounty_Engagement_2024",
       "name": "Entain Public Managed Bug Bounty Engagement 2024",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/entain-public-mbb-og",
       "source": {
         "name": "Entain Public Managed Bug Bounty Engagement 2024",
         "tagline": "One of the world’s largest sports betting and gaming groups ",
@@ -5284,7 +5284,7 @@
     {
       "slug": "Blofin_Crypto_Managed_Bug_Bounty_Engagement",
       "name": "Blofin Crypto Managed Bug Bounty Engagement",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/blofin-crypto-mbb-og",
       "source": {
         "name": "Blofin Crypto Managed Bug Bounty Engagement",
         "tagline": "BloFin offers the best service on the focused perps & futures that the market pays most attention to.",
@@ -5320,7 +5320,7 @@
     {
       "slug": "TheFork_Managed_Bug_Bounty_Engagement",
       "name": "TheFork Managed Bug Bounty Engagement",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/thefork-mbb-og",
       "source": {
         "name": "TheFork Managed Bug Bounty Engagement",
         "tagline": "TheFork",
@@ -5356,7 +5356,7 @@
     {
       "slug": "Thales_Cyber_Security_Products_Bug_Bounty",
       "name": "Thales Cyber Security Products Bug Bounty",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/imperva-mbb",
       "source": {
         "name": "Thales Cyber Security Products Bug Bounty",
         "tagline": "Thales invites security researchers to identify vulnerabilities in its Cyber Security Products and related services.",
@@ -5392,7 +5392,7 @@
     {
       "slug": "Bitdefender_Box_v2",
       "name": "Bitdefender Box v2",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/bitdefenderbox2",
       "source": {
         "name": "Bitdefender Box v2",
         "tagline": "Internet security solution that incorporates hardware, cloud and software designed to protect your smart home and your family.",
@@ -5428,7 +5428,7 @@
     {
       "slug": "Meetical",
       "name": "Meetical",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/meetical",
       "source": {
         "name": "Meetical",
         "tagline": "Meetical's Bug Bounty ",
@@ -5464,7 +5464,7 @@
     {
       "slug": "DevAcrobats",
       "name": "DevAcrobats",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/devacrobats-market",
       "source": {
         "name": "DevAcrobats",
         "tagline": "Apps for Jira to create custom charts, reports, KPIs, team activity history, and more dashboard analytics",
@@ -5500,7 +5500,7 @@
     {
       "slug": "Caelor_Group",
       "name": "Caelor Group",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/caelor-group-market",
       "source": {
         "name": "Caelor Group",
         "tagline": "Please submit your finding to Caelor's bug bounty program",
@@ -5536,7 +5536,7 @@
     {
       "slug": "Statuspage",
       "name": "Statuspage",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/statuspage",
       "source": {
         "name": "Statuspage",
         "tagline": "Hosted status pages for SaaS, infrastructure, and API-based companies",
@@ -5572,7 +5572,7 @@
     {
       "slug": "Bloompeak_s_Bug_Bounty",
       "name": "Bloompeak's Bug Bounty",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/bloompeak",
       "source": {
         "name": "Bloompeak's Bug Bounty",
         "tagline": "Submit your finding to Bloompeak's bug bounty",
@@ -5608,7 +5608,7 @@
     {
       "slug": "Plusgrade_Loyalty_Public_Program",
       "name": "Plusgrade Loyalty Public Program",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/plusgrade-mbb-public",
       "source": {
         "name": "Plusgrade Loyalty Public Program",
         "tagline": "Plusgrade powers the global travel industry with ancillary offerings and loyalty expertise to create incredible travel experiences and new revenue opportunities.",
@@ -5644,7 +5644,7 @@
     {
       "slug": "Izymes",
       "name": "Izymes",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/izymes",
       "source": {
         "name": "Izymes",
         "tagline": "Test Izyme's Bitbucket server apps!",
@@ -5680,7 +5680,7 @@
     {
       "slug": "iRobot",
       "name": "iRobot",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/irobot",
       "source": {
         "name": "iRobot",
         "tagline": "Your Partner for a Cleaner Home",
@@ -5716,7 +5716,7 @@
     {
       "slug": "55_Degrees",
       "name": "55 Degrees",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/fiftyfivedegrees",
       "source": {
         "name": "55 Degrees",
         "tagline": "Test your skills on 55 Degrees's program!",
@@ -5752,7 +5752,7 @@
     {
       "slug": "The_Plugin_People",
       "name": "The Plugin People",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/plugin-people",
       "source": {
         "name": "The Plugin People",
         "tagline": "Looking for bugs in our Cloud and legacy DataCenter apps",
@@ -5788,7 +5788,7 @@
     {
       "slug": "Magic_Apps_Marketplace_Bug_Bounty",
       "name": "Magic Apps Marketplace Bug Bounty",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/magic-apps",
       "source": {
         "name": "Magic Apps Marketplace Bug Bounty",
         "tagline": "Submit your findings to our program!",
@@ -5824,7 +5824,7 @@
     {
       "slug": "BOJA_Consulting_Bug_Bounty",
       "name": "BOJA Consulting Bug Bounty",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/boja",
       "source": {
         "name": "BOJA Consulting Bug Bounty",
         "tagline": "Bug Bounty!",
@@ -5860,7 +5860,7 @@
     {
       "slug": "Moneytree_KK",
       "name": "Moneytree KK",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/moneytreekkog",
       "source": {
         "name": "Moneytree KK",
         "tagline": "Your Lifetime Financial Record",
@@ -5896,7 +5896,7 @@
     {
       "slug": "Dell_Technologies_Application_Bug_Bounty",
       "name": "Dell Technologies Application Bug Bounty",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/dell-com",
       "source": {
         "name": "Dell Technologies Application Bug Bounty",
         "tagline": "Giving you what you need to securely connect, produce, and collaborate; anywhere at any time.",
@@ -5932,7 +5932,7 @@
     {
       "slug": "agile_doyens",
       "name": "agile doyens",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/agiledoyens-market",
       "source": {
         "name": "agile doyens",
         "tagline": "Providing you with agile transformation services that make a difference",
@@ -5968,7 +5968,7 @@
     {
       "slug": "lululemon",
       "name": "lululemon",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/lululemon",
       "source": {
         "name": "lululemon",
         "tagline": "Breathe easy, it's on us.",
@@ -6004,7 +6004,7 @@
     {
       "slug": "Trello",
       "name": "Trello",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/trello",
       "source": {
         "name": "Trello",
         "tagline": "Trello keeps track of everything, from the big picture to the minute details.",
@@ -6040,7 +6040,7 @@
     {
       "slug": "USAA",
       "name": "USAA",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/usaa",
       "source": {
         "name": "USAA",
         "tagline": "We proudly serve millions of military members and their families with competitive rates on insurance, banking and investment services.",
@@ -6076,7 +6076,7 @@
     {
       "slug": "Unity_Technologies",
       "name": "Unity Technologies",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/unity",
       "source": {
         "name": "Unity Technologies",
         "tagline": "Unity brings state-of-the-art, affordable multiplatform tools and services to developers of interactive content everywhere.",
@@ -6112,7 +6112,7 @@
     {
       "slug": "Navan",
       "name": "Navan",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/navan",
       "source": {
         "name": "Navan",
         "tagline": "Help secure Navan",
@@ -6148,7 +6148,7 @@
     {
       "slug": "Etsy",
       "name": "Etsy",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/etsy",
       "source": {
         "name": "Etsy",
         "tagline": "Help keep buyers and sellers across the world safe!",
@@ -6184,7 +6184,7 @@
     {
       "slug": "Appliances_-_Barracuda_Networks_Inc",
       "name": "Appliances - Barracuda Networks, Inc.",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/barracuda",
       "source": {
         "name": "Appliances - Barracuda Networks, Inc.",
         "tagline": "Your Journey, Secured.",
@@ -6213,7 +6213,7 @@
     {
       "slug": "Cappsule_Sarl_-_Marketplace_Bug_Bounty_Program",
       "name": "Cappsule Sarl - Marketplace Bug Bounty Program",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/cappsule-sarl",
       "source": {
         "name": "Cappsule Sarl - Marketplace Bug Bounty Program",
         "tagline": "Cappsule is an innovative technology company specializing in developing high-quality Jira addons to enhance productivity, streamline project management, and simplify communication within organizations.",
@@ -6249,7 +6249,7 @@
     {
       "slug": "SpaceX_Starlink",
       "name": "SpaceX/Starlink",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/spacex",
       "source": {
         "name": "SpaceX/Starlink",
         "tagline": "Help Secure SpaceX and Starlink!",
@@ -6285,7 +6285,7 @@
     {
       "slug": "AI_Apps_Marketplace_Bug_Bounty_Program",
       "name": "AI | Apps+ Marketplace Bug Bounty Program",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/apps-plus2",
       "source": {
         "name": "AI | Apps+ Marketplace Bug Bounty Program",
         "tagline": "Simple apps you'll 😍",
@@ -6321,7 +6321,7 @@
     {
       "slug": "Felix_Health_Managed_Bug_Bounty_Engagement",
       "name": "Felix Health Managed Bug Bounty Engagement",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/felix-health-mbb-og",
       "source": {
         "name": "Felix Health Managed Bug Bounty Engagement",
         "tagline": "Felix aims to provide easier access to lifestyle healthcare, introducing a new model of care to change behaviors, attitudes, and conventions around personal health.",
@@ -6357,7 +6357,7 @@
     {
       "slug": "SolDevelo",
       "name": "SolDevelo",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/soldevelo",
       "source": {
         "name": "SolDevelo",
         "tagline": "Submit your finding to SolDevelo's bug bounty",
@@ -6393,7 +6393,7 @@
     {
       "slug": "Revyz_-_Marketplace_Bug_Bounty_Program",
       "name": "Revyz - Marketplace Bug Bounty Program ",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/revyz",
       "source": {
         "name": "Revyz - Marketplace Bug Bounty Program ",
         "tagline": "Automatic backups and stress-free data recovery for your Jira Software !",
@@ -6429,7 +6429,7 @@
     {
       "slug": "codefortynine",
       "name": "codefortynine",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/codefortynine",
       "source": {
         "name": "codefortynine",
         "tagline": "Test codefortynine's targets!",
@@ -6465,7 +6465,7 @@
     {
       "slug": "Amoeboids",
       "name": "Amoeboids",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/amoeboids",
       "source": {
         "name": "Amoeboids",
         "tagline": "Submit your finding to Amoeboids' bug bounty program",
@@ -6501,7 +6501,7 @@
     {
       "slug": "Auth0_by_Okta",
       "name": "Auth0 by Okta",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/auth0-okta",
       "source": {
         "name": "Auth0 by Okta",
         "tagline": "We provide a universal authentication & authorization platform for web, mobile, and legacy applications.",
@@ -6537,7 +6537,7 @@
     {
       "slug": "Shipwire",
       "name": "Shipwire",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/shipwire",
       "source": {
         "name": "Shipwire",
         "tagline": "Shipwire's Bug Bounty Program",
@@ -6566,7 +6566,7 @@
     {
       "slug": "Seek.com",
       "name": "Seek.com",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/seek-com",
       "source": {
         "name": "Seek.com",
         "tagline": "SEEK is a diverse group of companies that have a unified purpose to help people live more fulfilling and productive working lives and help organisations succeed.",
@@ -6602,7 +6602,7 @@
     {
       "slug": "Gliffy",
       "name": "Gliffy",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/gliffy",
       "source": {
         "name": "Gliffy",
         "tagline": "Submit your bugs to Gliffy's bug bounty program",
@@ -6638,7 +6638,7 @@
     {
       "slug": "celix_Solutions_GmbH_Marketplace_Bug_Bounty_Program",
       "name": "celix Solutions GmbH Marketplace Bug Bounty Program",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/celix-solutions-market",
       "source": {
         "name": "celix Solutions GmbH Marketplace Bug Bounty Program",
         "tagline": "celix Solutions, an Austrian Atlassian Platinum Solution Partner, provides tailored solutions for Agile Software Development, DevOps, Service Management, and collaboration in business teams, enabling employees to unlock their full potential.",
@@ -6674,7 +6674,7 @@
     {
       "slug": "Xfinity_Home_xFi",
       "name": "Xfinity Home & xFi",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/xfinity-home",
       "source": {
         "name": "Xfinity Home & xFi",
         "tagline": "Xfinity Home gives you peace of mind with a total home security and automation solution. With Xfinity xFi, you can personalize and control your home WiFi network. Together, they provide an in-home experience that is simple, easy, and awesome.",
@@ -6710,7 +6710,7 @@
     {
       "slug": "Bullish.com",
       "name": "Bullish.com",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/bullish",
       "source": {
         "name": "Bullish.com",
         "tagline": "Help Secure Bullish - a new breed of exchange",
@@ -6746,7 +6746,7 @@
     {
       "slug": "Vico_Marketplace_Bug_Bounty",
       "name": "Vico Marketplace Bug Bounty",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/vicosoft",
       "source": {
         "name": "Vico Marketplace Bug Bounty",
         "tagline": "Submit your report here!",
@@ -6782,7 +6782,7 @@
     {
       "slug": "Cvent_Bug_Bounty",
       "name": "Cvent Bug Bounty ",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/cvent-bb-og",
       "source": {
         "name": "Cvent Bug Bounty ",
         "tagline": "Cvent provides easy-to-use, integrated technology solutions to maximize the impact of meetings and events of all sizes. We help organizations plan and market events, execute onsite, engage audiences, and measure and analyze results. ",
@@ -6818,7 +6818,7 @@
     {
       "slug": "weweave_GmbH_Marketplace_Bug_Bounty",
       "name": "weweave GmbH Marketplace Bug Bounty",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/we-weave",
       "source": {
         "name": "weweave GmbH Marketplace Bug Bounty",
         "tagline": "At weweave, we develop software that strives for making your work more comfortable. ",
@@ -6854,7 +6854,7 @@
     {
       "slug": "Colined",
       "name": "Colined",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/colined",
       "source": {
         "name": "Colined",
         "tagline": "Come participate in Colined's bug bounty porgram",
@@ -6890,7 +6890,7 @@
     {
       "slug": "Vectors_Bug_Bounty",
       "name": "Vectors Bug Bounty ",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/vectors-marketplace",
       "source": {
         "name": "Vectors Bug Bounty ",
         "tagline": "We develop Atlassian Cloud Apps providing use cases around collaboration and content management within Confluence.",
@@ -6926,7 +6926,7 @@
     {
       "slug": "Avisi_Marketplace_Bug_Bounty_Program",
       "name": "Avisi Marketplace Bug Bounty Program",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/avisi",
       "source": {
         "name": "Avisi Marketplace Bug Bounty Program",
         "tagline": "Submit your finding to Avisi Apps' bug bounty program",
@@ -6960,45 +6960,9 @@
       }
     },
     {
-      "slug": "Deview_Studios_Marketplace_Managed_Bug_Bounty_Engagement",
-      "name": "Deview Studios Marketplace Managed Bug Bounty Engagement",
-      "url": "",
-      "source": {
-        "name": "Deview Studios Marketplace Managed Bug Bounty Engagement",
-        "tagline": "Our mission is to create best-in-class productivity tools for small and large businesses",
-        "briefUrl": "/engagements/deviewstudios-market",
-        "backgroundColor": "#fff",
-        "logoUrl": "https://logos.bugcrowdusercontent.com/logos/38fe/e027/e3ba5f44/7c54140ee237117b7239584ab632f8b6_deview_studios_logo.jpeg",
-        "rewardSummary": {
-          "summary": "$100 - $1,500",
-          "hint": null,
-          "minReward": "$100",
-          "maxReward": "$1,500",
-          "compensationSummary": null,
-          "compensationHint": null
-        },
-        "isDemo": false,
-        "scopeRank": 1,
-        "isBanned": false,
-        "isFollowing": false,
-        "industryName": "Computer Software",
-        "accessStatus": "open",
-        "paymentAllocationUrl": null,
-        "badgeVariant": null,
-        "endsAt": null,
-        "productEngagementType": {
-          "label": "Bug Bounty",
-          "iconVariant": "bug-bounty"
-        },
-        "subscriptionUrl": "/deviewstudios-market/engagement_subscribers",
-        "isPrivate": false,
-        "serviceLevel": "Platform"
-      }
-    },
-    {
       "slug": "Ultra_Mobile_Public_Bug_Bounty_Engagement",
       "name": "Ultra Mobile Public Bug Bounty Engagement",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/ultramobile-public",
       "source": {
         "name": "Ultra Mobile Public Bug Bounty Engagement",
         "tagline": "Ultra Mobile is a telecom company with tech sensibilities, always iterating on our latest achievements to make better products, provide better service and better customer experience. Please submit your findings to this Bug Bounty Program.",
@@ -7034,7 +6998,7 @@
     {
       "slug": "META-INF",
       "name": "META-INF",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/metainfkft",
       "source": {
         "name": "META-INF",
         "tagline": "We are a well-known JIRA add-on developer, helping organizations to make the most out of their JIRA infrastructure. We have launched a bug bounty program to make our products and our clients' data more secure.",
@@ -7070,7 +7034,7 @@
     {
       "slug": "Elements",
       "name": "Elements",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/elements",
       "source": {
         "name": "Elements",
         "tagline": "Please submit your finding to Elements' bug bounty program",
@@ -7106,7 +7070,7 @@
     {
       "slug": "Unisys_Managed_Bug_Bounty_Engagement",
       "name": "Unisys Managed Bug Bounty Engagement",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/unisys-mbb-og",
       "source": {
         "name": "Unisys Managed Bug Bounty Engagement",
         "tagline": "Unisys is a global technology solutions company that empowers organizations worldwide with digital workplace, cloud, applications, infrastructure, enterprise computing, and business process solutions.",
@@ -7142,7 +7106,7 @@
     {
       "slug": "Optimizely",
       "name": "Optimizely",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/optimizely",
       "source": {
         "name": "Optimizely",
         "tagline": "Unlock Digital Potential",
@@ -7178,7 +7142,7 @@
     {
       "slug": "AgilePulse_Marketplace_Bug_Bounty_Program",
       "name": "AgilePulse Marketplace Bug Bounty Program",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/agile-pulse",
       "source": {
         "name": "AgilePulse Marketplace Bug Bounty Program",
         "tagline": "Our innovative products, like 'Agility Poker Planning', enhance team productivity and efficiency by integrating with Jira, revolutionizing issue estimation with a user-centric approach.",
@@ -7214,7 +7178,7 @@
     {
       "slug": "QuintoAndar_Managed_Bug_Bounty_Engagement",
       "name": "QuintoAndar Managed Bug Bounty Engagement",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/quintoandar",
       "source": {
         "name": "QuintoAndar Managed Bug Bounty Engagement",
         "tagline": "The QuintoAndar Group is the leading real estate ecosystem in Latin America, with a presence in Argentina, Brazil, Ecuador, Mexico, Panama and Peru. With 10 years of experience, Grupo QuintoAndar aims to help people love the place where they live.",
@@ -7250,7 +7214,7 @@
     {
       "slug": "Refined",
       "name": "Refined",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/refined2",
       "source": {
         "name": "Refined",
         "tagline": "Refined Bug Bounty Program",
@@ -7284,45 +7248,9 @@
       }
     },
     {
-      "slug": "Jora",
-      "name": "Jora",
-      "url": "",
-      "source": {
-        "name": "Jora",
-        "tagline": "Help Secure Jora",
-        "briefUrl": "/engagements/jora",
-        "backgroundColor": "#171a17",
-        "logoUrl": "https://logos.bugcrowdusercontent.com/logos/6eda/e559/439693f5/dce431212db88afa8537fb6e6ebebf12_image__18_.png",
-        "rewardSummary": {
-          "summary": "$50 - $2,500",
-          "hint": null,
-          "minReward": "$50",
-          "maxReward": "$2,500",
-          "compensationSummary": null,
-          "compensationHint": null
-        },
-        "isDemo": false,
-        "scopeRank": 1,
-        "isBanned": false,
-        "isFollowing": false,
-        "industryName": "Media",
-        "accessStatus": "open",
-        "paymentAllocationUrl": null,
-        "badgeVariant": null,
-        "endsAt": null,
-        "productEngagementType": {
-          "label": "Bug Bounty",
-          "iconVariant": "bug-bounty"
-        },
-        "subscriptionUrl": "/jora/engagement_subscribers",
-        "isPrivate": false,
-        "serviceLevel": "Platform"
-      }
-    },
-    {
       "slug": "BrowserStack_Inc._Marketplace_Managed_Bug_Bounty_Engagement",
       "name": "BrowserStack Inc. Marketplace Managed Bug Bounty Engagement",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/browserstack-market",
       "source": {
         "name": "BrowserStack Inc. Marketplace Managed Bug Bounty Engagement",
         "tagline": "The most comprehensive test platform with AI agents across the testing lifecycle. Open and flexible.",
@@ -7356,9 +7284,45 @@
       }
     },
     {
+      "slug": "Jora",
+      "name": "Jora",
+      "url": "https://bugcrowd.com/engagements/jora",
+      "source": {
+        "name": "Jora",
+        "tagline": "Help Secure Jora",
+        "briefUrl": "/engagements/jora",
+        "backgroundColor": "#171a17",
+        "logoUrl": "https://logos.bugcrowdusercontent.com/logos/6eda/e559/439693f5/dce431212db88afa8537fb6e6ebebf12_image__18_.png",
+        "rewardSummary": {
+          "summary": "$50 - $2,500",
+          "hint": null,
+          "minReward": "$50",
+          "maxReward": "$2,500",
+          "compensationSummary": null,
+          "compensationHint": null
+        },
+        "isDemo": false,
+        "scopeRank": 1,
+        "isBanned": false,
+        "isFollowing": false,
+        "industryName": "Media",
+        "accessStatus": "open",
+        "paymentAllocationUrl": null,
+        "badgeVariant": null,
+        "endsAt": null,
+        "productEngagementType": {
+          "label": "Bug Bounty",
+          "iconVariant": "bug-bounty"
+        },
+        "subscriptionUrl": "/jora/engagement_subscribers",
+        "isPrivate": false,
+        "serviceLevel": "Platform"
+      }
+    },
+    {
       "slug": "LastPass",
       "name": "LastPass",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/lastpass",
       "source": {
         "name": "LastPass",
         "tagline": "LastPass is a password manager and form filler which locally encrypts your sensitive data with a key that is not sent to LastPass",
@@ -7394,7 +7358,7 @@
     {
       "slug": "Balsamiq_for_Atlassian_Products",
       "name": "Balsamiq for Atlassian Products",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/balsamiq",
       "source": {
         "name": "Balsamiq for Atlassian Products",
         "tagline": "Balsamiq Bug Bounty Program for Atlassian Products",
@@ -7430,7 +7394,7 @@
     {
       "slug": "Soteri_Marketplace_Bug_Bounty",
       "name": "Soteri Marketplace Bug Bounty",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/soteri",
       "source": {
         "name": "Soteri Marketplace Bug Bounty",
         "tagline": "Soteri is a cloud security scanner. Please try to break us!",
@@ -7466,7 +7430,7 @@
     {
       "slug": "KuCoin_Managed_Bug_Bounty_Program",
       "name": "KuCoin Managed Bug Bounty Program",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/kucoin",
       "source": {
         "name": "KuCoin Managed Bug Bounty Program",
         "tagline": "KuCoin, a global cryptocurrency exchange based in Seychelles, offers over 700 digital assets, spot trading, margin trading, P2P fiat trading, futures trading, staking, and lending to 30 million users globally.",
@@ -7502,7 +7466,7 @@
     {
       "slug": "Consensus_by_CoinDesk",
       "name": "Consensus by CoinDesk",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/consensus-mbb-og",
       "source": {
         "name": "Consensus by CoinDesk",
         "tagline": "Help Secure Consensus - the most influential event in Web3 and digital assets",
@@ -7538,7 +7502,7 @@
     {
       "slug": "Elementor_Bug_Bounty_Program",
       "name": "Elementor: Bug Bounty Program",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/elementor",
       "source": {
         "name": "Elementor: Bug Bounty Program",
         "tagline": "Elementor is the best WordPress Website Builder, with over 10 million active installs.",
@@ -7574,7 +7538,7 @@
     {
       "slug": "RV_Softwares_Marketplace_Bug_Bounty_Program",
       "name": "RV Softwares Marketplace Bug Bounty Program",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/rv-softwares",
       "source": {
         "name": "RV Softwares Marketplace Bug Bounty Program",
         "tagline": "Please submit your findings to this Atlassian Marketplace Bug Bounty Program.",
@@ -7610,7 +7574,7 @@
     {
       "slug": "Litew8_GmbH_-_Marketplace_Bug_Bounty",
       "name": "Litew8 GmbH - Marketplace Bug Bounty ",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/litew8",
       "source": {
         "name": "Litew8 GmbH - Marketplace Bug Bounty ",
         "tagline": "Litew8 GmbH is a German marketplace vendor focused on delivering simple and intuitive app solutions for modern businesses. Please submit your findings to this Bug Bounty program.",
@@ -7646,7 +7610,7 @@
     {
       "slug": "Octopus",
       "name": "Octopus",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/octopus-og",
       "source": {
         "name": "Octopus",
         "tagline": "Octopus Bug Bounty Program",
@@ -7682,7 +7646,7 @@
     {
       "slug": "Marvelution",
       "name": "Marvelution",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/marvelutionbv",
       "source": {
         "name": "Marvelution",
         "tagline": "Marvelution",
@@ -7718,7 +7682,7 @@
     {
       "slug": "T-Mobile",
       "name": "T-Mobile",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/t-mobile",
       "source": {
         "name": "T-Mobile",
         "tagline": "Welcome to The Uncarrier. Are You With Us?",
@@ -7754,7 +7718,7 @@
     {
       "slug": "Monash_University_Bug_Bounty",
       "name": "Monash University Bug Bounty",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/monash-mbb",
       "source": {
         "name": "Monash University Bug Bounty",
         "tagline": "Monash University is Australia’s largest and most international university",
@@ -7790,7 +7754,7 @@
     {
       "slug": "Fivetran",
       "name": "Fivetran",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/fivetran-mbb-og",
       "source": {
         "name": "Fivetran",
         "tagline": "Fivetran automates data movement from disparate sources into your destination.",
@@ -7826,7 +7790,7 @@
     {
       "slug": "Digital_Rose_s_Marketplace_Bug_Bounty",
       "name": "Digital Rose's Marketplace Bug Bounty",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/digitalrose",
       "source": {
         "name": "Digital Rose's Marketplace Bug Bounty",
         "tagline": "Submit your finding !",
@@ -7860,81 +7824,9 @@
       }
     },
     {
-      "slug": "Atlassian",
-      "name": "Atlassian",
-      "url": "",
-      "source": {
-        "name": "Atlassian",
-        "tagline": "Collaboration tools for teams of all sizes",
-        "briefUrl": "/engagements/atlassian",
-        "backgroundColor": "#0052CC",
-        "logoUrl": "https://logos.bugcrowdusercontent.com/logos/28c0/23ec/6022bc42/ddca52b471e3ce27a2d600c0b9285b1b_bounty-logo-atlassian.png",
-        "rewardSummary": {
-          "summary": "$100 - $12,000",
-          "hint": null,
-          "minReward": "$100",
-          "maxReward": "$12,000",
-          "compensationSummary": null,
-          "compensationHint": null
-        },
-        "isDemo": false,
-        "scopeRank": 4,
-        "isBanned": false,
-        "isFollowing": false,
-        "industryName": "Computer Software",
-        "accessStatus": "open",
-        "paymentAllocationUrl": null,
-        "badgeVariant": null,
-        "endsAt": null,
-        "productEngagementType": {
-          "label": "Bug Bounty",
-          "iconVariant": "bug-bounty"
-        },
-        "subscriptionUrl": "/atlassian/engagement_subscribers",
-        "isPrivate": false,
-        "serviceLevel": "Platform"
-      }
-    },
-    {
-      "slug": "Pinterest",
-      "name": "Pinterest",
-      "url": "",
-      "source": {
-        "name": "Pinterest",
-        "tagline": "Discover ideas for any project or interest, hand-picked by people like you.",
-        "briefUrl": "/engagements/pinterest",
-        "backgroundColor": "#BB0F23",
-        "logoUrl": "https://logos.bugcrowdusercontent.com/logos/9cbb/3d6c/8a2f4ae1/08821bdd27acd21bbdda328e9ae7b939_3e77fd82e5fb782e4730615b2eccb53a_unnamed.png",
-        "rewardSummary": {
-          "summary": "$200 - $25,000",
-          "hint": null,
-          "minReward": "$200",
-          "maxReward": "$25,000",
-          "compensationSummary": null,
-          "compensationHint": null
-        },
-        "isDemo": false,
-        "scopeRank": 4,
-        "isBanned": false,
-        "isFollowing": false,
-        "industryName": "Media",
-        "accessStatus": "open",
-        "paymentAllocationUrl": null,
-        "badgeVariant": null,
-        "endsAt": null,
-        "productEngagementType": {
-          "label": "Bug Bounty",
-          "iconVariant": "bug-bounty"
-        },
-        "subscriptionUrl": "/pinterest/engagement_subscribers",
-        "isPrivate": false,
-        "serviceLevel": "Platform"
-      }
-    },
-    {
       "slug": "Tyler_Technologies_Data_Insights_Tyler_Data_Platform_powered_by_Socrata",
       "name": "Tyler Technologies Data & Insights – Tyler Data Platform, powered by Socrata",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/tyler-tech-data-insights",
       "source": {
         "name": "Tyler Technologies Data & Insights – Tyler Data Platform, powered by Socrata",
         "tagline": "Put your skills to the test!",
@@ -7970,7 +7862,7 @@
     {
       "slug": "Majid_Al_Futtaim_Lifestyle",
       "name": "Majid Al Futtaim Lifestyle",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/maffashion",
       "source": {
         "name": "Majid Al Futtaim Lifestyle",
         "tagline": "Majid Al Futtaim Lifestyle",
@@ -8006,7 +7898,7 @@
     {
       "slug": "Electroneum_Legacy_Blockchain_EOL",
       "name": "Electroneum Legacy Blockchain: EOL",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/legacy-blockchain-mbb-og",
       "source": {
         "name": "Electroneum Legacy Blockchain: EOL",
         "tagline": "While our blockchain has migrated, the legacy chain remains active and continues to secure real value. Your findings help protect users and our business.",
@@ -8040,9 +7932,117 @@
       }
     },
     {
+      "slug": "Atlassian",
+      "name": "Atlassian",
+      "url": "https://bugcrowd.com/engagements/atlassian",
+      "source": {
+        "name": "Atlassian",
+        "tagline": "Collaboration tools for teams of all sizes",
+        "briefUrl": "/engagements/atlassian",
+        "backgroundColor": "#0052CC",
+        "logoUrl": "https://logos.bugcrowdusercontent.com/logos/28c0/23ec/6022bc42/ddca52b471e3ce27a2d600c0b9285b1b_bounty-logo-atlassian.png",
+        "rewardSummary": {
+          "summary": "$100 - $12,000",
+          "hint": null,
+          "minReward": "$100",
+          "maxReward": "$12,000",
+          "compensationSummary": null,
+          "compensationHint": null
+        },
+        "isDemo": false,
+        "scopeRank": 4,
+        "isBanned": false,
+        "isFollowing": false,
+        "industryName": "Computer Software",
+        "accessStatus": "open",
+        "paymentAllocationUrl": null,
+        "badgeVariant": null,
+        "endsAt": null,
+        "productEngagementType": {
+          "label": "Bug Bounty",
+          "iconVariant": "bug-bounty"
+        },
+        "subscriptionUrl": "/atlassian/engagement_subscribers",
+        "isPrivate": false,
+        "serviceLevel": "Platform"
+      }
+    },
+    {
+      "slug": "Pinterest",
+      "name": "Pinterest",
+      "url": "https://bugcrowd.com/engagements/pinterest",
+      "source": {
+        "name": "Pinterest",
+        "tagline": "Discover ideas for any project or interest, hand-picked by people like you.",
+        "briefUrl": "/engagements/pinterest",
+        "backgroundColor": "#BB0F23",
+        "logoUrl": "https://logos.bugcrowdusercontent.com/logos/9cbb/3d6c/8a2f4ae1/08821bdd27acd21bbdda328e9ae7b939_3e77fd82e5fb782e4730615b2eccb53a_unnamed.png",
+        "rewardSummary": {
+          "summary": "$200 - $25,000",
+          "hint": null,
+          "minReward": "$200",
+          "maxReward": "$25,000",
+          "compensationSummary": null,
+          "compensationHint": null
+        },
+        "isDemo": false,
+        "scopeRank": 4,
+        "isBanned": false,
+        "isFollowing": false,
+        "industryName": "Media",
+        "accessStatus": "open",
+        "paymentAllocationUrl": null,
+        "badgeVariant": null,
+        "endsAt": null,
+        "productEngagementType": {
+          "label": "Bug Bounty",
+          "iconVariant": "bug-bounty"
+        },
+        "subscriptionUrl": "/pinterest/engagement_subscribers",
+        "isPrivate": false,
+        "serviceLevel": "Platform"
+      }
+    },
+    {
+      "slug": "Deview_Studios_Marketplace_Managed_Bug_Bounty_Engagement",
+      "name": "Deview Studios Marketplace Managed Bug Bounty Engagement",
+      "url": "https://bugcrowd.com/engagements/deviewstudios-market",
+      "source": {
+        "name": "Deview Studios Marketplace Managed Bug Bounty Engagement",
+        "tagline": "Our mission is to create best-in-class productivity tools for small and large businesses",
+        "briefUrl": "/engagements/deviewstudios-market",
+        "backgroundColor": "#fff",
+        "logoUrl": "https://logos.bugcrowdusercontent.com/logos/38fe/e027/e3ba5f44/7c54140ee237117b7239584ab632f8b6_deview_studios_logo.jpeg",
+        "rewardSummary": {
+          "summary": "$100 - $1,500",
+          "hint": null,
+          "minReward": "$100",
+          "maxReward": "$1,500",
+          "compensationSummary": null,
+          "compensationHint": null
+        },
+        "isDemo": false,
+        "scopeRank": 1,
+        "isBanned": false,
+        "isFollowing": false,
+        "industryName": "Computer Software",
+        "accessStatus": "open",
+        "paymentAllocationUrl": null,
+        "badgeVariant": null,
+        "endsAt": null,
+        "productEngagementType": {
+          "label": "Bug Bounty",
+          "iconVariant": "bug-bounty"
+        },
+        "subscriptionUrl": "/deviewstudios-market/engagement_subscribers",
+        "isPrivate": false,
+        "serviceLevel": "Platform"
+      }
+    },
+    {
       "slug": "Smart_Guess_ehf._-_Marketplace_Bug_Bounty_Program",
       "name": "Smart Guess ehf. - Marketplace Bug Bounty Program ",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/envision-ehf",
       "source": {
         "name": "Smart Guess ehf. - Marketplace Bug Bounty Program ",
         "tagline": "Please submit your findings to our program!",
@@ -8078,7 +8078,7 @@
     {
       "slug": "Comcast_Xfinity_Bug_Bounty",
       "name": "Comcast Xfinity Bug Bounty",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/comcast-mbb",
       "source": {
         "name": "Comcast Xfinity Bug Bounty",
         "tagline": "Welcome to the Xfinity Bug Bounty program!",
@@ -8114,7 +8114,7 @@
     {
       "slug": "Afterpay_Bug_Bounty_Program",
       "name": "Afterpay Bug Bounty Program",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/afterpay",
       "source": {
         "name": "Afterpay Bug Bounty Program",
         "tagline": "Keeping Afterpay secure for our customers and merchants.",
@@ -8150,7 +8150,7 @@
     {
       "slug": "Onward_Software_Solutions_Inc._-_Marketplace_Bug_Bounty_Program",
       "name": "Onward Software Solutions Inc. - Marketplace Bug Bounty Program",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/onward-software-solutions-inc",
       "source": {
         "name": "Onward Software Solutions Inc. - Marketplace Bug Bounty Program",
         "tagline": "Our vision is to strengthen our customers' greatest resource - their employees.",
@@ -8186,7 +8186,7 @@
     {
       "slug": "Empower_Personal_Wealth",
       "name": "Empower Personal Wealth",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/personalcapital",
       "source": {
         "name": "Empower Personal Wealth",
         "tagline": "Financial Software and Wealth Management",
@@ -8222,7 +8222,7 @@
     {
       "slug": "Square",
       "name": "Square",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/square",
       "source": {
         "name": "Square",
         "tagline": "We make selling simple for businesses of all sizes.",
@@ -8258,7 +8258,7 @@
     {
       "slug": "Opus_Guard_Marketplace_Managed_Bug_Bounty_Engagement",
       "name": "Opus Guard Marketplace Managed Bug Bounty Engagement",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/opus-guard-market",
       "source": {
         "name": "Opus Guard Marketplace Managed Bug Bounty Engagement",
         "tagline": "Opus Guard helps simplify information governance and content retention management for all teams. Please submit your findings to this Marketplace Managed Bug Bounty Engagement.",
@@ -8294,7 +8294,7 @@
     {
       "slug": "Cash_App",
       "name": "Cash App",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/cashapp",
       "source": {
         "name": "Cash App",
         "tagline": "Help Secure Cash App",
@@ -8330,7 +8330,7 @@
     {
       "slug": "Zola_Managed_Bug_Bounty",
       "name": "Zola Managed Bug Bounty ",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/zola-mbb-og",
       "source": {
         "name": "Zola Managed Bug Bounty ",
         "tagline": "Submit your finding to the program!",
@@ -8366,7 +8366,7 @@
     {
       "slug": "ToolsPlus",
       "name": "ToolsPlus",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/toolsplus",
       "source": {
         "name": "ToolsPlus",
         "tagline": "ToolsPlus has a bounty program!",
@@ -8402,7 +8402,7 @@
     {
       "slug": "AppLiger",
       "name": "AppLiger",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/appliger",
       "source": {
         "name": "AppLiger",
         "tagline": "AppLiger's Bug Bounty program",
@@ -8438,7 +8438,7 @@
     {
       "slug": "Kaleido",
       "name": "Kaleido",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/kaleido",
       "source": {
         "name": "Kaleido",
         "tagline": "Automate workflows with visual AI. Help us secure Kaleido, we are part of the Canva family! ",
@@ -8474,7 +8474,7 @@
     {
       "slug": "Creativas",
       "name": "Creativas",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/creativas",
       "source": {
         "name": "Creativas",
         "tagline": "Submit your finding to Creativas bug bounty",
@@ -8510,7 +8510,7 @@
     {
       "slug": "Sky_DACH_Vulnerability_Disclosure_Program",
       "name": "Sky DACH Vulnerability Disclosure Program",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/sky-plc-mbb-og2",
       "source": {
         "name": "Sky DACH Vulnerability Disclosure Program",
         "tagline": "Sky is one of Europe’s leading media and entertainment companies and is part of Comcast Corporation, a global media and technology company that connects people to moments and experiences that matter.",
@@ -8546,7 +8546,7 @@
     {
       "slug": "DevSamurai",
       "name": "DevSamurai",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/devsamurai",
       "source": {
         "name": "DevSamurai",
         "tagline": "Submit your finding to DevSamurai's bug bounty",
@@ -8582,7 +8582,7 @@
     {
       "slug": "Appsvio_Marketplace_Bug_Bounty",
       "name": "Appsvio Marketplace Bug Bounty",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/appsvio",
       "source": {
         "name": "Appsvio Marketplace Bug Bounty",
         "tagline": "Submit your report here!",
@@ -8618,7 +8618,7 @@
     {
       "slug": "Presago_Marketplace_Bug_Bounty_Program",
       "name": "Presago Marketplace Bug Bounty Program",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/presago",
       "source": {
         "name": "Presago Marketplace Bug Bounty Program",
         "tagline": "Presago offers technological solutions to enhance companies'​ potential by exploiting the full power of the state of art in artificial intelligence, machine learning and Big Data analysis.",
@@ -8654,7 +8654,7 @@
     {
       "slug": "Xopero_Software_S.A._Marketplace_Managed_Bug_Bounty_Engagement",
       "name": "Xopero Software S.A. Marketplace Managed Bug Bounty Engagement",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/xopero-software-marketplace",
       "source": {
         "name": "Xopero Software S.A. Marketplace Managed Bug Bounty Engagement",
         "tagline": "Xopero Software offers backup and disaster recovery software for various environments - GitProtect.io, which protects source code, eliminates data loss, and ensures business continuity for over 1.5K customers worldwide.",
@@ -8690,7 +8690,7 @@
     {
       "slug": "codeclou_GmbH",
       "name": "codeclou GmbH",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/codeclou",
       "source": {
         "name": "codeclou GmbH",
         "tagline": "codeclou GmbH Bug Bounty",
@@ -8726,7 +8726,7 @@
     {
       "slug": "Accxia_Marketplace_Bug_Bounty",
       "name": "Accxia Marketplace Bug Bounty ",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/accxia-gmbh",
       "source": {
         "name": "Accxia Marketplace Bug Bounty ",
         "tagline": "We operate Europe's largest Private Cloud for Atlassian solutions.",
@@ -8762,7 +8762,7 @@
     {
       "slug": "Agilis_LT_Bug_Bounty",
       "name": "Agilis LT Bug Bounty",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/agilislt",
       "source": {
         "name": "Agilis LT Bug Bounty",
         "tagline": "Please submit your finding to Agilis LT's bug bounty program",
@@ -8798,7 +8798,7 @@
     {
       "slug": "Comcast_Xfinity_Vulnerability_Disclosure_Program",
       "name": " Comcast Xfinity Vulnerability Disclosure Program",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/comcastvdp",
       "source": {
         "name": " Comcast Xfinity Vulnerability Disclosure Program",
         "tagline": "Digital Cable TV, Internet and Phone for Residential and Business Services",
@@ -8827,7 +8827,7 @@
     {
       "slug": "Majid_Al_Futtaim_Entertainment",
       "name": "Majid Al Futtaim Entertainment",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/vox",
       "source": {
         "name": "Majid Al Futtaim Entertainment",
         "tagline": "Vox Cinemas + Entertainment",
@@ -8863,7 +8863,7 @@
     {
       "slug": "Move_Work_Forward",
       "name": "Move Work Forward",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/moveworkforward",
       "source": {
         "name": "Move Work Forward",
         "tagline": "Move Work Forward",
@@ -8899,7 +8899,7 @@
     {
       "slug": "Requirement_Yogi_Bug_bounty",
       "name": "Requirement Yogi (Bug bounty)",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/requirement-yogi",
       "source": {
         "name": "Requirement Yogi (Bug bounty)",
         "tagline": "Submit your finding to Requirement Yogi's bug bounty program",
@@ -8935,7 +8935,7 @@
     {
       "slug": "Bugcrowd",
       "name": "Bugcrowd",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/bugcrowd",
       "source": {
         "name": "Bugcrowd",
         "tagline": "Outhack Them All™",
@@ -8971,7 +8971,7 @@
     {
       "slug": "Lively_Apps_GmbH_-_marketplace_Bug_Bounty_Program",
       "name": "Lively Apps GmbH - marketplace Bug Bounty Program ",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/lively-apps",
       "source": {
         "name": "Lively Apps GmbH - marketplace Bug Bounty Program ",
         "tagline": "Please submit your findings to our program! ",
@@ -9007,7 +9007,7 @@
     {
       "slug": "Tamedia",
       "name": "Tamedia",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/tamedia",
       "source": {
         "name": "Tamedia",
         "tagline": "TX Group is the leading private media group in Switzerland. Belonging to TX Group, Tamedia is the business unit responsible for the Paid Media.",
@@ -9043,7 +9043,7 @@
     {
       "slug": "BrizoIT",
       "name": "BrizoIT",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/brizoit",
       "source": {
         "name": "BrizoIT",
         "tagline": "BrizoIT's bug bounty program",
@@ -9079,7 +9079,7 @@
     {
       "slug": "Wise_ex-TransferWise",
       "name": "Wise (ex-TransferWise)",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/wise",
       "source": {
         "name": "Wise (ex-TransferWise)",
         "tagline": "Wise — the global technology company building the best way to move money around the world.",
@@ -9115,7 +9115,7 @@
     {
       "slug": "Skyscanner",
       "name": "Skyscanner",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/skyscanner",
       "source": {
         "name": "Skyscanner",
         "tagline": "We’re the travel company who puts you first. All the flight, hotel and car hire options you need, all in one place.  We are offering $100 - $8000 per vulnerability.",
@@ -9151,7 +9151,7 @@
     {
       "slug": "SoundCloud",
       "name": "SoundCloud",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/soundcloud",
       "source": {
         "name": "SoundCloud",
         "tagline": "SoundCloud is the world’s largest open audio platform. With over 200 million tracks from 20 million creators heard in 190 countries, what’s next in music is first on SoundCloud.",
@@ -9187,7 +9187,7 @@
     {
       "slug": "Catapult_Labs_Bug_Bounty",
       "name": "Catapult Labs Bug Bounty",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/catapultlabs",
       "source": {
         "name": "Catapult Labs Bug Bounty",
         "tagline": "Catapult Labs Marketplace Apps Bug Bounty",
@@ -9223,7 +9223,7 @@
     {
       "slug": "Easy_Agile",
       "name": "Easy Agile",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/easyagile",
       "source": {
         "name": "Easy Agile",
         "tagline": "Easy Agile Bug Bounty Program",
@@ -9259,7 +9259,7 @@
     {
       "slug": "EPAM_Systems_Managed_Bug_Bounty_Program",
       "name": "EPAM Systems Managed Bug Bounty Program",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/epam-mbb-og",
       "source": {
         "name": "EPAM Systems Managed Bug Bounty Program",
         "tagline": "EPAM Systems leads the industry in digital and physical product development and digital platform engineering services. Please submit your findings to this Bug Bounty Program.",
@@ -9295,7 +9295,7 @@
     {
       "slug": "Tesla",
       "name": "Tesla",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/tesla",
       "source": {
         "name": "Tesla",
         "tagline": "Accelerating the world’s transition to sustainable energy",
@@ -9329,45 +9329,9 @@
       }
     },
     {
-      "slug": "ClickHouse",
-      "name": "ClickHouse",
-      "url": "",
-      "source": {
-        "name": "ClickHouse",
-        "tagline": "ClickHouse is an open-source, column-oriented OLAP database management system that allows users to generate analytical reports using SQL queries in real-time",
-        "briefUrl": "/engagements/clickhouse",
-        "backgroundColor": "#ffffff",
-        "logoUrl": "https://logos.bugcrowdusercontent.com/logos/4ad3/c3db/f62a98b3/06fc777db185b87f5039424a9e573dbf_ch_logo_yellow_on_black.png",
-        "rewardSummary": {
-          "summary": "$50 - $2,500",
-          "hint": null,
-          "minReward": "$50",
-          "maxReward": "$2,500",
-          "compensationSummary": null,
-          "compensationHint": null
-        },
-        "isDemo": false,
-        "scopeRank": 1,
-        "isBanned": false,
-        "isFollowing": false,
-        "industryName": "Technology",
-        "accessStatus": "open",
-        "paymentAllocationUrl": null,
-        "badgeVariant": null,
-        "endsAt": null,
-        "productEngagementType": {
-          "label": "Bug Bounty",
-          "iconVariant": "bug-bounty"
-        },
-        "subscriptionUrl": "/clickhouse/engagement_subscribers",
-        "isPrivate": false,
-        "serviceLevel": "Priority Triage"
-      }
-    },
-    {
       "slug": "FIS",
       "name": "FIS",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/fis",
       "source": {
         "name": "FIS",
         "tagline": "Advancing the ways the world pays, banks and invests.",
@@ -9401,81 +9365,9 @@
       }
     },
     {
-      "slug": "Keeper_Security_Public_Bounty_Program",
-      "name": "Keeper Security Public Bounty Program",
-      "url": "",
-      "source": {
-        "name": "Keeper Security Public Bounty Program",
-        "tagline": "Keeper is the leading password management, privilege access management and secure messaging platform for consumers and businesses.",
-        "briefUrl": "/engagements/keepersecurity",
-        "backgroundColor": "#000000",
-        "logoUrl": "https://logos.bugcrowdusercontent.com/logos/8c3d/26ef/db70bc60/8f6dae1d003d325e724de4cfef999810_Keeper_Yellow_Logo.png",
-        "rewardSummary": {
-          "summary": "Points - $10,000",
-          "hint": "Up to $20,000",
-          "minReward": "Points",
-          "maxReward": "$10,000",
-          "compensationSummary": "Up to $20,000",
-          "compensationHint": "max reward"
-        },
-        "isDemo": false,
-        "scopeRank": 4,
-        "isBanned": false,
-        "isFollowing": false,
-        "industryName": "Computer Software",
-        "accessStatus": "open",
-        "paymentAllocationUrl": null,
-        "badgeVariant": null,
-        "endsAt": null,
-        "productEngagementType": {
-          "label": "Bug Bounty",
-          "iconVariant": "bug-bounty"
-        },
-        "subscriptionUrl": "/keepersecurity/engagement_subscribers",
-        "isPrivate": false,
-        "serviceLevel": "Platform"
-      }
-    },
-    {
-      "slug": "Nord_Security_Managed_Bug_Bounty_Engagement",
-      "name": "Nord Security Managed Bug Bounty Engagement",
-      "url": "",
-      "source": {
-        "name": "Nord Security Managed Bug Bounty Engagement",
-        "tagline": "Cutting-edge security for your data traffic, complete privacy online, and internet with no borders.",
-        "briefUrl": "/engagements/nord-security-mbb",
-        "backgroundColor": "#000",
-        "logoUrl": "https://logos.bugcrowdusercontent.com/logos/7198/34d0/a36be8b2/70215e0a16626d005956be5bb744b52c_dcd44b9005bc3ba23cff99d3a62fc0c3.png",
-        "rewardSummary": {
-          "summary": "$100 - $50,000",
-          "hint": null,
-          "minReward": "$100",
-          "maxReward": "$50,000",
-          "compensationSummary": null,
-          "compensationHint": null
-        },
-        "isDemo": false,
-        "scopeRank": 4,
-        "isBanned": false,
-        "isFollowing": false,
-        "industryName": "Computer Software",
-        "accessStatus": "open",
-        "paymentAllocationUrl": null,
-        "badgeVariant": null,
-        "endsAt": null,
-        "productEngagementType": {
-          "label": "Bug Bounty",
-          "iconVariant": "bug-bounty"
-        },
-        "subscriptionUrl": "/nord-security-mbb/engagement_subscribers",
-        "isPrivate": false,
-        "serviceLevel": "Platform"
-      }
-    },
-    {
       "slug": "K15t",
       "name": "K15t",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/k15t",
       "source": {
         "name": "K15t",
         "tagline": "Apps to Amplify the Atlassian Experience for Everybody",
@@ -9511,7 +9403,7 @@
     {
       "slug": "Electroneum_Smart_Chain_ETN-SC_EVM-Compatible_Blockchain",
       "name": "Electroneum Smart Chain (ETN-SC) — EVM-Compatible Blockchain",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/smartchain-mbb-og",
       "source": {
         "name": "Electroneum Smart Chain (ETN-SC) — EVM-Compatible Blockchain",
         "tagline": "Help secure Electroneum's next-gen Layer 1 blockchain — a high-speed, EVM-compatible platform with instant finality, cross-chain bridging, and on-chain governance.",
@@ -9545,9 +9437,117 @@
       }
     },
     {
+      "slug": "ClickHouse",
+      "name": "ClickHouse",
+      "url": "https://bugcrowd.com/engagements/clickhouse",
+      "source": {
+        "name": "ClickHouse",
+        "tagline": "ClickHouse is an open-source, column-oriented OLAP database management system that allows users to generate analytical reports using SQL queries in real-time",
+        "briefUrl": "/engagements/clickhouse",
+        "backgroundColor": "#ffffff",
+        "logoUrl": "https://logos.bugcrowdusercontent.com/logos/4ad3/c3db/f62a98b3/06fc777db185b87f5039424a9e573dbf_ch_logo_yellow_on_black.png",
+        "rewardSummary": {
+          "summary": "$50 - $2,500",
+          "hint": null,
+          "minReward": "$50",
+          "maxReward": "$2,500",
+          "compensationSummary": null,
+          "compensationHint": null
+        },
+        "isDemo": false,
+        "scopeRank": 1,
+        "isBanned": false,
+        "isFollowing": false,
+        "industryName": "Technology",
+        "accessStatus": "open",
+        "paymentAllocationUrl": null,
+        "badgeVariant": null,
+        "endsAt": null,
+        "productEngagementType": {
+          "label": "Bug Bounty",
+          "iconVariant": "bug-bounty"
+        },
+        "subscriptionUrl": "/clickhouse/engagement_subscribers",
+        "isPrivate": false,
+        "serviceLevel": "Priority Triage"
+      }
+    },
+    {
+      "slug": "Nord_Security_Managed_Bug_Bounty_Engagement",
+      "name": "Nord Security Managed Bug Bounty Engagement",
+      "url": "https://bugcrowd.com/engagements/nord-security-mbb",
+      "source": {
+        "name": "Nord Security Managed Bug Bounty Engagement",
+        "tagline": "Cutting-edge security for your data traffic, complete privacy online, and internet with no borders.",
+        "briefUrl": "/engagements/nord-security-mbb",
+        "backgroundColor": "#000",
+        "logoUrl": "https://logos.bugcrowdusercontent.com/logos/7198/34d0/a36be8b2/70215e0a16626d005956be5bb744b52c_dcd44b9005bc3ba23cff99d3a62fc0c3.png",
+        "rewardSummary": {
+          "summary": "$100 - $50,000",
+          "hint": null,
+          "minReward": "$100",
+          "maxReward": "$50,000",
+          "compensationSummary": null,
+          "compensationHint": null
+        },
+        "isDemo": false,
+        "scopeRank": 4,
+        "isBanned": false,
+        "isFollowing": false,
+        "industryName": "Computer Software",
+        "accessStatus": "open",
+        "paymentAllocationUrl": null,
+        "badgeVariant": null,
+        "endsAt": null,
+        "productEngagementType": {
+          "label": "Bug Bounty",
+          "iconVariant": "bug-bounty"
+        },
+        "subscriptionUrl": "/nord-security-mbb/engagement_subscribers",
+        "isPrivate": false,
+        "serviceLevel": "Platform"
+      }
+    },
+    {
+      "slug": "Keeper_Security_Public_Bounty_Program",
+      "name": "Keeper Security Public Bounty Program",
+      "url": "https://bugcrowd.com/engagements/keepersecurity",
+      "source": {
+        "name": "Keeper Security Public Bounty Program",
+        "tagline": "Keeper is the leading password management, privilege access management and secure messaging platform for consumers and businesses.",
+        "briefUrl": "/engagements/keepersecurity",
+        "backgroundColor": "#000000",
+        "logoUrl": "https://logos.bugcrowdusercontent.com/logos/8c3d/26ef/db70bc60/8f6dae1d003d325e724de4cfef999810_Keeper_Yellow_Logo.png",
+        "rewardSummary": {
+          "summary": "Points - $10,000",
+          "hint": "Up to $20,000",
+          "minReward": "Points",
+          "maxReward": "$10,000",
+          "compensationSummary": "Up to $20,000",
+          "compensationHint": "max reward"
+        },
+        "isDemo": false,
+        "scopeRank": 4,
+        "isBanned": false,
+        "isFollowing": false,
+        "industryName": "Computer Software",
+        "accessStatus": "open",
+        "paymentAllocationUrl": null,
+        "badgeVariant": null,
+        "endsAt": null,
+        "productEngagementType": {
+          "label": "Bug Bounty",
+          "iconVariant": "bug-bounty"
+        },
+        "subscriptionUrl": "/keepersecurity/engagement_subscribers",
+        "isPrivate": false,
+        "serviceLevel": "Platform"
+      }
+    },
+    {
       "slug": "Sykora_IT_Marketplace_Managed_Bug_Bounty_Engagement",
       "name": "Sykora IT Marketplace Managed Bug Bounty Engagement",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/sykora-it-market",
       "source": {
         "name": "Sykora IT Marketplace Managed Bug Bounty Engagement",
         "tagline": "Our goal is to provide professional advice and solutions to make your work faster and more efficient.",
@@ -9583,7 +9583,7 @@
     {
       "slug": "SecureFlag_Marketplace_Bug_Bounty",
       "name": "SecureFlag Marketplace Bug Bounty",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/secureflag-mbb-market",
       "source": {
         "name": "SecureFlag Marketplace Bug Bounty",
         "tagline": "SecureFlag is a Secure Coding Training platform for Developers and DevOps engineers to learn secure coding through hands-on exercises.",
@@ -9619,7 +9619,7 @@
     {
       "slug": "Entain_Game_Logic_Flaws_Bug_Bounty_Program",
       "name": "Entain Game Logic Flaws Bug Bounty Program",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/entain-glf-mbb-og",
       "source": {
         "name": "Entain Game Logic Flaws Bug Bounty Program",
         "tagline": "Join the program and help us find game and business logic vulnerabilities in our Online Games and Sports Betting Games",
@@ -9655,7 +9655,7 @@
     {
       "slug": "Redmoon",
       "name": "Redmoon",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/redmoon",
       "source": {
         "name": "Redmoon",
         "tagline": "Redmoon's bug bounty program",
@@ -9691,7 +9691,7 @@
     {
       "slug": "Inprowiser_Bug_Bounty",
       "name": "Inprowiser Bug Bounty",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/inprowiser",
       "source": {
         "name": "Inprowiser Bug Bounty",
         "tagline": "Inprowiser's Bug Bounty",
@@ -9727,7 +9727,7 @@
     {
       "slug": "Cisco_Networking",
       "name": "Cisco Networking",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/cisconetworking",
       "source": {
         "name": "Cisco Networking",
         "tagline": "Agentic operations, custom silicon, and integrated security—engineered for the way enterprises connect and operate today.",
@@ -9763,7 +9763,7 @@
     {
       "slug": "Pixabay",
       "name": "Pixabay",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/pixabay",
       "source": {
         "name": "Pixabay",
         "tagline": "Pixabay Vulnerability Disclosure Program",
@@ -9799,7 +9799,7 @@
     {
       "slug": "Savignano_Software_Solutions_Marketplace_Bug_Bounty_Program",
       "name": "Savignano Software Solutions Marketplace Bug Bounty Program",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/savignano",
       "source": {
         "name": "Savignano Software Solutions Marketplace Bug Bounty Program",
         "tagline": "Savignano Software Solutions is a small yet fine IT consulting and software manufacturing company based in Ludwigsburg, Germany. Please submit your findings to this Bug Bounty Program.",
@@ -9835,7 +9835,7 @@
     {
       "slug": "CoinDesk_Mobile",
       "name": "CoinDesk Mobile",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/coindesk-mobile-mbb-og",
       "source": {
         "name": "CoinDesk Mobile",
         "tagline": "Help Secure CoinDesk - an award-winning media outlet that covers the cryptocurrency industry",
@@ -9871,7 +9871,7 @@
     {
       "slug": "Pantheon",
       "name": "Pantheon",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/pantheon",
       "source": {
         "name": "Pantheon",
         "tagline": "Website development is complex. Hosting makes it harder. Top developers, marketers, and IT pros use Pantheon to build, launch, and run all their Drupal and WordPress sites. ",
@@ -9907,7 +9907,7 @@
     {
       "slug": "SEEK",
       "name": "SEEK ",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/seek",
       "source": {
         "name": "SEEK ",
         "tagline": "SEEK is a diverse group of companies that have a unified purpose to help people live more fulfilling and productive working lives and help organisations succeed.",
@@ -9943,7 +9943,7 @@
     {
       "slug": "Cloudinary",
       "name": "Cloudinary",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/cloudinary",
       "source": {
         "name": "Cloudinary",
         "tagline": "Cloud image & video upload, storage, management & CDN",
@@ -9979,7 +9979,7 @@
     {
       "slug": "20_Minuten",
       "name": "20 Minuten",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/twentyminuten",
       "source": {
         "name": "20 Minuten",
         "tagline": "20 Minuten Bug Bounty Program",
@@ -10015,7 +10015,7 @@
     {
       "slug": "Mastercard_Public_Bug_Bounty",
       "name": "Mastercard Public Bug Bounty ",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/mastercard",
       "source": {
         "name": "Mastercard Public Bug Bounty ",
         "tagline": "Mastercard operates the world’s fastest payments processing network, connecting consumers, financial institutions, merchants, governments and businesses in more than 210 countries and territories. ",
@@ -10051,7 +10051,7 @@
     {
       "slug": "Decadis_AG",
       "name": "Decadis AG",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/decadisag",
       "source": {
         "name": "Decadis AG",
         "tagline": "Submit your finding to Decadis AG's bug bounty",
@@ -10087,7 +10087,7 @@
     {
       "slug": "Resolution",
       "name": "Resolution",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/resolutionde",
       "source": {
         "name": "Resolution",
         "tagline": "Resolution Bug Bounty Program ",
@@ -10123,7 +10123,7 @@
     {
       "slug": "eazyBI",
       "name": "eazyBI",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/eazybi",
       "source": {
         "name": "eazyBI",
         "tagline": "eazyBI Bug Bounty Program ",
@@ -10159,7 +10159,7 @@
     {
       "slug": "Arlo_Cash_Rewards",
       "name": "Arlo Cash Rewards",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/arlo",
       "source": {
         "name": "Arlo Cash Rewards",
         "tagline": "Arlo Cash Rewards Program",
@@ -10195,7 +10195,7 @@
     {
       "slug": "Cisco_ThousandEyes_Vulnerability_Hunting_aka_Bug_Bounty",
       "name": "Cisco ThousandEyes Vulnerability Hunting aka Bug Bounty ",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/thousandeyes-og",
       "source": {
         "name": "Cisco ThousandEyes Vulnerability Hunting aka Bug Bounty ",
         "tagline": "ThousandEyes enables organizations to see and take action to maintain and optimize every digital journey that matters. ",
@@ -10231,7 +10231,7 @@
     {
       "slug": "Majid_Al_Futtaim_Customer_Solutions",
       "name": "Majid Al Futtaim Customer Solutions",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/majidalfuttaim-loyalty",
       "source": {
         "name": "Majid Al Futtaim Customer Solutions",
         "tagline": "Customer Solutions - A Majid Al Futtaim Program",
@@ -10267,7 +10267,7 @@
     {
       "slug": "Sky_Italy_Vulnerability_Disclosure_Program",
       "name": "Sky Italy Vulnerability Disclosure Program",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/sky-plc-mbb-og1",
       "source": {
         "name": "Sky Italy Vulnerability Disclosure Program",
         "tagline": "Sky is one of Europe’s leading media and entertainment companies and is part of Comcast Corporation, a global media and technology company that connects people to moments and experiences that matter.",
@@ -10303,7 +10303,7 @@
     {
       "slug": "Backblaze",
       "name": "Backblaze",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/backblaze",
       "source": {
         "name": "Backblaze",
         "tagline": "Help Secure Backblaze",
@@ -10339,7 +10339,7 @@
     {
       "slug": "Stiltsoft",
       "name": "Stiltsoft",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/stiltsoft",
       "source": {
         "name": "Stiltsoft",
         "tagline": "Stiltsoft's bug bounty program",
@@ -10375,7 +10375,7 @@
     {
       "slug": "Excentia_Bug_Bounty",
       "name": "Excentia Bug Bounty",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/excentia",
       "source": {
         "name": "Excentia Bug Bounty",
         "tagline": "Excentia Bug Bounty",
@@ -10411,7 +10411,7 @@
     {
       "slug": "Linktree",
       "name": "Linktree",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/linktree-mbb-og",
       "source": {
         "name": "Linktree",
         "tagline": "Linktree enables creators, brands, artists, publishers, agencies, and businesses of all sizes to curate a place where they can share, sell and grow. Please submit your findings to this Bug Bounty program.",
@@ -10445,117 +10445,9 @@
       }
     },
     {
-      "slug": "Intercom",
-      "name": "Intercom",
-      "url": "",
-      "source": {
-        "name": "Intercom",
-        "tagline": "A fundamentally new way to communicate with your customers. Intercom is one place for every team in an internet business to communicate with customers, personally, at scale—on your website, inside web and mobile apps, and by email.",
-        "briefUrl": "/engagements/intercom",
-        "backgroundColor": "#2e92e8",
-        "logoUrl": "https://logos.bugcrowdusercontent.com/logos/b31a/9c14/6b4f88c9/94e5e6c80fdbb1522ee3f4ee3bdd2a0b_Intercom_Logo_Mark_White.png",
-        "rewardSummary": {
-          "summary": "$300 - $6,000",
-          "hint": null,
-          "minReward": "$300",
-          "maxReward": "$6,000",
-          "compensationSummary": null,
-          "compensationHint": null
-        },
-        "isDemo": false,
-        "scopeRank": 4,
-        "isBanned": false,
-        "isFollowing": false,
-        "industryName": "Computer Software",
-        "accessStatus": "open",
-        "paymentAllocationUrl": null,
-        "badgeVariant": null,
-        "endsAt": null,
-        "productEngagementType": {
-          "label": "Bug Bounty",
-          "iconVariant": "bug-bounty"
-        },
-        "subscriptionUrl": "/intercom/engagement_subscribers",
-        "isPrivate": false,
-        "serviceLevel": "P1 24/7"
-      }
-    },
-    {
-      "slug": "Deviniti",
-      "name": "Deviniti",
-      "url": "",
-      "source": {
-        "name": "Deviniti",
-        "tagline": "Submit your finding to the Deviniti bug bounty program",
-        "briefUrl": "/engagements/deviniti",
-        "backgroundColor": "#ff4517",
-        "logoUrl": "https://logos.bugcrowdusercontent.com/logos/9cd6/f2b6/525c67c0/38a28dde8c7f5141ad42e7f7198a2292_deviniti.png",
-        "rewardSummary": {
-          "summary": "$100 - $1,500",
-          "hint": null,
-          "minReward": "$100",
-          "maxReward": "$1,500",
-          "compensationSummary": null,
-          "compensationHint": null
-        },
-        "isDemo": false,
-        "scopeRank": 3,
-        "isBanned": false,
-        "isFollowing": false,
-        "industryName": "Computer Software",
-        "accessStatus": "open",
-        "paymentAllocationUrl": null,
-        "badgeVariant": null,
-        "endsAt": null,
-        "productEngagementType": {
-          "label": "Bug Bounty",
-          "iconVariant": "bug-bounty"
-        },
-        "subscriptionUrl": "/deviniti/engagement_subscribers",
-        "isPrivate": false,
-        "serviceLevel": "Platform"
-      }
-    },
-    {
-      "slug": "Wyze_Bug_Bounty",
-      "name": "Wyze Bug Bounty",
-      "url": "",
-      "source": {
-        "name": "Wyze Bug Bounty",
-        "tagline": "Bug Bounty",
-        "briefUrl": "/engagements/wyze",
-        "backgroundColor": "#000000",
-        "logoUrl": "https://logos.bugcrowdusercontent.com/logos/86fc/b575/3016dede/258687babc6955e0a264cb79abd87db3_gnbn53nh.jpeg",
-        "rewardSummary": {
-          "summary": "$50 - $5,000",
-          "hint": "Up to $10,000",
-          "minReward": "$50",
-          "maxReward": "$5,000",
-          "compensationSummary": "Up to $10,000",
-          "compensationHint": "max reward"
-        },
-        "isDemo": false,
-        "scopeRank": 1,
-        "isBanned": false,
-        "isFollowing": false,
-        "industryName": "Electronics",
-        "accessStatus": "open",
-        "paymentAllocationUrl": null,
-        "badgeVariant": null,
-        "endsAt": null,
-        "productEngagementType": {
-          "label": "Bug Bounty",
-          "iconVariant": "bug-bounty"
-        },
-        "subscriptionUrl": "/wyze/engagement_subscribers",
-        "isPrivate": false,
-        "serviceLevel": "Platform"
-      }
-    },
-    {
       "slug": "Canva",
       "name": "Canva",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/canva",
       "source": {
         "name": "Canva",
         "tagline": "Design Anything. Publish Anywhere.",
@@ -10589,9 +10481,81 @@
       }
     },
     {
+      "slug": "Intercom",
+      "name": "Intercom",
+      "url": "https://bugcrowd.com/engagements/intercom",
+      "source": {
+        "name": "Intercom",
+        "tagline": "A fundamentally new way to communicate with your customers. Intercom is one place for every team in an internet business to communicate with customers, personally, at scale—on your website, inside web and mobile apps, and by email.",
+        "briefUrl": "/engagements/intercom",
+        "backgroundColor": "#2e92e8",
+        "logoUrl": "https://logos.bugcrowdusercontent.com/logos/b31a/9c14/6b4f88c9/94e5e6c80fdbb1522ee3f4ee3bdd2a0b_Intercom_Logo_Mark_White.png",
+        "rewardSummary": {
+          "summary": "$300 - $6,000",
+          "hint": null,
+          "minReward": "$300",
+          "maxReward": "$6,000",
+          "compensationSummary": null,
+          "compensationHint": null
+        },
+        "isDemo": false,
+        "scopeRank": 4,
+        "isBanned": false,
+        "isFollowing": false,
+        "industryName": "Computer Software",
+        "accessStatus": "open",
+        "paymentAllocationUrl": null,
+        "badgeVariant": null,
+        "endsAt": null,
+        "productEngagementType": {
+          "label": "Bug Bounty",
+          "iconVariant": "bug-bounty"
+        },
+        "subscriptionUrl": "/intercom/engagement_subscribers",
+        "isPrivate": false,
+        "serviceLevel": "P1 24/7"
+      }
+    },
+    {
+      "slug": "Wyze_Bug_Bounty",
+      "name": "Wyze Bug Bounty",
+      "url": "https://bugcrowd.com/engagements/wyze",
+      "source": {
+        "name": "Wyze Bug Bounty",
+        "tagline": "Bug Bounty",
+        "briefUrl": "/engagements/wyze",
+        "backgroundColor": "#000000",
+        "logoUrl": "https://logos.bugcrowdusercontent.com/logos/86fc/b575/3016dede/258687babc6955e0a264cb79abd87db3_gnbn53nh.jpeg",
+        "rewardSummary": {
+          "summary": "$50 - $5,000",
+          "hint": "Up to $10,000",
+          "minReward": "$50",
+          "maxReward": "$5,000",
+          "compensationSummary": "Up to $10,000",
+          "compensationHint": "max reward"
+        },
+        "isDemo": false,
+        "scopeRank": 1,
+        "isBanned": false,
+        "isFollowing": false,
+        "industryName": "Electronics",
+        "accessStatus": "open",
+        "paymentAllocationUrl": null,
+        "badgeVariant": null,
+        "endsAt": null,
+        "productEngagementType": {
+          "label": "Bug Bounty",
+          "iconVariant": "bug-bounty"
+        },
+        "subscriptionUrl": "/wyze/engagement_subscribers",
+        "isPrivate": false,
+        "serviceLevel": "Platform"
+      }
+    },
+    {
       "slug": "Marketplace_Expert_SL",
       "name": "Marketplace Expert SL",
-      "url": "",
+      "url": "https://bugcrowd.com/engagements/marketplaceexpert",
       "source": {
         "name": "Marketplace Expert SL",
         "tagline": "Marketplace Expert SL",
@@ -10620,6 +10584,42 @@
           "iconVariant": "bug-bounty"
         },
         "subscriptionUrl": "/marketplaceexpert/engagement_subscribers",
+        "isPrivate": false,
+        "serviceLevel": "Platform"
+      }
+    },
+    {
+      "slug": "Deviniti",
+      "name": "Deviniti",
+      "url": "https://bugcrowd.com/engagements/deviniti",
+      "source": {
+        "name": "Deviniti",
+        "tagline": "Submit your finding to the Deviniti bug bounty program",
+        "briefUrl": "/engagements/deviniti",
+        "backgroundColor": "#ff4517",
+        "logoUrl": "https://logos.bugcrowdusercontent.com/logos/9cd6/f2b6/525c67c0/38a28dde8c7f5141ad42e7f7198a2292_deviniti.png",
+        "rewardSummary": {
+          "summary": "$100 - $1,500",
+          "hint": null,
+          "minReward": "$100",
+          "maxReward": "$1,500",
+          "compensationSummary": null,
+          "compensationHint": null
+        },
+        "isDemo": false,
+        "scopeRank": 3,
+        "isBanned": false,
+        "isFollowing": false,
+        "industryName": "Computer Software",
+        "accessStatus": "open",
+        "paymentAllocationUrl": null,
+        "badgeVariant": null,
+        "endsAt": null,
+        "productEngagementType": {
+          "label": "Bug Bounty",
+          "iconVariant": "bug-bounty"
+        },
+        "subscriptionUrl": "/deviniti/engagement_subscribers",
         "isPrivate": false,
         "serviceLevel": "Platform"
       }

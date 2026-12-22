@@ -132,20 +132,28 @@ def ensure_source(program, repo_url):
         target = source_dir / slug(repo_url.rstrip("/").split("/")[-1].replace(".git", ""))
         if not target.exists():
             set_status(f"cloning {repo_url}", "repositories", "running")
+            command = ["git", "clone", "--depth", "1", repo_url, str(target)]
+            clone_path = source_dir / "clone-results.json"
+            clone_path.write_text(json.dumps({
+                "url": repo_url, "target": str(target),
+                "command": command, "status": "running",
+            }, indent=2), encoding="utf-8")
             try:
                 result = run_tool(
-                    ["git", "clone", "--depth", "1", repo_url, str(target)],
+                    command,
                     capture_output=True, text=True, timeout=600)
                 clone_info = {
                     "url": repo_url, "target": str(target),
+                    "command": command,
                     "status": "done" if result.returncode == 0 else "failed",
                     "returncode": result.returncode,
                     "stdout": result.stdout, "stderr": result.stderr,
                 }
             except (OSError, subprocess.TimeoutExpired) as error:
                 clone_info = {"url": repo_url, "target": str(target),
-                              "status": "failed", "error": str(error)}
-            (source_dir / "clone-results.json").write_text(
+                              "command": command, "status": "failed",
+                              "error": str(error)}
+            clone_path.write_text(
                 json.dumps(clone_info, indent=2), encoding="utf-8")
         return source_dir
     return source_dir
@@ -217,10 +225,19 @@ def invoke_runner(runner, source_dir, report_dir, language, program, repo_url):
     if RESUME and checkpoint.get(checkpoint_key, {}).get("status") == "done" and report_file.exists():
         return "done"
 
+    command = [
+        sys.executable, str(runner), str(source_dir), str(report_file),
+    ]
+    runner_result = report_dir / f"{language}-runner.json"
+    runner_result.write_text(json.dumps({
+        "language": language,
+        "program": program,
+        "command": command,
+        "status": "running",
+    }, indent=2), encoding="utf-8")
     try:
         proc = subprocess.run(
-            [sys.executable, str(runner), str(source_dir),
-             str(report_file)],
+            command,
             capture_output=True,
             text=True,
             timeout=1800,
@@ -234,12 +251,13 @@ def invoke_runner(runner, source_dir, report_dir, language, program, repo_url):
             "repository": repo_url,
             "source": str(source_dir),
             "report": str(report_file),
+            "command": command,
             "exit_code": proc.returncode,
             "stdout": proc.stdout,
             "stderr": proc.stderr,
             "timestamp": datetime.now().isoformat(),
         }
-        (report_dir / f"{language}-runner.json").write_text(
+        runner_result.write_text(
             json.dumps(result, indent=2), encoding="utf-8")
         checkpoint[checkpoint_key] = {
             "status": status,
@@ -252,8 +270,9 @@ def invoke_runner(runner, source_dir, report_dir, language, program, repo_url):
         temporary.replace(checkpoint_path)
         return status
     except (subprocess.TimeoutExpired, OSError) as error:
-        (report_dir / f"{language}-runner.json").write_text(
+        runner_result.write_text(
             json.dumps({"language": language, "status": "failed",
+                        "program": program, "command": command,
                         "error": str(error)}, indent=2),
             encoding="utf-8")
         return "failed"

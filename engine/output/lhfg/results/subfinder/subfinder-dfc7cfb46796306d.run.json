@@ -6,5 +6,12 @@
     "-silent",
     "-all"
   ],
-  "error": "[Errno 2] No such file or directory: 'subfinder'"
+  "error": "subfinder is missing; automatic installation failed (exit 1); see installer output above",
+  "status": "failed",
+  "tool": "subfinder",
+  "targets": [
+    "*.vercel.app"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-dfc7cfb46796306d.txt",
+  "updated_at": "2026-12-21T23:28:29.036579"
 }
