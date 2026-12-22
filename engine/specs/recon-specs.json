@@ -1,0 +1,1161 @@
+{
+  "recon_specs": {
+    "version": "2.0",
+    "description": "Pluggable recon orchestrator — tool registry with fast/slow variants",
+    "modes": ["passive", "chaos"],
+    "output_dir": "output",
+    "wordlists": {
+      "subdomains_top1m": "/usr/share/seclists/Discovery/DNS/subdomains-top1million.txt",
+      "subdomains_jhaddix": "/usr/share/seclists/Discovery/DNS/dns-Jhaddix.txt",
+      "subdomains_fierce": "/usr/share/seclists/Discovery/DNS/fierce-hostlist.txt",
+      "dirs_common": "/usr/share/wordlists/dirb/common.txt",
+      "dirs_big": "/usr/share/wordlists/dirb/big.txt",
+      "users": "/usr/share/wordlists/users.txt",
+      "params_fuzz": "/usr/share/wordlists/fuzz/param-fuzz.txt",
+      "user_agents": "/usr/share/wordlists/user-agents.txt",
+      "mutdss": "/usr/share/seclists/Discovery/Web-Content/mutdss.txt"
+    },
+    "tools": [
+      {
+        "name": "subfinder",
+        "mode": "passive",
+        "category": "subdomain_enum",
+        "commands": [
+          "subfinder -d {domain} -silent -all -timeout 30",
+          "subfinder -d {domain} -silent -timeout 5"
+        ],
+        "purpose": "Passive subdomain enumeration via multiple public sources",
+        "output": "subdomains, one per line"
+      },
+      {
+        "name": "amass_passive",
+        "mode": "passive",
+        "category": "subdomain_enum",
+        "commands": [
+          "amass enum -passive -d {domain} -o - -timeout 300",
+          "amass enum -passive -d {domain} -o - -timeout 30"
+        ],
+        "purpose": "Deep passive enumeration (CT logs, DNS, OSINT)",
+        "output": "subdomains, IPs, ASN"
+      },
+      {
+        "name": "crtsh",
+        "mode": "passive",
+        "category": "cert_transparency",
+        "commands": [
+          "curl -s --max-time 120 'https://crt.sh/?q=%25.{domain}&output=json'",
+          "curl -s --max-time 15 'https://crt.sh/?q=%25.{domain}&output=json'"
+        ],
+        "purpose": "Certificate Transparency via crt.sh API",
+        "output": "JSON — cert names"
+      },
+      {
+        "name": "certspotter",
+        "mode": "passive",
+        "category": "cert_transparency",
+        "commands": [
+          "curl -s --max-time 60 'https://api.certspotter.com/v1/issuances?domain={domain}&include_subdomains=true&expand=dns_names'",
+          "curl -s --max-time 10 'https://api.certspotter.com/v1/issuances?domain={domain}&include_subdomains=true&expand=dns_names'"
+        ],
+        "purpose": "Certificate Transparency via CertSpotter API",
+        "output": "JSON — cert names"
+      },
+      {
+        "name": "theharvester",
+        "mode": "passive",
+        "category": "osint",
+        "commands": [
+          "theHarvester -d {domain} -b all -f all -n",
+          "theHarvester -d {domain} -b google,bing -f all -n"
+        ],
+        "purpose": "OSINT: emails, subdomains, IPs, hosts from search engines & DNS",
+        "output": "text — emails, subdomains, IPs, hosts"
+      },
+      {
+        "name": "whois",
+        "mode": "passive",
+        "category": "registration",
+        "commands": [
+          "whois {domain}",
+          "whois {domain} | head -50"
+        ],
+        "purpose": "Domain registration data",
+        "output": "text — registrar, dates, nameservers"
+      },
+      {
+        "name": "urlscan",
+        "mode": "passive",
+        "category": "osint",
+        "commands": [
+          "curl -s --max-time 30 'https://urlscan.io/api/v1/search/?q=domain:{domain}&size=200'",
+          "curl -s --max-time 10 'https://urlscan.io/api/v1/search/?q=domain:{domain}&size=20'"
+        ],
+        "purpose": "Passive URL scan results (screenshots, IPs, tech, hashes)",
+        "output": "JSON — historical scans"
+      },
+      {
+        "name": "shodan",
+        "mode": "passive",
+        "category": "osint",
+        "commands": [
+          "shodan host {domain} --json",
+          "shodan host {domain} --min 1"
+        ],
+        "purpose": "Open ports, banners, vulns from Shodan",
+        "output": "text — ports, banners, vulns"
+      },
+      {
+        "name": "censys",
+        "mode": "passive",
+        "category": "osint",
+        "commands": [
+          "censys search --query 'domains: {domain}' --max 100",
+          "censys search --query 'domains: {domain}' --max 10"
+        ],
+        "purpose": "Cert, ports, services from Censys",
+        "output": "JSON — hosts, certs, services"
+      },
+      {
+        "name": "hackertarget_host",
+        "mode": "passive",
+        "category": "subdomain_enum",
+        "commands": [
+          "curl -s --max-time 30 'https://api.hackertarget.com/host?h={domain}'",
+          "curl -s --max-time 10 'https://api.hackertarget.com/host?h={domain}'"
+        ],
+        "purpose": "Subdomains and IPs via Hackertarget",
+        "output": "text — subdomain,ip pairs"
+      },
+      {
+        "name": "hackertarget_reversedns",
+        "mode": "passive",
+        "category": "reverse_dns",
+        "commands": [
+          "curl -s --max-time 30 'https://api.hackertarget.com/reversedns?h={ip}'",
+          "curl -s --max-time 10 'https://api.hackertarget.com/reversedns?h={ip}'"
+        ],
+        "purpose": "Reverse DNS via Hackertarget",
+        "output": "text — PTR records"
+      },
+      {
+        "name": "waybackurls",
+        "mode": "passive",
+        "category": "url_discovery",
+        "commands": [
+          "waybackurls {domain}",
+          "waybackurls {domain} | head -100"
+        ],
+        "purpose": "Archived URLs from Wayback Machine",
+        "output": "URLs, one per line"
+      },
+      {
+        "name": "gau",
+        "mode": "passive",
+        "category": "url_discovery",
+        "commands": [
+          "gau {domain}",
+          "gau {domain} | head -200"
+        ],
+        "purpose": "URLs from Wayback, Common Crawl, OTX",
+        "output": "URLs, one per line"
+      },
+      {
+        "name": "reconng",
+        "mode": "passive",
+        "category": "osint",
+        "commands": [
+          "recon-ng -s recon -- -d {domain} --hosts_enum --certs --dns",
+          "recon-ng -s recon -- -d {domain} --dns"
+        ],
+        "purpose": "Multi-source OSINT (hosts_enum, certs, dns modules)",
+        "output": "text — multi-source results"
+      },
+      {
+        "name": "securitytrails",
+        "mode": "passive",
+        "category": "osint",
+        "commands": [
+          "curl -s --max-time 30 'https://api.securitytrails.com/v1/domain/{domain}/subdomains' -H 'API-Key: {api_key}'",
+          "curl -s --max-time 10 'https://api.securitytrails.com/v1/domain/{domain}' -H 'API-Key: {api_key}'"
+        ],
+        "purpose": "Subdomains, history from SecurityTrails",
+        "output": "JSON — subdomains, history"
+      },
+      {
+        "name": "passivetotal",
+        "mode": "passive",
+        "category": "osint",
+        "commands": [
+          "curl -s --max-time 30 'https://api.passivetotal.org/v2/dns/lookup/{domain}' -u {user}:{api_key}",
+          "curl -s --max-time 10 'https://api.passivetotal.org/v2/dns/lookup/{domain}' -u {user}:{api_key}"
+        ],
+        "purpose": "Subdomains, IPs from PassiveTotal",
+        "output": "JSON — DNS lookups"
+      },
+      {
+        "name": "dnsdumpster",
+        "mode": "passive",
+        "category": "subdomain_enum",
+        "commands": [
+          "dnsdumpster -d {domain}",
+          "dnsdumpster -d {domain} -t"
+        ],
+        "purpose": "Subdomains, IPs, mail via DNSDumpster",
+        "output": "text — subdomains, IPs, mail servers"
+      },
+      {
+        "name": "maigret",
+        "mode": "passive",
+        "category": "osint",
+        "commands": [
+          "maigret {username} --no-color --timeout 30",
+          "maigret {username} --no-color --timeout 5 --limit 20"
+        ],
+        "purpose": "Social profiles by username",
+        "output": "text — profiles found"
+      },
+      {
+        "name": "sherlock",
+        "mode": "passive",
+        "category": "osint",
+        "commands": [
+          "sherlock {username} --timeout 30 --print-all",
+          "sherlock {username} --timeout 5"
+        ],
+        "purpose": "Social media accounts by username",
+        "output": "text — accounts found"
+      },
+      {
+        "name": "dig_a",
+        "mode": "active",
+        "category": "dns",
+        "commands": [
+          "dig A {domain} +time=10 +tries=3",
+          "dig +short A {domain} +time=2 +tries=1"
+        ],
+        "purpose": "IPv4 A records",
+        "output": "text — IPs"
+      },
+      {
+        "name": "dig_aaaa",
+        "mode": "active",
+        "category": "dns",
+        "commands": [
+          "dig AAAA {domain} +time=10 +tries=3",
+          "dig +short AAAA {domain} +time=2 +tries=1"
+        ],
+        "purpose": "IPv6 AAAA records",
+        "output": "text — IPv6 addresses"
+      },
+      {
+        "name": "dig_mx",
+        "mode": "active",
+        "category": "dns",
+        "commands": [
+          "dig MX {domain} +time=10 +tries=3",
+          "dig +short MX {domain} +time=2 +tries=1"
+        ],
+        "purpose": "Mail exchange records",
+        "output": "text — mail servers"
+      },
+      {
+        "name": "dig_txt",
+        "mode": "active",
+        "category": "dns",
+        "commands": [
+          "dig TXT {domain} +time=10 +tries=3",
+          "dig +short TXT {domain} +time=2 +tries=1"
+        ],
+        "purpose": "SPF, DKIM, DMARC, verification",
+        "output": "text — TXT records"
+      },
+      {
+        "name": "dig_ns",
+        "mode": "active",
+        "category": "dns",
+        "commands": [
+          "dig NS {domain} +time=10 +tries=3",
+          "dig +short NS {domain} +time=2 +tries=1"
+        ],
+        "purpose": "Nameservers",
+        "output": "text — NS records"
+      },
+      {
+        "name": "dig_soa",
+        "mode": "active",
+        "category": "dns",
+        "commands": [
+          "dig SOA {domain} +time=10 +tries=3",
+          "dig +short SOA {domain} +time=2 +tries=1"
+        ],
+        "purpose": "Zone admin (serial, refresh, retry)",
+        "output": "text — SOA record"
+      },
+      {
+        "name": "dig_caa",
+        "mode": "active",
+        "category": "dns",
+        "commands": [
+          "dig CAA {domain} +time=10 +tries=3",
+          "dig +short CAA {domain} +time=2 +tries=1"
+        ],
+        "purpose": "Cert authority policy",
+        "output": "text — CAA records"
+      },
+      {
+        "name": "dig_srv",
+        "mode": "active",
+        "category": "dns",
+        "commands": [
+          "dig SRV _sip._tcp.{domain} +time=10 +tries=3",
+          "dig +short SRV _sip._tcp.{domain} +time=2 +tries=1"
+        ],
+        "purpose": "Service records (SIP, XMPP, etc.)",
+        "output": "text — SRV records"
+      },
+      {
+        "name": "dig_cname",
+        "mode": "active",
+        "category": "dns",
+        "commands": [
+          "dig CNAME {subdomain} +time=10 +tries=3",
+          "dig +short CNAME {subdomain} +time=2 +tries=1"
+        ],
+        "purpose": "Alias records",
+        "output": "text — CNAME target"
+      },
+      {
+        "name": "dig_reverse",
+        "mode": "active",
+        "category": "dns",
+        "commands": [
+          "dig -x {ip} +time=10 +tries=3",
+          "dig +short -x {ip} +time=2 +tries=1"
+        ],
+        "purpose": "PTR / reverse DNS",
+        "output": "text — PTR record"
+      },
+      {
+        "name": "dnsrecon_std",
+        "mode": "active",
+        "category": "dns",
+        "commands": [
+          "dnsrecon -d {domain} -t std -n 8.8.8.8",
+          "dnsrecon -d {domain} -t std"
+        ],
+        "purpose": "NS, SOA, MX, A, TXT",
+        "output": "text — DNS records"
+      },
+      {
+        "name": "dnsrecon_brute",
+        "mode": "active",
+        "category": "dns",
+        "commands": [
+          "dnsrecon -d {domain} -t brute -D {wordlist:subdomains_top1m}",
+          "dnsrecon -d {domain} -t brute -D {wordlist:subdomains_jhaddix}"
+        ],
+        "purpose": "DNS brute force",
+        "output": "text — discovered subdomains"
+      },
+      {
+        "name": "dnsrecon_axfr",
+        "mode": "active",
+        "category": "dns",
+        "commands": [
+          "dnsrecon -d {domain} -t axfr",
+          "dnsrecon -d {domain} -t axfr"
+        ],
+        "purpose": "Zone transfer attempt",
+        "output": "text — zone records if leaked"
+      },
+      {
+        "name": "dnsrecon_rev",
+        "mode": "active",
+        "category": "dns",
+        "commands": [
+          "dnsrecon -d {domain} -t rev -n 8.8.8.8",
+          "dnsrecon -d {domain} -t rev"
+        ],
+        "purpose": "Reverse DNS on all resolved IPs",
+        "output": "text — PTR records"
+      },
+      {
+        "name": "dnsenum",
+        "mode": "active",
+        "category": "dns",
+        "commands": [
+          "dnsenum -o {domain} -t 30",
+          "dnsenum -o {domain} -t 5"
+        ],
+        "purpose": "Zone transfer attempt",
+        "output": "text — zone records if leaked"
+      },
+      {
+        "name": "dnsdict6",
+        "mode": "active",
+        "category": "dns",
+        "commands": [
+          "dnsdict6 -t {domain} -w {wordlist:subdomains_top1m}",
+          "dnsdict6 -t {domain} -w {wordlist:subdomains_jhaddix}"
+        ],
+        "purpose": "IPv6 DNS brute",
+        "output": "text — IPv6 hosts"
+      },
+      {
+        "name": "fierce",
+        "mode": "active",
+        "category": "dns",
+        "commands": [
+          "fierce -dns {domain} -wordlist {wordlist:subdomains_top1m} -depth 3",
+          "fierce -dns {domain} -wordlist {wordlist:subdomains_jhaddix} -depth 1"
+        ],
+        "purpose": "DNS brute force (alt)",
+        "output": "text — discovered subdomains"
+      },
+      {
+        "name": "knockpy",
+        "mode": "active",
+        "category": "dns",
+        "commands": [
+          "knockpy {domain} -w {wordlist:subdomains_top1m} -t 30",
+          "knockpy {domain} -w {wordlist:subdomains_jhaddix} -t 5"
+        ],
+        "purpose": "DNS brute force (Python)",
+        "output": "text — discovered subdomains"
+      },
+      {
+        "name": "amass_active",
+        "mode": "active",
+        "category": "subdomain_enum",
+        "commands": [
+          "amass enum -active -d {domain} -brute -w {wordlist:subdomains_top1m} -min-for-recursive 5 -timeout 600",
+          "amass enum -active -d {domain} -brute -w {wordlist:subdomains_jhaddix} -timeout 60"
+        ],
+        "purpose": "Full active enumeration + brute + recursive",
+        "output": "text — subdomains, IPs"
+      },
+      {
+        "name": "nmap_dns_zone",
+        "mode": "active",
+        "category": "dns",
+        "commands": [
+          "nmap -p 53 --script dns-zone-transfer -Pn {domain}",
+          "nmap -p 53 --script dns-zone-transfer -Pn --host-timeout 30s {domain}"
+        ],
+        "purpose": "Single zone transfer query",
+        "output": "zone records if leaked"
+      },
+      {
+        "name": "nmap_syn",
+        "mode": "active",
+        "category": "port_scan",
+        "commands": [
+          "nmap -sS -Pn -T3 --max-retries 2 --top-ports 1000 {target}",
+          "nmap -sS -Pn -T4 --max-retries 1 --top-ports 100 {target}"
+        ],
+        "purpose": "Stealth half-open scan",
+        "output": "open ports",
+        "depends_on": null
+      },
+      {
+        "name": "nmap_version",
+        "mode": "active",
+        "category": "service_enum",
+        "commands": [
+          "nmap -sV --version-intensity 5 -Pn -p {open_ports} {target}",
+          "nmap -sV --version-intensity 2 -Pn -p {open_ports} {target}"
+        ],
+        "purpose": "Service + version on confirmed open ports only",
+        "output": "service names, versions",
+        "depends_on": "nmap_syn"
+      },
+      {
+        "name": "nmap_default_scripts",
+        "mode": "active",
+        "category": "service_enum",
+        "commands": [
+          "nmap -sC -sV -Pn -p {open_ports} {target}",
+          "nmap -sC -Pn -p {open_ports} {target}"
+        ],
+        "purpose": "Default safe NSE on open ports",
+        "output": "script results",
+        "depends_on": "nmap_syn"
+      },
+      {
+        "name": "nmap_vuln",
+        "mode": "active",
+        "category": "vuln_scan",
+        "commands": [
+          "nmap --script 'vuln and safe' -sV -Pn -p {open_ports} {target}",
+          "nmap --script 'vuln and safe' -Pn -p {open_ports} --host-timeout 60s {target}"
+        ],
+        "purpose": "Safe vuln checks on open ports only",
+        "output": "vulns found",
+        "depends_on": "nmap_syn"
+      },
+      {
+        "name": "nmap_http",
+        "mode": "active",
+        "category": "web_recon",
+        "commands": [
+          "nmap -p 80,443 -sV --script http-title,http-headers,http-server-header,http-methods,http-waf-detect,http-security-headers -Pn {target}",
+          "nmap -p 80,443 -sV --script http-title,http-server-header -Pn {target}"
+        ],
+        "purpose": "HTTP fingerprint (only if 80/443 open)",
+        "output": "server, title, methods, WAF, headers",
+        "depends_on": "nmap_syn",
+        "condition": "port 80 or 443 open"
+      },
+      {
+        "name": "nmap_ssh",
+        "mode": "active",
+        "category": "service_enum",
+        "commands": [
+          "nmap -p 22 -sV --script ssh-hostkey,ssh-auth-methods -Pn {target}",
+          "nmap -p 22 -sV -Pn {target}"
+        ],
+        "purpose": "SSH host key + auth methods (only if 22 open)",
+        "output": "SSH details",
+        "depends_on": "nmap_syn",
+        "condition": "port 22 open"
+      },
+      {
+        "name": "nmap_ftp",
+        "mode": "active",
+        "category": "service_enum",
+        "commands": [
+          "nmap -p 21 -sV --script ftp-anon,ftp-syst -Pn {target}",
+          "nmap -p 21 -sV -Pn {target}"
+        ],
+        "purpose": "FTP anon + OS banner (only if 21 open)",
+        "output": "FTP details",
+        "depends_on": "nmap_syn",
+        "condition": "port 21 open"
+      },
+      {
+        "name": "nmap_smtp",
+        "mode": "active",
+        "category": "service_enum",
+        "commands": [
+          "nmap -p 25 -sV --script smtp-commands,smtp-open-relay -Pn {target}",
+          "nmap -p 25 -sV -Pn {target}"
+        ],
+        "purpose": "SMTP relay check (only if 25 open)",
+        "output": "SMTP details",
+        "depends_on": "nmap_syn",
+        "condition": "port 25 open"
+      },
+      {
+        "name": "nmap_smb",
+        "mode": "active",
+        "category": "service_enum",
+        "commands": [
+          "nmap -p 135,445 -sV --script smb-enum-shares,smb-enum-users,smb-os-discovery -Pn {target}",
+          "nmap -p 445 -sV --script smb-enum-shares -Pn {target}"
+        ],
+        "purpose": "SMB shares + users + OS (only if 135/445 open)",
+        "output": "SMB details",
+        "depends_on": "nmap_syn",
+        "condition": "port 135 or 445 open"
+      },
+      {
+        "name": "nmap_ldap",
+        "mode": "active",
+        "category": "service_enum",
+        "commands": [
+          "nmap -p 389,636 -sV --script ldap-rootdse -Pn {target}",
+          "nmap -p 389 -sV -Pn {target}"
+        ],
+        "purpose": "LDAP DSE (only if 389/636 open)",
+        "output": "LDAP DSE",
+        "depends_on": "nmap_syn",
+        "condition": "port 389 or 636 open"
+      },
+      {
+        "name": "nmap_mysql",
+        "mode": "active",
+        "category": "service_enum",
+        "commands": [
+          "nmap -p 3306 -sV --script mysql-info -Pn {target}",
+          "nmap -p 3306 -sV -Pn {target}"
+        ],
+        "purpose": "MySQL version (only if 3306 open)",
+        "output": "MySQL details",
+        "depends_on": "nmap_syn",
+        "condition": "port 3306 open"
+      },
+      {
+        "name": "nmap_mssql",
+        "mode": "active",
+        "category": "service_enum",
+        "commands": [
+          "nmap -p 1433 -sV --script ms-sql-info -Pn {target}",
+          "nmap -p 1433 -sV -Pn {target}"
+        ],
+        "purpose": "MSSQL version (only if 1433 open)",
+        "output": "MSSQL details",
+        "depends_on": "nmap_syn",
+        "condition": "port 1433 open"
+      },
+      {
+        "name": "nmap_pgsql",
+        "mode": "active",
+        "category": "service_enum",
+        "commands": [
+          "nmap -p 5432 -sV --script pgsql-info -Pn {target}",
+          "nmap -p 5432 -sV -Pn {target}"
+        ],
+        "purpose": "PostgreSQL version (only if 5432 open)",
+        "output": "PostgreSQL details",
+        "depends_on": "nmap_syn",
+        "condition": "port 5432 open"
+      },
+      {
+        "name": "nmap_mongo",
+        "mode": "active",
+        "category": "service_enum",
+        "commands": [
+          "nmap -p 27017 -sV --script mongodb-info,mongodb-database-security -Pn {target}",
+          "nmap -p 27017 -sV -Pn {target}"
+        ],
+        "purpose": "MongoDB version + auth status (only if 27017 open)",
+        "output": "MongoDB details",
+        "depends_on": "nmap_syn",
+        "condition": "port 27017 open"
+      },
+      {
+        "name": "nmap_redis",
+        "mode": "active",
+        "category": "service_enum",
+        "commands": [
+          "nmap -p 6379 -sV --script redis-info -Pn {target}",
+          "nmap -p 6379 -sV -Pn {target}"
+        ],
+        "purpose": "Redis version (only if 6379 open)",
+        "output": "Redis details",
+        "depends_on": "nmap_syn",
+        "condition": "port 6379 open"
+      },
+      {
+        "name": "nmap_snmp",
+        "mode": "active",
+        "category": "service_enum",
+        "commands": [
+          "nmap -p 161 -sU --script snmp-info,snmp-interfaces -Pn {target}",
+          "nmap -p 161 -sU --script snmp-info -Pn {target}"
+        ],
+        "purpose": "SNMP community (only if 161 open)",
+        "output": "SNMP details",
+        "depends_on": "nmap_syn",
+        "condition": "port 161 open"
+      },
+      {
+        "name": "nmap_rdp",
+        "mode": "active",
+        "category": "service_enum",
+        "commands": [
+          "nmap -p 3389 -sV --script rdp-enum-protocols -Pn {target}",
+          "nmap -p 3389 -sV -Pn {target}"
+        ],
+        "purpose": "RDP protocol version (only if 3389 open)",
+        "output": "RDP details",
+        "depends_on": "nmap_syn",
+        "condition": "port 3389 open"
+      },
+      {
+        "name": "nmap_winrm",
+        "mode": "active",
+        "category": "service_enum",
+        "commands": [
+          "nmap -p 5985,5986 -sV -Pn {target}",
+          "nmap -p 5985 -sV -Pn {target}"
+        ],
+        "purpose": "WinRM version (only if 5985/5986 open)",
+        "output": "WinRM details",
+        "depends_on": "nmap_syn",
+        "condition": "port 5985 or 5986 open"
+      },
+      {
+        "name": "nmap_kerberos",
+        "mode": "active",
+        "category": "service_enum",
+        "commands": [
+          "nmap -p 88 -sV -Pn {target}",
+          "nmap -p 88 -sV -Pn {target}"
+        ],
+        "purpose": "Kerberos version (only if 88 open)",
+        "output": "Kerberos details",
+        "depends_on": "nmap_syn",
+        "condition": "port 88 open"
+      },
+      {
+        "name": "nmap_dns_service",
+        "mode": "active",
+        "category": "service_enum",
+        "commands": [
+          "nmap -p 53 -sV --script dns-zone-transfer,dns-srv-enum,dns-version -Pn {target}",
+          "nmap -p 53 -sV --script dns-version -Pn {target}"
+        ],
+        "purpose": "DNS version, SRV, zone transfer (only if 53 open)",
+        "output": "DNS service details",
+        "depends_on": "nmap_syn",
+        "condition": "port 53 open"
+      },
+      {
+        "name": "nmap_vnc",
+        "mode": "active",
+        "category": "service_enum",
+        "commands": [
+          "nmap -p 5900 -sV -Pn {target}",
+          "nmap -p 5900 -sV -Pn {target}"
+        ],
+        "purpose": "VNC version (only if 5900 open)",
+        "output": "VNC details",
+        "depends_on": "nmap_syn",
+        "condition": "port 5900 open"
+      },
+      {
+        "name": "nmap_elasticsearch",
+        "mode": "active",
+        "category": "service_enum",
+        "commands": [
+          "nmap -p 9200 -sV --script http-json -Pn {target}",
+          "nmap -p 9200 -sV -Pn {target}"
+        ],
+        "purpose": "Elasticsearch version (only if 9200 open)",
+        "output": "ES details",
+        "depends_on": "nmap_syn",
+        "condition": "port 9200 open"
+      },
+      {
+        "name": "nmap_traceroute",
+        "mode": "active",
+        "category": "network",
+        "commands": [
+          "nmap --traceroute -Pn {target}",
+          "nmap --traceroute -Pn --host-timeout 30s {target}"
+        ],
+        "purpose": "Network path to target",
+        "output": "hops"
+      },
+      {
+        "name": "httpx",
+        "mode": "active",
+        "category": "web_recon",
+        "commands": [
+          "httpx -l {subdomains_file} -title -tech-detect -status-code -content-length -follow-redirects -threads 50 -timeout 30",
+          "httpx -l {subdomains_file} -status-code -threads 100 -timeout 5"
+        ],
+        "purpose": "Live hosts, titles, tech detection",
+        "output": "text — live URLs with metadata"
+      },
+      {
+        "name": "whatweb",
+        "mode": "active",
+        "category": "web_recon",
+        "commands": [
+          "whatweb -a 3 --url {url} --timeout 30",
+          "whatweb --url {url} --timeout 10"
+        ],
+        "purpose": "Deep web technology fingerprint",
+        "output": "text — tech stack"
+      },
+      {
+        "name": "wafw00f",
+        "mode": "active",
+        "category": "web_recon",
+        "commands": [
+          "wafw00f {url} --timeout 30",
+          "wafw00f {url} --timeout 5"
+        ],
+        "purpose": "WAF / DDoS protection detection",
+        "output": "text — WAF identified"
+      },
+      {
+        "name": "nikto",
+        "mode": "active",
+        "category": "vuln_scan",
+        "commands": [
+          "nikto -h {url} -Tuning all -maxtime 300s",
+          "nikto -h {url} -maxtime 30s"
+        ],
+        "purpose": "Web vulnerability scan",
+        "output": "text — vulns found"
+      },
+      {
+        "name": "gobuster_dir",
+        "mode": "active",
+        "category": "web_recon",
+        "commands": [
+          "gobuster dir -u {url} -w {wordlist:dirs_common} -x php,html,txt,json,xml -t 20 -timeout 30",
+          "gobuster dir -u {url} -w {wordlist:dirs_common} -x php,html -t 50 -timeout 10"
+        ],
+        "purpose": "Directory brute force",
+        "output": "text — discovered paths"
+      },
+      {
+        "name": "gobuster_vhost",
+        "mode": "active",
+        "category": "web_recon",
+        "commands": [
+          "gobuster vhost -u {url} -w {wordlist:subdomains_top1m} -t 20 -timeout 30",
+          "gobuster vhost -u {url} -w {wordlist:subdomains_jhaddix} -t 50 -timeout 10"
+        ],
+        "purpose": "Virtual host discovery",
+        "output": "text — discovered vhosts"
+      },
+      {
+        "name": "gobuster_dns",
+        "mode": "active",
+        "category": "dns",
+        "commands": [
+          "gobuster dns -d {domain} -w {wordlist:subdomains_top1m} -t 20 -timeout 30",
+          "gobuster dns -d {domain} -w {wordlist:subdomains_jhaddix} -t 50 -timeout 10"
+        ],
+        "purpose": "DNS brute force",
+        "output": "text — discovered subdomains"
+      },
+      {
+        "name": "ffuf_dir",
+        "mode": "active",
+        "category": "web_recon",
+        "commands": [
+          "ffuf -u {url}/FUZZ -w {wordlist:dirs_common} -mc 200,301,302,401,403,500 -e php,html,txt,json -t 50 -timeout 30",
+          "ffuf -u {url}/FUZZ -w {wordlist:dirs_common} -mc 200,301,302 -e php,html -t 100 -timeout 10"
+        ],
+        "purpose": "Fast directory brute force",
+        "output": "text — discovered paths"
+      },
+      {
+        "name": "ffuf_vhost",
+        "mode": "active",
+        "category": "web_recon",
+        "commands": [
+          "ffuf -u {url} -H 'Host: FUZZ.{domain}' -w {wordlist:subdomains_top1m} -mc 200,301,302,403 -t 50 -timeout 30",
+          "ffuf -u {url} -H 'Host: FUZZ.{domain}' -w {wordlist:subdomains_jhaddix} -mc 200,301 -t 100 -timeout 10"
+        ],
+        "purpose": "Virtual host brute force",
+        "output": "text — discovered vhosts"
+      },
+      {
+        "name": "ffuf_params",
+        "mode": "active",
+        "category": "web_recon",
+        "commands": [
+          "ffuf -u '{url}?FUZZ=test' -w {wordlist:params_fuzz} -mc 200,301,302,401,403,500 -t 20 -timeout 30",
+          "ffuf -u '{url}?FUZZ=test' -w {wordlist:params_fuzz} -mc 200,301,302 -t 50 -timeout 10"
+        ],
+        "purpose": "Hidden parameter discovery",
+        "output": "text — discovered params"
+      },
+      {
+        "name": "feroxbuster",
+        "mode": "active",
+        "category": "web_recon",
+        "commands": [
+          "feroxbuster -u {url} -w {wordlist:dirs_common} -x php,html,txt -t 40 --timeout 30",
+          "feroxbuster -u {url} -w {wordlist:dirs_common} -x php,html -t 100 --timeout 10"
+        ],
+        "purpose": "Aggressive directory brute force",
+        "output": "text — discovered paths"
+      },
+      {
+        "name": "dirsearch",
+        "mode": "active",
+        "category": "web_recon",
+        "commands": [
+          "dirsearch -u {url} -e php,asp,aspx,jsp,txt,html,json -t 20 --timeout 30",
+          "dirsearch -u {url} -e php,html -t 50 --timeout 10"
+        ],
+        "purpose": "Directory/file brute force",
+        "output": "text — discovered paths"
+      },
+      {
+        "name": "katana",
+        "mode": "active",
+        "category": "web_recon",
+        "commands": [
+          "katana -u {url} -d 3 -jc -af {output_file} -ct 120",
+          "katana -u {url} -d 1 -jc -af {output_file} -ct 30"
+        ],
+        "purpose": "Web crawler, URL discovery",
+        "output": "text — discovered URLs"
+      },
+      {
+        "name": "nuclei",
+        "mode": "active",
+        "category": "vuln_scan",
+        "commands": [
+          "nuclei -u {url} -t http/ -severity low,medium,high,critical -rate-limit 50 -timeout 30",
+          "nuclei -u {url} -t http/ -severity high,critical -rate-limit 100 -timeout 10"
+        ],
+        "purpose": "CVE / exposure templates",
+        "output": "text — vulns found"
+      },
+      {
+        "name": "nuclei_tech",
+        "mode": "active",
+        "category": "web_recon",
+        "commands": [
+          "nuclei -u {url} -t technologies/ -rate-limit 50 -timeout 30",
+          "nuclei -u {url} -t technologies/ -rate-limit 100 -timeout 10"
+        ],
+        "purpose": "Tech stack detection",
+        "output": "text — technologies"
+      },
+      {
+        "name": "nuclei_exposures",
+        "mode": "active",
+        "category": "vuln_scan",
+        "commands": [
+          "nuclei -u {url} -t exposures/ -rate-limit 50 -timeout 30",
+          "nuclei -u {url} -t exposures/ -rate-limit 100 -timeout 10"
+        ],
+        "purpose": "Exposed files, keys, secrets",
+        "output": "text — exposures found"
+      },
+      {
+        "name": "nuclei_misconfig",
+        "mode": "active",
+        "category": "vuln_scan",
+        "commands": [
+          "nuclei -u {url} -t misconfiguration/ -rate-limit 50 -timeout 30",
+          "nuclei -u {url} -t misconfiguration/ -rate-limit 100 -timeout 10"
+        ],
+        "purpose": "Misconfiguration detection",
+        "output": "text — misconfigs found"
+      },
+      {
+        "name": "wpscan",
+        "mode": "active",
+        "category": "web_recon",
+        "commands": [
+          "wpscan --url {url} --enumerate ap,at,u,vt --random-user-agent --timeout 30",
+          "wpscan --url {url} --enumerate u --random-user-agent --timeout 10"
+        ],
+        "purpose": "WordPress enumeration",
+        "output": "text — plugins, themes, users, vulns"
+      },
+      {
+        "name": "joomscan",
+        "mode": "active",
+        "category": "web_recon",
+        "commands": [
+          "joomscan -u {url} --scan --timeout 30",
+          "joomscan -u {url} --scan --timeout 10"
+        ],
+        "purpose": "Joomla enumeration",
+        "output": "text — components, vulns"
+      },
+      {
+        "name": "testssl",
+        "mode": "active",
+        "category": "tls",
+        "commands": [
+          "testssl.sh --quiet --noctls {domain}:443",
+          "testssl.sh --quiet --noctls --tls1_2 {domain}:443"
+        ],
+        "purpose": "TLS protocols, ciphers, heartbleed, etc.",
+        "output": "text — TLS assessment"
+      },
+      {
+        "name": "sslscan",
+        "mode": "active",
+        "category": "tls",
+        "commands": [
+          "sslscan --connect-timeout=10000 {domain}:443",
+          "sslscan --connect-timeout=3000 --tls1 {domain}:443"
+        ],
+        "purpose": "Ciphers, protocols, certs",
+        "output": "text — TLS details"
+      },
+      {
+        "name": "openssl_cert",
+        "mode": "active",
+        "category": "tls",
+        "commands": [
+          "echo | openssl s_client -connect {domain}:443 -servername {domain} 2>/dev/null | openssl x509 -noout -text",
+          "echo | openssl s_client -connect {domain}:443 -servername {domain} 2>/dev/null | openssl x509 -noout -subject -issuer -dates"
+        ],
+        "purpose": "Certificate details",
+        "output": "text — cert decoded"
+      },
+      {
+        "name": "openssl_ocsp",
+        "mode": "active",
+        "category": "tls",
+        "commands": [
+          "openssl ocsp -CAfile {ca} -issuer {issuer} -cert {cert} -url {ocsp_url} -resp_text",
+          "openssl ocsp -CAfile {ca} -issuer {issuer} -cert {cert} -url {ocsp_url}"
+        ],
+        "purpose": "Certificate revocation check",
+        "output": "text — revocation status"
+      },
+      {
+        "name": "enum4linux_ng",
+        "mode": "active",
+        "category": "protocol_enum",
+        "commands": [
+          "enum4linux-ng -a {target}",
+          "enum4linux-ng -A {target}"
+        ],
+        "purpose": "SMB: users, shares, groups, policies",
+        "output": "text — SMB enumeration"
+      },
+      {
+        "name": "smbmap",
+        "mode": "active",
+        "category": "protocol_enum",
+        "commands": [
+          "smbmap -H {target} -u '' -p '' --timeout 30",
+          "smbmap -H {target} -u '' -p '' --timeout 10"
+        ],
+        "purpose": "Anonymous SMB access",
+        "output": "text — shares, permissions"
+      },
+      {
+        "name": "smbclient",
+        "mode": "active",
+        "category": "protocol_enum",
+        "commands": [
+          "smbclient -L //{target} -N --timeout=30",
+          "smbclient -L //{target} -N --timeout=10"
+        ],
+        "purpose": "List SMB shares",
+        "output": "text — share list"
+      },
+      {
+        "name": "ldapsearch_dse",
+        "mode": "active",
+        "category": "protocol_enum",
+        "commands": [
+          "ldapsearch -x -H ldap://{target} -b '' -s base '(objectClass=*)' namingContexts -l 100 -z 1000",
+          "ldapsearch -x -H ldap://{target} -b '' -s base '(objectClass=*)' namingContexts"
+        ],
+        "purpose": "LDAP DSE (naming contexts)",
+        "output": "text — DSE entries"
+      },
+      {
+        "name": "ldapsearch_users",
+        "mode": "active",
+        "category": "protocol_enum",
+        "commands": [
+          "ldapsearch -x -H ldap://{target} -b 'dc=example,dc=com' '(sAMAccountName=*)' sAMAccountName -l 500 -z 5000",
+          "ldapsearch -x -H ldap://{target} -b 'dc=example,dc=com' '(sAMAccountName=*)' sAMAccountName -l 50"
+        ],
+        "purpose": "LDAP user enumeration",
+        "output": "text — user list"
+      },
+      {
+        "name": "snmpwalk",
+        "mode": "active",
+        "category": "protocol_enum",
+        "commands": [
+          "snmpwalk -v 2c -c public {target}",
+          "snmpwalk -v 2c -c public {target} system"
+        ],
+        "purpose": "SNMP community walk",
+        "output": "text — MIB tree"
+      },
+      {
+        "name": "snmpcheck",
+        "mode": "active",
+        "category": "protocol_enum",
+        "commands": [
+          "snmpcheck -t {target} -c public",
+          "snmpcheck -t {target} -c public -u"
+        ],
+        "purpose": "SNMP: users, interfaces, services",
+        "output": "text — SNMP details"
+      },
+      {
+        "name": "netexec_smb",
+        "mode": "active",
+        "category": "protocol_enum",
+        "commands": [
+          "nxc smb {target} --shares --timeout 30",
+          "nxc smb {target} --shares --timeout 10"
+        ],
+        "purpose": "SMB via NetExec",
+        "output": "text — shares, users"
+      },
+      {
+        "name": "netexec_ldap",
+        "mode": "active",
+        "category": "protocol_enum",
+        "commands": [
+          "nxc ldap ldap://{target} -d {domain} --users --timeout 30",
+          "nxc ldap ldap://{target} -d {domain} --users --timeout 10"
+        ],
+        "purpose": "LDAP via NetExec",
+        "output": "text — users, groups"
+      },
+      {
+        "name": "netexec_winrm",
+        "mode": "active",
+        "category": "protocol_enum",
+        "commands": [
+          "nxc winrm {target} -u '' -p '' --timeout 30",
+          "nxc winrm {target} -u '' -p '' --timeout 10"
+        ],
+        "purpose": "WinRM auth check",
+        "output": "text — auth status"
+      },
+      {
+        "name": "rpcclient",
+        "mode": "active",
+        "category": "protocol_enum",
+        "commands": [
+          "rpcclient -U '' -N {target} -c 'enumdomusers;enumdomgroups;netshareenum' --connect-timeout 30",
+          "rpcclient -U '' -N {target} -c 'enumdomusers' --connect-timeout 10"
+        ],
+        "purpose": "RPC user/group/share enumeration",
+        "output": "text — domain users, groups, shares"
+      },
+      {
+        "name": "kerbrute",
+        "mode": "active",
+        "category": "protocol_enum",
+        "commands": [
+          "kerbrute userenum ldap://{target} --dc {domain} --timeout 30",
+          "kerbrute userenum ldap://{target} --dc {domain} --timeout 10"
+        ],
+        "purpose": "Kerberos user enumeration",
+        "output": "text — valid usernames"
+      },
+      {
+        "name": "adidnsdump",
+        "mode": "active",
+        "category": "protocol_enum",
+        "commands": [
+          "adidnsdump {dc} {domain} --timeout 30",
+          "adidnsdump {dc} {domain} --timeout 10"
+        ],
+        "purpose": "AD DNS zone records",
+        "output": "text — DNS zone records"
+      },
+      {
+        "name": "arp_scan",
+        "mode": "active",
+        "category": "network",
+        "commands": [
+          "arp-scan --interface {iface} -r {subnet} --retry 3",
+          "arp-scan --interface {iface} -r {subnet} --retry 1"
+        ],
+        "purpose": "Local ARP discovery (L2 only)",
+        "output": "text — MAC + IP pairs"
+      },
+      {
+        "name": "netdiscover",
+        "mode": "active",
+        "category": "network",
+        "commands": [
+          "netdiscover -r {subnet} -i {iface} -t 30",
+          "netdiscover -r {subnet} -i {iface} -t 5"
+        ],
+        "purpose": "ARP discovery on subnet",
+        "output": "text — MAC + IP pairs"
+      }
+    ]
+  }
+}   

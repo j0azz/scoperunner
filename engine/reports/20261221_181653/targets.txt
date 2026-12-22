@@ -1,0 +1,121 @@
+"Website Hosting platform (customer containers, shared database, host servers)",OTHER,,true,true,medium,high,high,critical,,2026-12-10 21:10:48 UTC,2026-12-10 21:10:48 UTC
+*.at.corporatetools.com,WILDCARD,Impersonation/preview hosts; report findings against the primary host instead.,false,false,none,none,none,none,,2026-11-02 18:15:23 UTC,2026-11-02 18:15:23 UTC
+*.at.two.one.corporatetools.com,WILDCARD,Impersonation/preview hosts; report findings against the primary host instead.,false,false,none,none,none,none,,2026-11-02 18:15:26 UTC,2026-11-02 18:15:26 UTC
+*.corporatetools.com,WILDCARD,"",true,true,,,,low,,2021-12-22 23:18:30 UTC,2026-11-02 18:13:12 UTC
+*.epik.com,WILDCARD,,true,true,medium,medium,low,low,,2023-07-10 18:15:18 UTC,2026-11-02 18:25:21 UTC
+*.onlineaccount.net,WILDCARD,"",true,true,medium,high,medium,low,"Ruby, Elastic Search, JavaScript, PostgresSQL, Rails, English, Amazon AWS WAF, Amazon DynamoDB, AmazonRDS, Amazon Web Services, AngularJS, Docker",2021-12-22 19:01:08 UTC,2026-11-02 18:27:39 UTC
+*api-v3*.corporatetools.com,WILDCARD,,false,false,,,,none,,2023-05-14 00:53:52 UTC,2026-11-02 18:13:17 UTC
+*api-v3*.onlineaccount.*,WILDCARD,,false,false,,,,none,,2023-05-14 00:53:52 UTC,2026-11-02 18:13:26 UTC
+*api-v3*.onlineaccount.net,WILDCARD,,false,false,,,,none,,2023-05-14 00:53:52 UTC,2026-11-02 18:13:28 UTC
+*staging*.corporatetools.com,WILDCARD,,false,false,none,none,none,none,,2023-10-13 14:31:05 UTC,2023-10-13 14:31:05 UTC
+*staging*.epik.com,WILDCARD,,false,false,none,none,none,none,,2023-08-06 19:39:27 UTC,2023-08-06 19:39:27 UTC
+*staging*.nameliquidate.com,WILDCARD,,false,false,not_defined,not_defined,not_defined,none,,2024-01-12 03:24:40 UTC,2024-01-12 03:24:40 UTC
+*test*.corporatetools.com,WILDCARD,,false,false,,,,none,,2023-05-14 00:53:52 UTC,2023-10-13 14:28:11 UTC
+*test*.epik.com,WILDCARD,,false,false,none,none,none,none,,2023-08-06 19:39:27 UTC,2023-08-06 19:39:27 UTC
+*test*.nameliquidate.com,WILDCARD,,false,false,not_defined,not_defined,not_defined,none,,2024-01-12 03:24:06 UTC,2024-01-12 03:24:06 UTC
+*test*.onlineaccount.*,WILDCARD,,false,false,,,,none,,2023-05-14 00:53:52 UTC,2026-11-02 18:13:30 UTC
+*test*.onlineaccount.net,WILDCARD,,false,false,,,,none,,2023-05-14 00:53:52 UTC,2026-11-02 18:13:32 UTC
+- If a response contains card data, redact it before including it in a report.",true,true,,,,critical,,2026-09-30 14:11:46 UTC,2026-09-30 14:11:46 UTC
+- If a response contains card data, redact it before including it in a report.",true,true,,,,critical,,2026-11-17 14:58:48 UTC,2026-11-17 14:58:48 UTC
+- Report findings against this host; do not pivot from it to other hosts.",true,true,,,,medium,,2026-09-30 14:25:18 UTC,2026-09-30 14:25:18 UTC
+- Use only card-network test card numbers.
+- Use only card-network test card numbers. Never enter or submit a real card number.
+1565428192,APPLE_STORE_APP_ID,"Sign up for a free account on Northwest Registered Agent, https://www.northwestregisteredagent.com/get-a-free-account, and assign a phone number to yourself. Then login to your phone app on iOS",true,true,low,none,low,medium,,2022-10-24 20:47:28 UTC,2022-10-24 20:47:28 UTC
+2fa-enroll.corporatetools.com,URL,,true,true,medium,high,high,critical,,2026-11-02 18:13:36 UTC,2026-11-02 18:13:36 UTC
+accounts.epik.com,URL,,true,true,medium,medium,low,critical,,2026-11-02 18:15:44 UTC,2026-11-02 18:15:44 UTC
+accounts.northwestregisteredagent.com,URL,,true,true,medium,medium,medium,critical,,2026-11-02 18:16:24 UTC,2026-11-02 18:16:24 UTC
+accounts.registeredagentsinc.com,URL,,true,true,medium,high,high,critical,,2026-11-02 18:17:10 UTC,2026-11-02 18:17:10 UTC
+adm.epik.com,URL,,true,true,medium,high,high,critical,,2026-11-02 18:15:46 UTC,2026-11-02 18:15:46 UTC
+alpha.kc.epik.com,URL,,true,true,medium,medium,low,high,,2026-11-02 18:15:48 UTC,2026-11-02 18:26:06 UTC
+alpha2.kc.epik.com,URL,,true,true,medium,medium,low,high,,2026-11-02 18:15:50 UTC,2026-11-02 18:26:15 UTC
+api-authed.epik.com,URL,,true,true,medium,high,high,critical,,2026-11-02 18:27:51 UTC,2026-11-02 18:27:51 UTC
+api.agentprocessing.com,URL,,true,true,high,medium,medium,critical,,2023-06-30 16:42:46 UTC,2023-07-13 09:26:53 UTC
+api.corporatetools.com,URL,This is our public API,true,true,low,high,medium,critical,"PostgresSQL, AmazonRDS, Ruby, English",2021-12-23 19:26:10 UTC,2021-12-30 16:01:37 UTC
+api.epik.com,URL,,true,true,medium,high,high,critical,,2026-11-02 18:27:55 UTC,2026-11-02 18:27:55 UTC
+ats.corporatetools.com,URL,,true,true,low,high,medium,high,,2026-11-02 18:14:32 UTC,2026-11-02 18:14:32 UTC
+beta.kc.epik.com,URL,,true,true,medium,medium,low,high,,2026-11-02 18:15:52 UTC,2026-11-02 18:26:23 UTC
+bitmitigate.epik.com,URL,,false,false,none,none,none,none,,2023-08-03 08:35:30 UTC,2023-08-03 08:35:30 UTC
+builder-api.corporatetools.com,URL,,true,true,medium,high,high,high,,2026-11-02 18:13:39 UTC,2026-11-02 18:24:54 UTC
+builder.corporatetools.com,URL,,true,true,medium,high,high,high,,2026-11-02 18:13:41 UTC,2026-11-02 18:25:02 UTC
+cartographer.corporatetools.com,URL,,true,true,low,high,medium,high,,2026-11-02 18:14:35 UTC,2026-11-02 18:14:35 UTC
+chat-agent.corporatetools.com,URL,,true,true,low,high,medium,high,,2026-11-02 18:14:37 UTC,2026-11-02 18:14:37 UTC
+chat.corporatetools.com,URL,,true,true,low,high,medium,high,,2026-11-02 18:14:39 UTC,2026-11-02 18:14:39 UTC
+com.corporatetools.phoneservice,GOOGLE_PLAY_APP_ID,"Sign up for a free account on Northwest Registered Agent, https://www.northwestregisteredagent.com/get-a-free-account, and assign a phone number to yourself. Then login to your phone app on iOS",true,true,low,none,low,medium,,2022-10-24 20:51:07 UTC,2022-10-24 20:51:07 UTC
+comms-email-webhooks.corporatetools.com,URL,,true,true,low,high,medium,high,,2026-11-02 18:14:41 UTC,2026-11-02 18:14:41 UTC
+comms-livechat.corporatetools.com,URL,,true,true,medium,high,high,critical,,2026-11-02 18:13:44 UTC,2026-11-02 18:13:44 UTC
+con-troll.epik.com,URL,,true,true,medium,high,high,critical,,2026-11-02 18:15:54 UTC,2026-11-02 18:15:54 UTC
+corp-appointment-scheduling.com,URL,,true,true,low,medium,medium,medium,,2026-11-02 18:15:34 UTC,2026-11-02 18:15:34 UTC
+ct-frontend.corporatetools.com,URL,,true,true,medium,high,high,critical,,2026-11-02 18:13:47 UTC,2026-11-02 18:13:47 UTC
+ct-reports.corporatetools.com,URL,,true,true,low,high,medium,high,,2026-11-02 18:14:43 UTC,2026-11-02 18:14:43 UTC
+data-map-client-docs.corporatetools.com,URL,,true,true,low,low,low,low,,2026-11-02 18:15:04 UTC,2026-11-02 18:15:04 UTC
+delta.kc.epik.com,URL,,true,true,medium,medium,low,high,,2026-11-02 18:15:56 UTC,2026-11-02 18:26:28 UTC
+digitalwallets.corporatetools.com,URL,,true,true,medium,high,high,critical,,2026-11-02 18:13:49 UTC,2026-11-02 18:13:49 UTC
+dipswitch.corporatetools.com,URL,,true,true,low,high,medium,high,,2026-11-02 18:14:46 UTC,2026-11-02 18:14:46 UTC
+docs-userapi.epik.com,URL,,true,true,low,low,low,low,,2026-11-02 18:16:21 UTC,2026-11-02 18:16:21 UTC
+embed.securepay.onlineaccount-payments.com,URL,"Payment iframe for the card tokenization service (production).
+epik.com,URL,,true,true,medium,medium,low,high,,2026-11-02 18:15:40 UTC,2026-11-02 18:25:39 UTC
+epsilon.kc.epik.com,URL,,true,true,medium,medium,low,high,,2026-11-02 18:15:59 UTC,2026-11-02 18:26:43 UTC
+escrow.epik.com,URL,,true,true,medium,medium,low,medium,,2026-11-02 18:16:02 UTC,2026-11-02 18:27:19 UTC
+esign.corporatetools.com,URL,,true,true,medium,high,high,critical,,2026-11-02 18:13:51 UTC,2026-11-02 18:13:51 UTC
+gamma.kc.epik.com,URL,,true,true,medium,medium,low,high,,2026-11-02 18:16:04 UTC,2026-11-02 18:26:48 UTC
+https://www.northwestregisteredagent.com/get-a-free-account,URL,You can signup for a free account here to access our Client Portal. ,true,true,medium,medium,medium,high,,2022-01-17 19:07:08 UTC,2026-11-02 18:27:35 UTC
+iam.corporatetools.com,URL,,true,true,medium,high,high,critical,,2026-11-02 18:13:54 UTC,2026-11-02 18:13:54 UTC
+icarus-callbacks.corporatetools.com,URL,,true,true,medium,high,high,high,,2026-11-02 18:13:57 UTC,2026-11-02 18:25:07 UTC
+icarus-public.corporatetools.com,URL,,true,true,medium,high,high,high,,2026-11-02 18:13:58 UTC,2026-11-02 18:25:11 UTC
+id-1.epik.com,URL,,true,true,low,high,medium,high,,2026-11-02 18:27:58 UTC,2026-11-02 18:27:58 UTC
+id-2.epik.com,URL,,true,true,low,high,medium,high,,2026-11-02 18:28:08 UTC,2026-11-02 18:28:08 UTC
+id.corporatetools.com,URL,,true,true,medium,high,high,critical,,2026-11-02 18:14:01 UTC,2026-11-02 18:14:01 UTC
+id.epik.com,URL,,true,true,medium,medium,low,critical,,2026-11-02 18:16:06 UTC,2026-11-02 18:16:06 UTC
+id.northwestregisteredagent.com,URL,,true,true,medium,medium,medium,critical,,2026-11-02 18:16:35 UTC,2026-11-02 18:16:35 UTC
+id.registeredagentsinc.com,URL,,true,true,medium,high,high,critical,,2026-11-02 18:17:12 UTC,2026-11-02 18:17:12 UTC
+identifier,asset_type,instruction,eligible_for_bounty,eligible_for_submission,availability_requirement,confidentiality_requirement,integrity_requirement,max_severity,system_tags,created_at,updated_at
+industry-insights-api.corporatetools.com,URL,,true,true,low,medium,medium,medium,,2026-11-02 18:14:53 UTC,2026-11-02 18:14:53 UTC
+legal-api.corporatetools.com,URL,,true,true,medium,high,high,critical,,2026-11-02 18:14:03 UTC,2026-11-02 18:14:03 UTC
+legal-portal.corporatetools.com,URL,,true,true,medium,high,high,critical,,2026-11-02 18:14:06 UTC,2026-11-02 18:14:06 UTC
+m1.corporatetools.com,URL,"",true,true,high,high,high,critical,,2021-12-22 23:19:25 UTC,2022-05-30 17:03:01 UTC
+mcp.northwestregisteredagent.com,URL,,true,true,medium,high,high,critical,,2026-11-02 18:16:37 UTC,2026-11-02 18:16:37 UTC
+meet2.corporatetools.com,URL,,true,true,low,medium,medium,medium,,2026-11-02 18:14:55 UTC,2026-11-02 18:14:55 UTC
+mobile-messaging-api.corporatetools.com,URL,,true,true,medium,high,high,high,,2026-11-02 18:14:09 UTC,2026-11-02 18:25:14 UTC
+my.epik.com,URL,,true,true,medium,medium,low,low,,2026-11-02 18:16:08 UTC,2026-11-02 18:27:28 UTC
+nameliquidate.com,URL,,true,true,medium,high,high,high,,2024-01-12 03:23:01 UTC,2024-01-12 03:23:01 UTC
+northwestregisteredagent.com,URL,"",true,true,medium,medium,medium,high,,2021-12-22 23:18:55 UTC,2026-11-02 18:27:31 UTC
+notifications-coverage.corporatetools.com,URL,,true,true,low,low,low,low,,2026-11-02 18:15:08 UTC,2026-11-02 18:15:08 UTC
+notifications-docs.corporatetools.com,URL,,true,true,low,low,low,low,,2026-11-02 18:15:12 UTC,2026-11-02 18:15:12 UTC
+notifications-gem.corporatetools.com,URL,,true,true,low,low,low,low,,2026-11-02 18:15:14 UTC,2026-11-02 18:15:14 UTC
+notifications.corporatetools.com,URL,,true,true,low,high,medium,high,,2026-11-02 18:14:49 UTC,2026-11-02 18:14:49 UTC
+profiler.corporatetools.com,URL,,true,true,low,high,medium,high,,2026-11-02 18:14:51 UTC,2026-11-02 18:14:51 UTC
+quickpay.corporatetools.com,URL,,true,true,medium,high,high,critical,,2026-11-02 18:14:11 UTC,2026-11-02 18:14:11 UTC
+quickpay.northwestregisteredagent.com,URL,,true,true,medium,medium,medium,critical,,2026-11-02 18:16:48 UTC,2026-11-02 18:16:48 UTC
+quickpay.registeredagentsinc.com,URL,,true,true,medium,high,high,critical,,2026-11-02 18:17:15 UTC,2026-11-02 18:17:15 UTC
+rdap-whois.epik.com,URL,,true,true,medium,medium,low,high,,2026-11-02 18:16:10 UTC,2026-11-02 18:27:00 UTC
+rdap.epik.com,URL,,true,true,medium,medium,low,high,,2026-11-02 18:16:12 UTC,2026-11-02 18:27:16 UTC
+rdapd.epik.com,URL,,true,true,medium,high,high,critical,,2026-11-02 18:16:14 UTC,2026-11-02 18:16:14 UTC
+registeredagentsinc.com,URL,"",true,true,,,,high,,2021-12-22 23:19:05 UTC,2026-11-02 18:27:46 UTC
+registrar.epik.com,URL,,true,true,medium,medium,low,medium,,2026-11-02 18:16:16 UTC,2026-11-02 18:27:24 UTC
+scout.corporatetools.com,URL,,true,true,low,low,low,low,,2026-11-02 18:15:17 UTC,2026-11-02 18:15:17 UTC
+securepay.onlineaccount-payments.com,URL,PCI card rules identical to the tokenizer entry; test cards only.,true,true,medium,high,high,critical,,2026-11-02 18:17:04 UTC,2026-11-02 18:17:04 UTC
+stageline-api.corporatetools.com,URL,,true,true,medium,high,high,critical,,2026-11-02 18:14:13 UTC,2026-11-02 18:14:13 UTC
+stageline.corporatetools.com,URL,,true,true,medium,high,high,critical,,2026-11-02 18:14:15 UTC,2026-11-02 18:14:15 UTC
+static.corporatetools.com,URL,,true,true,low,low,low,low,,2026-11-02 18:15:18 UTC,2026-11-02 18:15:18 UTC
+static.onlineaccount.net,URL,,true,true,low,low,low,low,,2026-11-02 18:17:06 UTC,2026-11-02 18:17:06 UTC
+suspended.epik.com,URL,,true,true,low,low,low,low,,2026-11-02 18:16:23 UTC,2026-11-02 18:16:23 UTC
+tokenizer.onlineaccount.net,URL,"Payment card tokenization API (production). Already covered by *.onlineaccount.net; listed separately for the rules below.
+tokenizertest.corporatetools.com,URL,"Test instance of the payment card tokenization API, in scope for penetration testing only. This is an exception to the *test*.corporatetools.com exclusion; other test and staging hosts remain out of scope. It is separate from production.
+tp-nl.epik.com,URL,,false,false,none,none,none,none,,2023-08-07 05:34:08 UTC,2023-08-07 05:34:08 UTC
+usersapiv2.epik.com,URL,,true,true,medium,medium,low,critical,,2026-11-02 18:16:18 UTC,2026-11-02 18:16:18 UTC
+v2-api-docs.corporatetools.com,URL,,true,true,low,low,low,low,,2026-11-02 18:15:20 UTC,2026-11-02 18:15:20 UTC
+v2-api.corporatetools.com/,URL,,true,true,high,medium,medium,critical,,2023-08-09 16:36:45 UTC,2023-08-09 16:36:45 UTC
+v2-beta.corporatetools.com,URL,,true,true,low,medium,medium,medium,,2026-11-02 18:14:58 UTC,2026-11-02 18:14:58 UTC
+v2-chat.corporatetools.com,URL,,true,true,medium,high,high,critical,,2026-11-02 18:14:17 UTC,2026-11-02 18:14:17 UTC
+v2-legal.corporatetools.com,URL,,true,true,medium,high,high,critical,,2026-11-02 18:14:19 UTC,2026-11-02 18:14:19 UTC
+v2-workflows-public.corporatetools.com,URL,,true,true,medium,high,high,critical,,2026-11-02 18:14:21 UTC,2026-11-02 18:14:21 UTC
+v2.corporatetools.com,URL,,true,true,medium,high,high,critical,,2026-11-02 18:14:23 UTC,2026-11-02 18:14:23 UTC
+workflows-frontend-livechat.corporatetools.com,URL,,true,true,medium,high,high,high,,2026-11-02 18:14:26 UTC,2026-11-02 18:25:18 UTC
+workflows-livechat.corporatetools.com,URL,,true,true,medium,high,high,critical,,2026-11-02 18:14:28 UTC,2026-11-02 18:14:28 UTC
+workflows-qa.corporatetools.com,URL,,true,true,low,medium,medium,medium,,2026-11-02 18:15:02 UTC,2026-11-02 18:15:02 UTC
+workflows.corporatetools.com,URL,,true,true,medium,high,high,critical,,2026-11-02 18:14:30 UTC,2026-11-02 18:14:30 UTC
+www.agentprocessing.com,URL,,true,true,low,medium,medium,medium,,2026-11-02 18:15:27 UTC,2026-11-02 18:15:27 UTC
+www.corporatetools.com,URL,"",true,true,high,high,high,high,,2021-12-22 23:18:20 UTC,2026-11-02 18:24:52 UTC
+www.epik.com,URL,,true,true,medium,medium,low,high,,2026-11-02 18:15:42 UTC,2026-11-02 18:25:50 UTC
+www.onlineaccount.net,URL,"",true,true,high,high,high,critical,"English, Ruby, Rails, PostgresSQL, Amazon AWS WAF",2021-12-22 20:35:45 UTC,2022-05-30 17:02:51 UTC
+www.registeredagentsinc.com,URL,,true,true,medium,high,high,high,,2026-11-02 18:17:08 UTC,2026-11-02 18:27:49 UTC

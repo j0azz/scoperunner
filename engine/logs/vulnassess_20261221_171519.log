@@ -1,0 +1,50 @@
+/bin/sh: 1: jq: not found
+[+] 121 unique targets
+
+============================================================
+$ httpx -l reports/20261221_171519/targets.txt -silent -sc -title -td -tech-detect -follow-redirects -json
+============================================================
+[done] exit=127 → reports/20261221_171519/httpx.jsonl
+
+============================================================
+$ dnsx -l reports/20261221_171519/targets.txt -silent -cname -a -aaaa -mx -ns -resp -json
+============================================================
+[done] exit=127 → reports/20261221_171519/dnsx.jsonl
+
+============================================================
+$ nmap -sV -sC --script=vuln -oX reports/20261221_171519/nmap.xml --open -T4 $(cat reports/20261221_171519/targets.txt | head -100)
+============================================================
+[done] exit=127 → reports/20261221_171519/nmap_stdout.txt
+
+============================================================
+$ nuclei -l reports/20261221_171519/targets.txt -silent -severity low,medium,high,critical -rate-limit 150 -retries 2 -jsonl
+============================================================
+[done] exit=127 → reports/20261221_171519/nuclei.jsonl
+
+============================================================
+$ katana -l reports/20261221_171519/targets.txt -silent -d 3 -jc -json
+============================================================
+[done] exit=127 → reports/20261221_171519/katana.jsonl
+
+============================================================
+$ ffuf -c 'ffuf-1797884119' -H 'Accept: text/html' -fs 404 -w /usr/share/wordlists/dirb/common.txt -u {URL}/{FUF} -of json -o reports/20261221_171519/ffuf.json $(cat reports/20261221_171519/live_hosts.txt | head -50 | sed "s|^|URL=|")
+============================================================
+[done] exit=127 → reports/20261221_171519/ffuf_stdout.txt
+
+============================================================
+$ nikto -h $(head -1 reports/20261221_171519/live_hosts.txt) -Format json -output reports/20261221_171519/nikto.json
+============================================================
+[done] exit=127 → reports/20261221_171519/nikto_stdout.txt
+
+============================================================
+[+] Reports in: reports/20261221_171519/
+    dnsx.jsonl                             28 bytes
+    ffuf_stdout.txt                        28 bytes
+    httpx.jsonl                            29 bytes
+    katana.jsonl                           30 bytes
+    live_hosts.txt                          0 bytes
+    nikto_stdout.txt                       29 bytes
+    nmap_stdout.txt                        28 bytes
+    nuclei.jsonl                           30 bytes
+    targets.txt                        15,076 bytes
+============================================================

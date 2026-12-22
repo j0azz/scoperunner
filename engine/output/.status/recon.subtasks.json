@@ -1,0 +1,27 @@
+{
+  "subfinder": {
+    "status": "failed",
+    "task": "*.mlstatic.com",
+    "updated_at": "2026-12-21T23:01:44.585941"
+  },
+  "amass_passive": {
+    "status": "failed",
+    "task": "*.mlstatic.com",
+    "updated_at": "2026-12-21T23:01:44.868939"
+  },
+  "crtsh": {
+    "status": "running",
+    "task": "*.mlstatic.com",
+    "updated_at": "2026-12-21T23:01:44.974868"
+  },
+  "certspotter": {
+    "status": "done",
+    "task": "*.kangu.tech",
+    "updated_at": "2026-12-21T23:01:44.255296"
+  },
+  "urlscan": {
+    "status": "done",
+    "task": "api.mercadolibre.com",
+    "updated_at": "2026-12-21T22:58:07.973444"
+  }
+}

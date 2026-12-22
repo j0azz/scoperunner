@@ -1,0 +1,16 @@
+[*] 116 target(s) loaded from /mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/scopes_for_corporatetools_at_2026-12-20_22_05_34_UTC.csv
+[*] Mode: passive (change with 'recon_mode = chaos')
+
+  → subfinder/identifier ...   ✓ subfinder/identifier.txt (1 lines)
+(0.1s)
+  → amass_passive/identifier ...   ✓ amass_passive/identifier.txt (1 lines)
+(0.1s)
+  → crtsh/identifier ...   ✓ crtsh/identifier.txt (7 lines)
+(0.8s)
+  → certspotter/identifier ...   ✓ certspotter/identifier.txt (1 lines)
+(0.6s)
+  → theharvester/identifier ...   ✓ theharvester/identifier.txt (1 lines)
+(0.1s)
+  → whois/identifier ...   ✓ whois/identifier.txt (1 lines)
+(0.0s)
+  → urlscan/identifier ... 

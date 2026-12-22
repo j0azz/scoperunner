@@ -1,0 +1,2 @@
+hackerone.com/opportunities/all/search?bbp=true&asset_types=CIDR%2CURL%2CWILDCARD%2CAPI&ordering=Newest+programs
+bugcrowd.com/engagements?category=bug_bounty&target_categories=api%2Cip_address%2Cwebsite&sort_by=starts&sort_direction=desc&page=1

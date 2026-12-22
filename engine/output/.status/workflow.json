@@ -1,0 +1,64 @@
+{
+  "run_id": "228c9e3c4e",
+  "scope": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/assets",
+  "recon_mode": "passive",
+  "updated_at": "2026-12-21T23:01:47.744978",
+  "sessions": [],
+  "subtasks": {},
+  "stages": {
+    "discovery": {
+      "status": "queued",
+      "current_task": "interrupted; resumable",
+      "session": null,
+      "exit_code": null,
+      "log_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/logs/discovery_20261221_221608.log",
+      "started_at": "2026-12-21T22:16:08.775558",
+      "finished_at": null
+    },
+    "recon": {
+      "status": "queued",
+      "current_task": "interrupted; resumable",
+      "session": null,
+      "exit_code": null,
+      "log_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/logs/recon_20261221_221609.log",
+      "started_at": "2026-12-21T22:16:09.175752",
+      "finished_at": null
+    },
+    "lhfg": {
+      "status": "queued",
+      "current_task": "interrupted; resumable",
+      "session": null,
+      "exit_code": null,
+      "log_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/logs/lhfg_20261221_221609.log",
+      "started_at": "2026-12-21T22:16:09.383670",
+      "finished_at": null
+    },
+    "vulnassess": {
+      "status": "queued",
+      "current_task": "interrupted; resumable",
+      "session": null,
+      "exit_code": null,
+      "log_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/logs/vulnassess_20261221_221609.log",
+      "started_at": "2026-12-21T22:16:09.606452",
+      "finished_at": null
+    },
+    "codesec": {
+      "status": "queued",
+      "current_task": "waiting for completed dependencies: recon",
+      "session": null,
+      "exit_code": null,
+      "log_file": null,
+      "started_at": null,
+      "finished_at": null
+    },
+    "report": {
+      "status": "queued",
+      "current_task": "waiting for completed dependencies: vulnassess, codesec",
+      "session": null,
+      "exit_code": null,
+      "log_file": null,
+      "started_at": null,
+      "finished_at": null
+    }
+  }
+}

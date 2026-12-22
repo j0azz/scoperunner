@@ -1,0 +1,9 @@
+buyingflow.mercadolibre.com.co
+e.mercadolibre.com.co
+learninghub.mercadolibre.com.co
+mercadolibre.com.co
+realtime-dev.mercadolibre.com.co
+realtime-prod.mercadolibre.com.co
+realtime-test.mercadolibre.com.co
+realtime.mercadolibre.com.co
+test-vendedores.mercadolibre.com.co

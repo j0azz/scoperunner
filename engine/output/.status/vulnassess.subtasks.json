@@ -1,0 +1,32 @@
+{
+  "assets": {
+    "status": "idle",
+    "task": "monitoring 4709 ready assets",
+    "updated_at": "2026-12-21T23:01:22.565296"
+  },
+  "subfinder": {
+    "status": "failed",
+    "task": "subfinder: failed, 0 subdomains; [Errno 2] No such file or directory: 'subfinder'",
+    "updated_at": "2026-12-21T22:18:08.451554"
+  },
+  "normalize": {
+    "status": "idle",
+    "task": "normalize: no changed web targets",
+    "updated_at": "2026-12-21T23:01:22.524398"
+  },
+  "httpx": {
+    "status": "failed",
+    "task": "httpx: failed for 3919 target(s); [Errno 2] No such file or directory: 'httpx'",
+    "updated_at": "2026-12-21T22:18:08.742094"
+  },
+  "nuclei": {
+    "status": "failed",
+    "task": "nuclei: failed for 3919 target(s); [Errno 2] No such file or directory: 'nuclei'",
+    "updated_at": "2026-12-21T22:18:08.960960"
+  },
+  "katana": {
+    "status": "failed",
+    "task": "katana: failed for 3919 target(s); [Errno 2] No such file or directory: 'katana'",
+    "updated_at": "2026-12-21T22:18:09.181426"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "mode": "passive",
+  "target_count": 4724,
+  "asset_filter": {
+    "assets": 6433,
+    "in_scope": 6433,
+    "out_of_scope": 0,
+    "unsupported": 1700,
+    "platform_urls": 5,
+    "targets": 4724,
+    "inventory": [
+      "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/assets/hackerone_assets.json",
+      "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/assets/bugcrowd_assets.json"
+    ]
+  },
+  "tools": {
+    "subfinder": {
+      "status": "failed",
+      "target": "*.mlstatic.com",
+      "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/subfinder/_.mlstatic.com.txt",
+      "duration_seconds": 0.23
+    },
+    "amass_passive": {
+      "status": "failed",
+      "target": "*.mlstatic.com",
+      "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/amass_passive/_.mlstatic.com.txt",
+      "duration_seconds": 0.181
+    },
+    "crtsh": {
+      "status": "done",
+      "target": "*.kangu.tech",
+      "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/crtsh/_.kangu.tech.txt",
+      "duration_seconds": 7.246
+    },
+    "certspotter": {
+      "status": "done",
+      "target": "*.kangu.tech",
+      "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.kangu.tech.txt",
+      "duration_seconds": 0.619
+    },
+    "theharvester": {
+      "mode": "passive",
+      "available": false,
+      "status": "pending"
+    },
+    "whois": {
+      "mode": "passive",
+      "available": true,
+      "status": "pending"
+    },
+    "urlscan": {
+      "status": "done",
+      "target": "api.mercadolibre.com",
+      "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/urlscan/api.mercadolibre.com.txt",
+      "duration_seconds": 0.73
+    },
+    "dns_records": {
+      "mode": "active",
+      "available": true,
+      "status": "skipped: active mode disabled"
+    },
+    "dig_reverse": {
+      "mode": "active",
+      "available": true,
+      "status": "skipped: active mode disabled"
+    },
+    "dnsrecon": {
+      "mode": "active",
+      "available": false,
+      "status": "skipped: active mode disabled"
+    },
+    "amass_active": {
+      "mode": "active",
+      "available": false,
+      "status": "skipped: active mode disabled"
+    },
+    "nmap": {
+      "mode": "active",
+      "available": false,
+      "status": "skipped: active mode disabled"
+    },
+    "whatweb": {
+      "mode": "active",
+      "available": false,
+      "status": "skipped: active mode disabled"
+    },
+    "wafw00f": {
+      "mode": "active",
+      "available": false,
+      "status": "skipped: active mode disabled"
+    },
+    "testssl": {
+      "mode": "active",
+      "available": false,
+      "status": "skipped: active mode disabled"
+    }
+  },
+  "updated_at": "2026-12-21T22:16:10.057346"
+}
