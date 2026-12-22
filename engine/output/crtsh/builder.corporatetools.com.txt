@@ -1,3 +1,0 @@
-api.dev.builder.corporatetools.com
-dev.builder.corporatetools.com
-monitor.dev.builder.corporatetools.com

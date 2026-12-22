@@ -1,1 +1,0 @@
-{"code":"not_allowed_by_plan","message":"Cannot search https://hackerone.com/teams/robinhood/assets/download_csv.csv because it is not beneath an eTLD available for public registration; if you need to monitor this domain, please contact sslmate@sslmate.com to discuss alternative options"}

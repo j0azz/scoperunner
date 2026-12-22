@@ -1,8 +1,0 @@
-buyingflow.mercadolibre.com.uy
-learninghub.mercadolibre.com.uy
-mercadolibre.com.uy
-realtime-dev.mercadolibre.com.uy
-realtime-prod.mercadolibre.com.uy
-realtime-test.mercadolibre.com.uy
-realtime.mercadolibre.com.uy
-test-vendedores.mercadolibre.com.uy

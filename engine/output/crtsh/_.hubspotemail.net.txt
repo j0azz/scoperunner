@@ -1,6 +1,0 @@
-dev.hubspotemail.net
-f.hubspotemail.net
-hubspotemail.net
-p1.acceptancetesting.hubspotemail.net
-s.hubspotemail.net
-t.hubspotemail.net

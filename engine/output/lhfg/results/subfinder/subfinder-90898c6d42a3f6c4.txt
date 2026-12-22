@@ -1,4 +1,0 @@
-mailstore1.secureserver.net.meeshoapi.com
-prod-id.meeshoapi.com
-prod.meeshoapi.com
-smtp.secureserver.net.meeshoapi.com

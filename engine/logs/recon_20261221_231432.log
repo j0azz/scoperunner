@@ -1,5 +1,0 @@
-[*] 4724 in-scope web target(s) loaded from /mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/assets
-[*] Asset filtering: {'assets': 6433, 'in_scope': 6433, 'out_of_scope': 0, 'unsupported': 1700, 'platform_urls': 5, 'targets': 4724, 'inventory': ['/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/assets/hackerone_assets.json', '/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/assets/bugcrowd_assets.json']}
-[*] Mode: passive (change with 'recon_mode = chaos')
-
-  → subfinder/*.onlineaccount.net ... [tooling] subfinder is missing; invoking install.py.

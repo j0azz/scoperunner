@@ -1,5 +1,0 @@
-[recon] failed: no supported in-scope web assets in Radar inventory (total=0, out_of_scope=0, unsupported=0)
-[*] 0 in-scope web target(s) loaded from /mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/programs/bbp_assets.json
-[*] Asset filtering: {'assets': 0, 'in_scope': 0, 'out_of_scope': 0, 'unsupported': 0, 'platform_urls': 0, 'targets': 0, 'inventory': '/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/programs/bbp_assets.json'}
-[*] Mode: passive (change with 'recon_mode = chaos')
-

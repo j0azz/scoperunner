@@ -1,6 +1,0 @@
-a4c248b1.sni.cloudflaressl.com
-f.hubspotemail.net
-hubspotemail.net
-p1.acceptancetesting.hubspotemail.net
-s.hubspotemail.net
-t.hubspotemail.net

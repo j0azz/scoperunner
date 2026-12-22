@@ -1,6 +1,0 @@
-buyingflow.mercadolibre.com.pe
-mercadolibre.com.pe
-realtime-dev.mercadolibre.com.pe
-realtime-prod.mercadolibre.com.pe
-realtime-test.mercadolibre.com.pe
-realtime.mercadolibre.com.pe

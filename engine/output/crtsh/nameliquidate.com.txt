@@ -1,9 +1,0 @@
-blog.nameliquidate.com
-cpanel.nameliquidate.com
-mail.nameliquidate.com
-nameliquidate.com
-test.nameliquidate.com
-test2.nameliquidate.com
-webmail.nameliquidate.com
-www.blog.nameliquidate.com
-www.nameliquidate.com

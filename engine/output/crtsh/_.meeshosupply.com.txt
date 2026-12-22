@@ -1,8 +1,0 @@
-admin-internal.meeshosupply.com
-admin.meeshosupply.com
-auth.meeshosupply.com
-farmiso-gcp.meeshosupply.com
-farmiso.meeshosupply.com
-meeshosupply.com
-upload-gcp.meeshosupply.com
-upload.meeshosupply.com
