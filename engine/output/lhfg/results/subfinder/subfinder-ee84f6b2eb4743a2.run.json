@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "chattest.deribit.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.chattest.deribit.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-ee84f6b2eb4743a2.txt",
+  "started_at": "2026-12-22T01:08:35.748563",
+  "exit_code": 0,
+  "stdout": "www.upload.chattest.deribit.com\nwww.pubsub.chattest.deribit.com\nwww.conference.chattest.deribit.com\nconference.chattest.deribit.com\nproxy.chattest.deribit.com\npubsub.chattest.deribit.com\nwww.chattest.deribit.com\nuploada.chattest.deribit.com\nwww.proxy.chattest.deribit.com\nproxy7.chattest.deribit.com\nupload.chattest.deribit.com\npubsub7.chattest.deribit.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:09:07.123521"
+}

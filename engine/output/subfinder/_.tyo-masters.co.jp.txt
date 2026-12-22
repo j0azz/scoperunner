@@ -1,0 +1,10 @@
+openapi.tyo-masters.co.jp
+base.tyo-masters.co.jp
+tmnew.tyo-masters.co.jp
+www.tyo-masters.co.jp
+m2.tyo-masters.co.jp
+nephele.tyo-masters.co.jp
+localhost.tyo-masters.co.jp
+mail.tyo-masters.co.jp
+m1.tyo-masters.co.jp
+t.tyo-masters.co.jp

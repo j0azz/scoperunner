@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "prod.ftl.netflix.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.prod.ftl.netflix.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-ac27b78f734294ef.txt",
+  "started_at": "2026-12-22T00:55:01.590347",
+  "exit_code": 0,
+  "stdout": "android10-anycast.prod.ftl.netflix.com\nandroid9-anycast.prod.ftl.netflix.com\nandroid12.prod.ftl.netflix.com\nandroid14-anycast.prod.ftl.netflix.com\nandroid.prod.ftl.netflix.com\neu-west-1-probe.prod.ftl.netflix.com\nandroid16.prod.ftl.netflix.com\nprobe-future-dradis.prod.ftl.netflix.com\nweb.prod.ftl.netflix.com\nus-east-1-probe.prod.ftl.netflix.com\nandroid11-anycast.prod.ftl.netflix.com\ntvos-anycast.prod.ftl.netflix.com\nweb-aws.prod.ftl.netflix.com\ndualstack-anycast.prod.ftl.netflix.com\nipv4only-anycast.prod.ftl.netflix.com\nnrdp.prod.ftl.netflix.com\nus-east-2-probe.prod.ftl.netflix.com\ntvos.prod.ftl.netflix.com\nprobe-future-aws-dradis.prod.ftl.netflix.com\nprobe-dradis.prod.ftl.netflix.com\nweb-cell4.prod.ftl.netflix.com\nprobe-aws-dradis.prod.ftl.netflix.com\nios-anycast.prod.ftl.netflix.com\nus-west-2-probe.prod.ftl.netflix.com\nmail.prod.ftl.netflix.com\nandroid16-anycast.prod.ftl.netflix.com\nandroid11.prod.ftl.netflix.com\nwww.prod.ftl.netflix.com\nios.prod.ftl.netflix.com\nandroid15.prod.ftl.netflix.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T00:55:41.293038"
+}

@@ -1,0 +1,19 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "houseoffun.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "exit_code": 0,
+  "stdout": "ee.houseoffun.com\n222.houseoffun.com\ncdny.houseoffun.com\npop.houseoffun.com\nbong.houseoffun.com\nbackoffice-ca1.houseoffun.com\nstage.houseoffun.com\nci.houseoffun.com\n29.houseoffun.com\ncdn.houseoffun.com\nelb.houseoffun.com\ncloud.houseoffun.com\n222q.houseoffun.com\nuk.houseoffun.com\nvpn.houseoffun.com\neqowaxisauezwjnrr7vhxu13yjtsm5cyhtdlv4kb.houseoffun.com\nstaging.houseoffun.com\nhbw1kdutojcwnli5pvdeuartg8fhnygmvjzpezly.houseoffun.com\nwwwo.houseoffun.com\nwww.vipplus.houseoffun.com\nco.houseoffun.com\nad.houseoffun.com\nchema.houseoffun.com\nfilesu.houseoffun.com\ntech.houseoffun.com\ndeva.houseoffun.com\ncomc.houseoffun.com\nfls7.houseoffun.com\naa.houseoffun.com\npay.houseoffun.com\nstatic.houseoffun.com\ndsl.houseoffun.com\nblog9.houseoffun.com\ncs.houseoffun.com\n2.houseoffun.com\nvipplus-akm.houseoffun.com\napi.houseoffun.com\ncom.houseoffun.com\nqa.houseoffun.com\n227.houseoffun.com\nfr.houseoffun.com\nfls.houseoffun.com\ntest.houseoffun.com\ntechi.houseoffun.com\nfiles.houseoffun.com\nadmin.houseoffun.com\n227q.houseoffun.com\nwwwc.vipplus.houseoffun.com\nns3.houseoffun.com\nchem.houseoffun.com\neng7.houseoffun.com\n52.houseoffun.com\ncorp.houseoffun.com\ndev.houseoffun.com\nbackoffice.houseoffun.com\nece.houseoffun.com\nen.houseoffun.com\ncc.houseoffun.com\ntech-ca1.houseoffun.com\ntech-preprod.houseoffun.com\neng.houseoffun.com\ndemo.houseoffun.com\ndhcps.houseoffun.com\nelb7.houseoffun.com\nblog.houseoffun.com\ndhcp.houseoffun.com\ndemo9.houseoffun.com\ncloude.houseoffun.com\ncorp9.houseoffun.com\nvipplus.houseoffun.com\nwww.houseoffun.com\nsandbox.houseoffun.com\nbong-ca1.houseoffun.com\nstore.houseoffun.com\nn.houseoffun.com\n87.houseoffun.com\npub.houseoffun.com\ndsl7.houseoffun.com\nhof-akm.houseoffun.com\nwebmail.houseoffun.com\napi-dev.houseoffun.com\ntech-va2.houseoffun.com\n",
+  "stderr": "",
+  "tool": "subfinder",
+  "targets": [
+    "*.houseoffun.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261221/vulnassess/results/subfinder/subfinder-e72112a5e1f77791.txt",
+  "updated_at": "2026-12-22T00:40:00.365300"
+}

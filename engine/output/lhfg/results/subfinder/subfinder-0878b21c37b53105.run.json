@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "rhinternal.net",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.rhinternal.net"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-0878b21c37b53105.txt",
+  "started_at": "2026-12-22T00:52:32.782972",
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "",
+  "updated_at": "2026-12-22T00:52:58.924442"
+}

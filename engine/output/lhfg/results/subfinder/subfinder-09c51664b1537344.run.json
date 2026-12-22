@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "preview.8x8.vc",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.preview.8x8.vc"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-09c51664b1537344.txt",
+  "started_at": "2026-12-22T01:06:18.579770",
+  "exit_code": 0,
+  "stdout": "scheduler.ai.preview.8x8.vc\nstore.ai.preview.8x8.vc\nsys.ai.preview.8x8.vc\nhooks.ai.preview.8x8.vc\nllm.ai.preview.8x8.vc\nmcp.ai.preview.8x8.vc\ntools.ai.preview.8x8.vc\ntxt.ai.preview.8x8.vc\nwidget.ai.preview.8x8.vc\ndnstest.ai.preview.8x8.vc\ndnstest2.ai.preview.8x8.vc\nai.preview.8x8.vc\nctx.ai.preview.8x8.vc\ncopilot.ai.preview.8x8.vc\nflows.ai.preview.8x8.vc\nadvisor.ai.preview.8x8.vc\nbridge.ai.preview.8x8.vc\ncrawler.ai.preview.8x8.vc\nimg.ai.preview.8x8.vc\np.ai.preview.8x8.vc\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:06:50.042342"
+}

@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "legacytexastitle.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.legacytexastitle.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-3d9965dc3ec2172b.txt",
+  "started_at": "2026-12-22T01:00:10.397282",
+  "exit_code": 0,
+  "stdout": "autodiscover.legacytexastitle.com\nlyncdiscover.legacytexastitle.com\nlink.legacytexastitle.com\nstaging2.legacytexastitle.com\nstaging3.legacytexastitle.com\nwww.legacytexastitle.com\nwww.staging2.legacytexastitle.com\nwww.staging3.legacytexastitle.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:00:44.426002"
+}

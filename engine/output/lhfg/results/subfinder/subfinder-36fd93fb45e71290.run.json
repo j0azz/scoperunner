@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "popjam.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.popjam.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-36fd93fb45e71290.txt",
+  "started_at": "2026-12-22T01:27:08.028508",
+  "exit_code": 0,
+  "stdout": "web.popjam.com\ndev.popjam.com\nfeeditems.staging.popjam.com\nkibana.ap-southeast-1.kubernetes.popjam.com\norigin-sdk.popjam.com\npost-renderer.dev.popjam.com\npublishing.popjam.com\ntrending.popjam.com\nvideo.popjam.com\napac.cdn.popjam.com\napi.dev.popjam.com\nnew.popjam.com\nrichcontent.apac.cdn.popjam.com\napi.internal.eu-west-1.k8s.staging.popjam.com\napp.popjam.com\npartners.popjam.com\npublishing.dev.popjam.com\nredash.popjam.com\ntrending-api.popjam.com\namp.staging.popjam.com\napp.dev.popjam.com\npublishing-api.dev.popjam.com\nsecure.dev.popjam.com\nwork.popjam.com\napac.popjam.com\napi.internal.eu-west-1.kubernetes.staging.popjam.com\ngrownups.popjam.com\nkibana.staging.popjam.com\npartners2.popjam.com\nweb.staging.popjam.com\nadvertising.popjam.com\npublishing-api.staging.popjam.com\nstaging.popjam.com\nkibana.kubernetes.popjam.com\nadmin2.staging.popjam.com\napi2.popjam.com\ncdn.popjam.com\ncms.au.cdn.popjam.com\nimages.apac.cdn.popjam.com\nsdk.popjam.com\nsdk.staging.popjam.com\nadvertising.dev.popjam.com\nadvertising.staging.popjam.com\napp-reviews.popjam.com\nkibana.popjam.com\nlegacy-app.dev.popjam.com\nparse.popjam.com\npublishing-api.popjam.com\ntest1.cdn.popjam.com\nadmin2.popjam.com\napi.apac.popjam.com\ncloudsearch.dev.popjam.com\ndashboard.us-east-1.k8s.popjam.com\ngwm.staging.popjam.com\nmobile.dev.popjam.com\norigin-auth.popjam.com\nsearch.dev.popjam.com\nadvertisingapi.dev.popjam.com\ndownload.popjam.com\neu-west-1.api.popjam.com\nkibana.eu-west-1.kubernetes.popjam.com\nwww.dev.popjam.com\nblogx.dev.popjam.com\nkibana.us-east-1.kubernetes.popjam.com\npublishing.staging.popjam.com\nthrift.apac.popjam.com\nvideos.apac.cdn.popjam.com\nweb-auth.popjam.com\nwww.staging.popjam.com\nadmin.popjam.com\ndashboard.eu-west-1.k8s.popjam.com\ndashboard.eu-west-1.k8s.staging.popjam.com\nevents.dev.popjam.com\nevents.staging.popjam.com\ngwm.popjam.com\nkibana.us-east-1.kubernetes.staging.popjam.com\npartners.staging.popjam.com\napi.staging.popjam.com\nimages.au.cdn.popjam.com\nkibana.eu-west-1.kubernetes.staging.popjam.com\norigin-video.popjam.com\nrichcontent.au.cdn.popjam.com\nus-east-1.api.popjam.com\nweb.dev.popjam.com\nadvertisingapi.popjam.com\napi.eu-west-1.k8s.staging.popjam.com\napp.staging.popjam.com\nforgot-password.popjam.com\nmedia.popjam.com\nwebdisk.dev.popjam.com\nautoconfig.dev.popjam.com\nblog.popjam.com\nidentity.dev.popjam.com\nvideos.au.cdn.popjam.com\nwww.popjam.com\nadmin.dev.popjam.com\nadvertisingapi.staging.popjam.com\napi.popjam.com\ncms.apac.cdn.popjam.com\nevents.popjam.com\npartners.dev.popjam.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:28:09.046267"
+}

@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "mycbdesk.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.mycbdesk.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-4cc63775028641ba.txt",
+  "started_at": "2026-12-22T01:00:44.670109",
+  "exit_code": 0,
+  "stdout": "backend.mycbdesk.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:01:06.366914"
+}

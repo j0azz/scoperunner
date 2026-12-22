@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "bybit.eu",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.bybit.eu"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-6279a438b1318542.txt",
+  "started_at": "2026-12-22T00:58:27.460322",
+  "exit_code": 0,
+  "stdout": "affiliates.bybit.eu\nannouncements.bybit.eu\ncom.bybit.eu\nbybit-dev-2.bybit.eu\ntestnet.bybit.eu\nwww.bybit.eu\npartner.bybit.eu\napi2.bybit-test-3.bybit.eu\nbd.bybit.eu\nbybit-test-1.bybit.eu\nbybit-test-3.bybit.eu\nmail.bybit.eu\nnewsletter.bybit.eu\nunify-test-3.bybit.eu\nzen.bybit.eu\npremium.bybit.eu\nsbu-perf-1.bybit.eu\ntest.bybit.eu\ntest0730.bybit.eu\nwww.unify-test-3.bybit.eu\napi-testnet.bybit.eu\napi.bybit.eu\nlearn.bybit.eu\nmarketing.bybit.eu\nnoreply.bybit.eu\ni.bybit.eu\napi2.unify-test-3.bybit.eu\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T00:58:59.340557"
+}

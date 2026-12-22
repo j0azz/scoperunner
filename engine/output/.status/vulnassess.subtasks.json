@@ -1,0 +1,12 @@
+{
+  "assets": {
+    "status": "running",
+    "task": "monitoring asset copies",
+    "updated_at": "2026-12-22T01:31:17.737093"
+  },
+  "ffuf": {
+    "status": "failed",
+    "task": "ffuf: required wordlist missing; install the dirb package",
+    "updated_at": "2026-12-22T01:31:31.175764"
+  }
+}

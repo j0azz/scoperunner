@@ -1,0 +1,22 @@
+{
+  "command": [
+    "nmap",
+    "-Pn",
+    "-sV",
+    "-oX",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/nmap/nmap-eaa0d1e0b6c1a144.xml",
+    "-iL",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/inputs/nmap-eaa0d1e0b6c1a144.txt"
+  ],
+  "exit_code": 0,
+  "stdout": "Starting Nmap 7.991 ( https://nmap.org ) at 2026-12-22 01:06 -0300\nNmap scan report for 0-0-new085290688688-bacteria112xc187bracketsbuilder.at.corporatetools.com (34.215.145.245)\nHost is up (0.17s latency).\nOther addresses for 0-0-new085290688688-bacteria112xc187bracketsbuilder.at.corporatetools.com (not scanned): 44.224.177.135\nrDNS record for 34.215.145.245: ec2-34-215-145-245.us-west-2.compute.amazonaws.com\nNot shown: 997 closed tcp ports (reset)\nPORT    STATE    SERVICE   VERSION\n25/tcp  filtered smtp\n80/tcp  open     http      AWS Elastic Load Balancing\n443/tcp open     ssl/https awselb/2.0\n\nService detection performed. Please report any incorrect results at https://nmap.org/submit/ .\nNmap done: 1 IP address (1 host up) scanned in 19.08 seconds\n",
+  "stderr": "Warning: Hostname 0-0-new085290688688-bacteria112xc187bracketsbuilder.at.corporatetools.com resolves to 2 IPs. Using 34.215.145.245.\n",
+  "status": "done",
+  "tool": "nmap",
+  "targets": [
+    "0-0-new085290688688-bacteria112xc187bracketsbuilder.at.corporatetools.com"
+  ],
+  "target_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/inputs/nmap-eaa0d1e0b6c1a144.txt",
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/nmap/nmap-eaa0d1e0b6c1a144.xml",
+  "updated_at": "2026-12-22T01:06:20.137895"
+}

@@ -1,0 +1,13 @@
+auth-us-dc03.api.varonis.io
+auth-us-dc05.api.varonis.io
+auth-us-dc06.api.varonis.io
+auth-us-dc08.api.varonis.io
+authuks.api.varonis.io
+centraltransport.varonis.io
+content.varonis.io
+foundersfcu.varonis.io
+frederickhealth-org.varonis.io
+leedsbuildingsociety.varonis.io
+my.varonis.io
+situsamc-com.varonis.io
+westernsouthern-com.varonis.io

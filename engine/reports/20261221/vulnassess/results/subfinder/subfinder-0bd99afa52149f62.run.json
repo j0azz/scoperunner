@@ -1,0 +1,19 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "tellocast.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "exit_code": 0,
+  "stdout": "admin.tellocast.com\nagent-testing.tellocast.com\noctagon.tellocast.com\nwww.octagon.tellocast.com\nwww.tellocast.com\nwildcard.tellocast.com\nagent-staging.tellocast.com\nagent.tellocast.com\n",
+  "stderr": "",
+  "tool": "subfinder",
+  "targets": [
+    "*.tellocast.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261221/vulnassess/results/subfinder/subfinder-0bd99afa52149f62.txt",
+  "updated_at": "2026-12-22T00:31:40.373954"
+}

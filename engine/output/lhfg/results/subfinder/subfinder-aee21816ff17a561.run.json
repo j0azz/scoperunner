@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "epicgames.dev",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.epicgames.dev"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-aee21816ff17a561.txt",
+  "started_at": "2026-12-22T01:09:48.844121",
+  "exit_code": 0,
+  "stdout": "weighted-epic-connect-manager-prod.epicgames.dev\n250aapi.epicgames.dev\nweighted-zh-connect.epicgames.dev\napi.epicgames.dev\nconnect.epicgames.dev\nv2.api.epicgames.dev\nwww.epicgames.dev\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:10:19.629735"
+}

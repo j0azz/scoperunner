@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "chalet.8x8.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.chalet.8x8.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-72e26a305a72a819.txt",
+  "started_at": "2026-12-22T01:04:09.425240",
+  "exit_code": 0,
+  "stdout": "global-stage.chalet.8x8.com\nsip1.sw.us-east.chalet.8x8.com\nuk.chalet.8x8.com\nclient-beta.global.chalet.8x8.com\ndocs.chalet.8x8.com\nclient.global.chalet.8x8.com\napi.global.chalet.8x8.com\ncorona.chalet.8x8.com\nglobal-pre-prod.chalet.8x8.com\nglobal-test2.chalet.8x8.com\nglobal-staging.chalet.8x8.com\navatars-cdn.us-east.chalet.8x8.com\ngloabl-staging.chalet.8x8.com\nsip0.test.chalet.8x8.com\ntest.oci.chalet.8x8.com\ntest2.chalet.8x8.com\nglobal-test.chalet.8x8.com\nstaging.chalet.8x8.com\nfiles-cdn.us-east.chalet.8x8.com\ncceb-docs.chalet.8x8.com\ntest.chalet.8x8.com\ncceb-api.uk.chalet.8x8.com\nglobal-test3.chalet.8x8.com\nsw1.us-east.chalet.8x8.com\ntest3.chalet.8x8.com\nus-east.chalet.8x8.com\nglobal-corona.chalet.8x8.com\nstage.chalet.8x8.com\nau.chalet.8x8.com\nca.chalet.8x8.com\nglobal.chalet.8x8.com\nsip.test.chalet.8x8.com\ntest-k8s.chalet.8x8.com\napi.us-east.chalet.8x8.com\neu-west.chalet.8x8.com\nfiles.us-east.chalet.8x8.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:04:40.987036"
+}

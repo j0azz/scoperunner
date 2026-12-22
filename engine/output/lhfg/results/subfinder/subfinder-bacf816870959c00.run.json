@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "clearxchange.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.clearxchange.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-bacf816870959c00.txt",
+  "started_at": "2026-12-22T00:55:42.066846",
+  "exit_code": 0,
+  "stdout": "admin.clearxchange.com\nnext-admin.clearxchange.com\npreprod-www.clearxchange.com\nwww.clearxchange.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T00:56:15.232797"
+}

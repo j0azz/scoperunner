@@ -1,0 +1,3 @@
+[tooling] katana is missing; invoking install.py.
+System requirements already installed.
++ /usr/bin/go install github.com/projectdiscovery/katana/cmd/katana@latest

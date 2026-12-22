@@ -1,0 +1,22 @@
+{
+  "command": [
+    "nmap",
+    "-Pn",
+    "-sV",
+    "-oX",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/nmap/nmap-a1f31f00ad014e8b.xml",
+    "-iL",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/inputs/nmap-a1f31f00ad014e8b.txt"
+  ],
+  "exit_code": 0,
+  "stdout": "Starting Nmap 7.991 ( https://nmap.org ) at 2026-12-22 01:26 -0300\nNmap scan report for agent-api.green.testlab.corporatetools.com (199.184.128.242)\nHost is up (0.15s latency).\nNot shown: 998 filtered tcp ports (no-response)\nPORT    STATE SERVICE        VERSION\n80/tcp  open  tcpwrapped\n443/tcp open  ssl/tcpwrapped\n\nService detection performed. Please report any incorrect results at https://nmap.org/submit/ .\nNmap done: 1 IP address (1 host up) scanned in 34.65 seconds\n",
+  "stderr": "",
+  "status": "done",
+  "tool": "nmap",
+  "targets": [
+    "agent-api.green.testlab.corporatetools.com"
+  ],
+  "target_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/inputs/nmap-a1f31f00ad014e8b.txt",
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/nmap/nmap-a1f31f00ad014e8b.xml",
+  "updated_at": "2026-12-22T01:26:42.023902"
+}

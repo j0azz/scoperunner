@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "floqast.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.floqast.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-797479c5d0280ed2.txt",
+  "started_at": "2026-12-22T01:02:10.418857",
+  "exit_code": 0,
+  "stdout": "community.floqast.com\nhelp.floqast.com\nlearn.floqast.com\nqa02.floqast.com\nonboarding.api.floqast.com\nwww.learn.floqast.com\nnewsletter.floqast.com\nget.floqast.com\ngsnlink.floqast.com\nfloqademy.floqast.com\nfqproof.floqast.com\nrenewals.floqast.com\nfqemployees.floqademy.floqast.com\nhackme.floqast.com\ndeveloper.floqast.com\nwf-staging.floqast.com\neu.floqast.com\ngo.floqast.com\nframe.floqast.com\nhello.floqast.com\npartnerfqia.floqast.com\nfq14.floqast.com\nstatic.floqast.com\nscim.floqast.com\nvpn.floqast.com\ndesign.floqast.com\npartners.floqast.com\nqa01.floqast.com\nstatus.floqast.com\nremind.floqast.com\napi.floqast.com\nengineering.floqast.com\nwww.floqast.com\nonboarding.floqast.com\nis.floqast.com\nfq6.floqast.com\ngtm.floqast.com\ntrust.floqast.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:02:41.997768"
+}

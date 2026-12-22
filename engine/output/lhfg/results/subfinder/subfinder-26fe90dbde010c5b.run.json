@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "slotomania.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.slotomania.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-26fe90dbde010c5b.txt",
+  "started_at": "2026-12-22T00:53:42.539604",
+  "exit_code": 0,
+  "stdout": "api-gw.slotomania.com\nreelowners.slotomania.com\nwww.awards.slotomania.com\nsm-php-smid-dsa.slotomania.com\nblessings.slotomania.com\nvs-fb-smid-php-va2.slotomania.com\nfriskyfinger.slotomania.com\napp.slotomania.com\ntastybakery.slotomania.com\nimage.slotomania.com\nawards-snow.slotomania.com\nplay.slotomania.com\nxmasvip2023.slotomania.com\nwebmail.slotomania.com\nquestsaga.slotomania.com\nwww.slotomania.com\nslotobucks.slotomania.com\ne.slotomania.com\npop.slotomania.com\nvs-fb-smid-php.slotomania.com\nfingerfun.slotomania.com\nmail.slotomania.com\ngifts.slotomania.com\nimap.slotomania.com\nftp.slotomania.com\nns2.slotomania.com\nsm-php-smid-va2.slotomania.com\nsandbox.slotomania.com\nwww.slotobucks.slotomania.com\nawards.slotomania.com\nsm-php-smid.slotomania.com\napi.slotomania.com\nvs-fb-smid-ic.slotomania.com\nvs-fb-smid.slotomania.com\nfriskyfingershare.slotomania.com\nautodiscover.slotomania.com\nstatic.slotomania.com\nemail.slotomania.com\nvs-fb-php-ic.slotomania.com\nshop.slotomania.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T00:54:16.315036"
+}

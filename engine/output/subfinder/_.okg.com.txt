@@ -1,0 +1,14 @@
+www.test-okxpayment.okg.com
+www.okg.com
+eu.fullnode-inner.okg.com
+fullnode.okg.com
+us-singdataaccount.okg.com
+us-singdataapp.okg.com
+us.fullnode-inner.okg.com
+us.fullnode.okg.com
+online-adminlanguage.okg.com
+test-okxpayment.okg.com
+eu.fullnode.okg.com
+fullnode-inner.okg.com
+office-fullnode.okg.com
+office-helix.okg.com

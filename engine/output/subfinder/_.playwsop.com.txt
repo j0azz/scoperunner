@@ -1,0 +1,7 @@
+stage28.playwsop.com
+stage6.playwsop.com
+fb-og-v2-prod.playwsop.com
+pay.playwsop.com
+poker.playwsop.com
+preprod.playwsop.com
+www.playwsop.com

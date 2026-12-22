@@ -1,0 +1,171 @@
+{
+  "results": [
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "adm.epik.com"
+        },
+        "page": {
+          "url": "con-troll.epik.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "adm.epik.com",
+        "apexDomain": "epik.com",
+        "time": "2026-12-14T05:32:11.987Z",
+        "uuid": "01a27309-6760-7174-a72e-1b27a5860afb",
+        "url": "https://adm.epik.com/"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 49976,
+        "encodedDataLength": 20582,
+        "requests": 4
+      },
+      "page": {
+        "server": "cloudflare",
+        "redirected": "sibling-domain",
+        "ip": "104.18.2.159",
+        "apexDomainAgeDays": 5010,
+        "mimeType": "text/html",
+        "title": "403 Forbidden",
+        "url": "https://con-troll.epik.com/",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 51,
+        "domainAgeDays": 1283,
+        "tlsValidFrom": "2026-10-24T00:30:53.000Z",
+        "domain": "con-troll.epik.com",
+        "apexDomain": "epik.com",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "403"
+      },
+      "labels": [],
+      "_id": "01a27309-6760-7174-a72e-1b27a5860afb",
+      "_score": null,
+      "sort": [
+        1797226331987,
+        "01a27309-6760-7174-a72e-1b27a5860afb"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a27309-6760-7174-a72e-1b27a5860afb/",
+      "screenshot": "https://urlscan.io/screenshots/01a27309-6760-7174-a72e-1b27a5860afb.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "con-troll.epik.com"
+        },
+        "page": {
+          "url": "con-troll.epik.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "con-troll.epik.com",
+        "apexDomain": "epik.com",
+        "time": "2026-12-13T19:04:46.845Z",
+        "uuid": "01a270ca-fcf4-70ee-8dbd-5ae0ff616617",
+        "url": "https://con-troll.epik.com/"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 50674,
+        "encodedDataLength": 21213,
+        "requests": 4
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "104.18.3.159",
+        "apexDomainAgeDays": 5010,
+        "mimeType": "text/html",
+        "title": "403 Forbidden",
+        "url": "https://con-troll.epik.com/",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 50,
+        "domainAgeDays": 1282,
+        "tlsValidFrom": "2026-10-24T00:30:53.000Z",
+        "domain": "con-troll.epik.com",
+        "apexDomain": "epik.com",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "403"
+      },
+      "labels": [],
+      "_id": "01a270ca-fcf4-70ee-8dbd-5ae0ff616617",
+      "_score": null,
+      "sort": [
+        1797188686845,
+        "01a270ca-fcf4-70ee-8dbd-5ae0ff616617"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a270ca-fcf4-70ee-8dbd-5ae0ff616617/",
+      "screenshot": "https://urlscan.io/screenshots/01a270ca-fcf4-70ee-8dbd-5ae0ff616617.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "con-troll.epik.com"
+        },
+        "page": {
+          "url": "con-troll.epik.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "con-troll.epik.com",
+        "apexDomain": "epik.com",
+        "time": "2026-12-13T19:04:45.399Z",
+        "uuid": "01a270ca-ef39-774d-bc97-2106880b15d7",
+        "url": "https://con-troll.epik.com/"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 44252,
+        "encodedDataLength": 18527,
+        "requests": 4
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "104.18.2.159",
+        "apexDomainAgeDays": 5010,
+        "mimeType": "text/html",
+        "title": "403 Forbidden",
+        "url": "https://con-troll.epik.com/",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 50,
+        "domainAgeDays": 1282,
+        "tlsValidFrom": "2026-10-24T00:30:53.000Z",
+        "domain": "con-troll.epik.com",
+        "apexDomain": "epik.com",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "403"
+      },
+      "labels": [],
+      "_id": "01a270ca-ef39-774d-bc97-2106880b15d7",
+      "_score": null,
+      "sort": [
+        1797188685399,
+        "01a270ca-ef39-774d-bc97-2106880b15d7"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a270ca-ef39-774d-bc97-2106880b15d7/",
+      "screenshot": "https://urlscan.io/screenshots/01a270ca-ef39-774d-bc97-2106880b15d7.png"
+    }
+  ],
+  "total": 3,
+  "took": 27,
+  "has_more": false,
+  "search_date_limit_days": 30
+}

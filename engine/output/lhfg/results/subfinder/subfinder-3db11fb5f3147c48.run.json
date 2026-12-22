@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "vercel.live",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.vercel.live"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-3db11fb5f3147c48.txt",
+  "started_at": "2026-12-22T00:50:39.847537",
+  "exit_code": 0,
+  "stdout": "auth.vercel.live\ncanary.vercel.live\none.vercel.live\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T00:51:12.952160"
+}

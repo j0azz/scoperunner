@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "mercadopago.com.ar",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.mercadopago.com.ar"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-9db10015265021a2.txt",
+  "started_at": "2026-12-22T00:57:11.113454",
+  "exit_code": 0,
+  "stdout": "shipping.mercadopago.com.ar\nbeta.mercadopago.com.ar\ndocs02.mercadopago.com.ar\nauth.mercadopago.com.ar\noptout.mercadopago.com.ar\nmelidata.mercadopago.com.ar\nlink.mercadopago.com.ar\ninversiones.mercadopago.com.ar\ncomunidadrevendedores.mercadopago.com.ar\npmstrk.mercadopago.com.ar\nmercadopago.com.ar.mercadopago.com.ar\nmcp.mercadopago.com.ar\nmobile.mercadopago.com.ar\nomega.mercadopago.com.ar\nblog.mercadopago.com.ar\nmultidc.mercadopago.com.ar\npromociones.mercadopago.com.ar.mercadopago.com.ar\nanalytics.mercadopago.com.ar\nregistration.mercadopago.com.ar\nlabs.mercadopago.com.ar\nr.mercadopago.com.ar\nmatt.mercadopago.com.ar\nludospro.mercadopago.com.ar\nomp.e.mercadopago.com.ar\npromociones.mercadopago.com.ar\nwww.mercadopago.com.ar\nayuda.mercadopago.com.ar\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T00:57:42.941767"
+}

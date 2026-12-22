@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "trgc.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.trgc.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-ba341f44b4717861.txt",
+  "started_at": "2026-12-22T01:00:44.569353",
+  "exit_code": 0,
+  "stdout": "mobile.trgc.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:01:06.360069"
+}

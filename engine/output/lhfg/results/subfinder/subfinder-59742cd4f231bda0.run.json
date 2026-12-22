@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "hel.io",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.hel.io"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-59742cd4f231bda0.txt",
+  "started_at": "2026-12-22T01:07:53.096105",
+  "exit_code": 0,
+  "stdout": "shipify.hel.io\nshopify.dev.hel.io\nprivacy.docs.hel.io\nrpc.hel.io\ntmp.hel.io\nassets.dev.hel.io\ncron.dev.hel.io\ncron.hel.io\nembed.dev.hel.io\nmerchant.solanapay.dev.hel.io\npay.solanapay.hel.io\neth.docs.hel.io\nweb.hel.io\nlegacy.hel.io\napi.verify.dev.hel.io\ndev.demo.hel.io\nws.shopify.hel.io\napi.dev.hel.io\nshop.hel.io\nbreakpoint.solana.dev.hel.io\nlegal.docs.hel.io\nshopify.hel.io\nnewdocs.hel.io\nassets-dev.hel.io\nsolanapay.dev.hel.io\nauth.dev.hel.io\napp.dev.hel.io\nauth0.dev.hel.io\nblink.hel.io\ndemo.hel.io\nmoonpay-gcp.hel.io\nembed.deposits.dev.hel.io\nsolanapay.api.hel.io\ndao.hel.io\ntest.moonpay.hel.io\napi.shopify.experiment.hel.io\nredeem.hel.io\ninfo.docs.hel.io\nops.rpc.hel.io\njoin.hel.io\nmoonpay.dev.hel.io\ncurrency.docs.hel.io\ntrs.shopify.dev.hel.io\nauth0.hel.io\nmerchant.solanapay.hel.io\nbreakpoint.hel.io\nmerchant.shopify.dev.hel.io\nshopify.api.hel.io\ndev-test.hel.io\nwww.app.hel.io\nmerchant.shopify.hel.io\nassets.hel.io\ndocs.hel.io\nprod.api.hel.io\ntest.moonpay.dev.hel.io\npay.shopify.hel.io\nembed.hel.io\napi-dev-test.hel.io\nauth0idp.hel.io\nembed.deposits.hel.io\nclaim.hel.io\nmerchants.shopify.dev.hel.io\nv1.api.dev.hel.io\nv1.dev.api.hel.io\nsolanapay.api.dev.hel.io\napi.hel.io\nblog.hel.io\ncareers.hel.io\ndev.hel.io\nhelions.docs.hel.io\nhelionsfaq.docs.hel.io\nme.docs.hel.io\napp.hel.io\nauth0idp.dev.hel.io\ndev.api.hel.io\nshopify-api.dev.hel.io\ntest.api.hel.io\napi.shopify.dev.hel.io\nassetdash.docs.hel.io\nbreakpoint.dev.hel.io\napi.shopify.hel.io\napptemp.hel.io\nbreakpoint.solana.hel.io\ndash.hel.io\ndev.dash.hel.io\nrpc.dev.hel.io\ntrs.shopify.hel.io\nwoo.hel.io\nmoonpay.hel.io\npay.solanapay.dev.hel.io\nwww.hel.io\nbeta.hel.io\nhelions.hel.io\npay.shopify.dev.hel.io\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:08:24.634776"
+}

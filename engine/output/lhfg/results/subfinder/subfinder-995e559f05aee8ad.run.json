@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "hiltonhotels.jp",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.hiltonhotels.jp"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-995e559f05aee8ad.txt",
+  "started_at": "2026-12-22T01:02:41.994534",
+  "exit_code": 0,
+  "stdout": "waldorfastoria.hiltonhotels.jp\ncontents.hiltonhotels.jp\nlxr.hiltonhotels.jp\nwww.hiltonhotels.jp\ncanopy.hiltonhotels.jp\nconrad.hiltonhotels.jp\ncuriocollection.hiltonhotels.jp\nhiltongardeninn.hiltonhotels.jp\nresource.hiltonhotels.jp\ntapestrycollection.hiltonhotels.jp\nwww.recruit.hiltonhotels.jp\nleisure.hiltonhotels.jp\nrecruit.hiltonhotels.jp\nssl.hiltonhotels.jp\ndining.hiltonhotels.jp\ndoubletree.hiltonhotels.jp\nhhonors.hiltonhotels.jp\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:03:13.445042"
+}

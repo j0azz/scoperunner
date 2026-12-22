@@ -1,0 +1,22 @@
+{
+  "command": [
+    "nmap",
+    "-Pn",
+    "-sV",
+    "-oX",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/nmap/nmap-ba00efe9b78953bc.xml",
+    "-iL",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/inputs/nmap-ba00efe9b78953bc.txt"
+  ],
+  "exit_code": 0,
+  "stdout": "Starting Nmap 7.991 ( https://nmap.org ) at 2026-12-22 01:03 -0300\nNmap scan report for 49dollarmontanaregisteredagent.onlineaccount.net (44.224.177.135)\nHost is up (0.18s latency).\nOther addresses for 49dollarmontanaregisteredagent.onlineaccount.net (not scanned): 34.215.145.245\nrDNS record for 44.224.177.135: ec2-44-224-177-135.us-west-2.compute.amazonaws.com\nNot shown: 997 closed tcp ports (reset)\nPORT    STATE    SERVICE        VERSION\n25/tcp  filtered smtp\n80/tcp  open     tcpwrapped\n443/tcp open     ssl/tcpwrapped\n\nService detection performed. Please report any incorrect results at https://nmap.org/submit/ .\nNmap done: 1 IP address (1 host up) scanned in 10.59 seconds\n",
+  "stderr": "Warning: Hostname 49dollarmontanaregisteredagent.onlineaccount.net resolves to 2 IPs. Using 44.224.177.135.\n",
+  "status": "done",
+  "tool": "nmap",
+  "targets": [
+    "49dollarmontanaregisteredagent.onlineaccount.net"
+  ],
+  "target_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/inputs/nmap-ba00efe9b78953bc.txt",
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/nmap/nmap-ba00efe9b78953bc.xml",
+  "updated_at": "2026-12-22T01:03:38.484460"
+}

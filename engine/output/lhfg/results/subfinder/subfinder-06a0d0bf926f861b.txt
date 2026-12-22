@@ -1,0 +1,12 @@
+api.prod.innovexperiments.com
+capability.prod.innovexperiments.com
+eportal.prod.innovexperiments.com
+experience.prod.innovexperiments.com
+platform.prod.innovexperiments.com
+portal.prod.innovexperiments.com
+service.prod.innovexperiments.com
+tour.prod.innovexperiments.com
+transaction.prod.innovexperiments.com
+txn.prod.innovexperiments.com
+vr.prod.innovexperiments.com
+wrapperapi.prod.innovexperiments.com

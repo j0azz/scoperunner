@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "rukkaz.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.rukkaz.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-24e4f7e67d699421.txt",
+  "started_at": "2026-12-22T01:10:16.490654",
+  "exit_code": 0,
+  "stdout": "origin-auth.rukkaz.com\npublishing-api.rukkaz.com\nsa-rukkaz-gamewithme-integrations.staging.rukkaz.com\napi.rukkaz.com\napi.staging.rukkaz.com\nevents.rukkaz.com\nsa-rukkaz-gamewithme-integrations.rukkaz.com\nstaging.rukkaz.com\nvideo.rukkaz.com\ncms.rukkaz.com\ncommunications.rukkaz.com\ncontent.rukkaz.com\ndownload.rukkaz.com\nforgot-password.rukkaz.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:10:48.652699"
+}

@@ -1,0 +1,3 @@
+auth.vercel.live
+canary.vercel.live
+one.vercel.live

@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "luckydays.ca",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.luckydays.ca"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-4f618183fd5a4bf2.txt",
+  "started_at": "2026-12-22T01:06:52.219401",
+  "exit_code": 0,
+  "stdout": "www.servicesdp.luckydays.ca\nclick.luckydays.ca\nlink.info.luckydays.ca\npreview.luckydays.ca\nwhitelabel-latest.luckydays.ca\nwhitelabel-staging.luckydays.ca\nurl7930.luckydays.ca\no2133.em.mail.luckydays.ca\nwww.luckydays.ca\nservicesbl.luckydays.ca\ndata.luckydays.ca\nwhitelabel.luckydays.ca\nhello.luckydays.ca\nlink.mail.luckydays.ca\nwhitelabel-production-preview.luckydays.ca\nservicesdp.luckydays.ca\no2136.em.info.luckydays.ca\no2341.em.mail.luckydays.ca\nproduction-preview.luckydays.ca\npromo.luckydays.ca\nstaging.luckydays.ca\nwhitelabel-production.luckydays.ca\napple-pay-staging.luckydays.ca\nwww.servicesbl.luckydays.ca\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:07:53.057382"
+}

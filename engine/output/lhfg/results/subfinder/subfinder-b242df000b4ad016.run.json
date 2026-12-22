@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "hilton.com.cn",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.hilton.com.cn"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-b242df000b4ad016.txt",
+  "started_at": "2026-12-22T01:02:42.105461",
+  "exit_code": 0,
+  "stdout": "openapi.hilton.com.cn\nwcdev.hilton.com.cn\nimgs.hilton.com.cn\ncurio.hilton.com.cn\ndigital-stg.hilton.com.cn\ncareers-intra.hilton.com.cn\ndigital.hilton.com.cn\norigin.hilton.com.cn\nauth-stg.hilton.com.cn\nimage.hilton.com.cn\nnexus.hilton.com.cn\nwcprd.hilton.com.cn\nwww.conrad.hilton.com.cn\nwelcome-s.hilton.com.cn\nhrclookup-s.hilton.com.cn\npep-trn.hilton.com.cn\npartners-dev.hilton.com.cn\nvoucher-uat.hilton.com.cn\nwcprdcms.hilton.com.cn\nebooking-tst.hilton.com.cn\nhrclookup.hilton.com.cn\nird.hilton.com.cn\npartners-stg.hilton.com.cn\npep-s.hilton.com.cn\nsocial-dev.hilton.com.cn\nwcdevcms.hilton.com.cn\ndx-feature-toggles-api-d.hilton.com.cn\nnexus.alihhc.hilton.com.cn\ndigital-cms-stg.hilton.com.cn\ncdp-t.hilton.com.cn\nchat.hilton.com.cn\nopenapi-stg.hilton.com.cn\nwww.hhonors.hilton.com.cn\nwelcome.hilton.com.cn\nauth.hilton.com.cn\ndoubletree.hilton.com.cn\nmarket-dev.hilton.com.cn\nnews.hilton.com.cn\nopenapi-qa.hilton.com.cn\nauctiond.hilton.com.cn\njob.hilton.com.cn\nwcqa-poc.hilton.com.cn\ndx-feature-toggles-api.hilton.com.cn\ndx-feature-toggles-api-s.hilton.com.cn\ngitlab.hilton.com.cn\njobs.hilton.com.cn\nsocial-qa.hilton.com.cn\nsocial-stg.hilton.com.cn\nsourceandgo.hilton.com.cn\nwww.miniprogram.hilton.com.cn\nfeedback.hilton.com.cn\nlogin-ewp9p.hilton.com.cn\nwcstg.hilton.com.cn\nebooking.hilton.com.cn\nshenzhenfutian.hilton.com.cn\nconsole-lls.hilton.com.cn\nhome2.hilton.com.cn\nwcqa.hilton.com.cn\ndigital-cms-tst.hilton.com.cn\npep-hf.hilton.com.cn\ndigital-cms.hilton.com.cn\nauth-dev.hilton.com.cn\nlogin-dev.hilton.com.cn\nwww.doubletree.hilton.com.cn\ncareers.hilton.com.cn\ndigital-dev.hilton.com.cn\ndigital-tst.hilton.com.cn\nmarket-tst.hilton.com.cn\nwctstcms.hilton.com.cn\nconrad.hilton.com.cn\nhhonors.hilton.com.cn\ngardeninn.hilton.com.cn\nimgd.hilton.com.cn\nm.hilton.com.cn\nrxx-s.hilton.com.cn\nuat-careers.hilton.com.cn\nlogin.hilton.com.cn\nnexus-pro.hilton.com.cn\nwctst.hilton.com.cn\nexperiences.hilton.com.cn\nauth-tst.hilton.com.cn\nchat-tst.hilton.com.cn\ndigital-qa.hilton.com.cn\ndockerhub.hilton.com.cn\nhgicms.hilton.com.cn\nlikeamember.hilton.com.cn\nlogin-stg.hilton.com.cn\nmarket-qa.hilton.com.cn\nopenapi-dev.hilton.com.cn\npep.hilton.com.cn\nfeedback-tst.hilton.com.cn\nhampton.hilton.com.cn\nsonar-pro.hilton.com.cn\nvoucher.hilton.com.cn\ndockerhub.alihhc.hilton.com.cn\nwcuat.hilton.com.cn\nar-china-uat.hilton.com.cn\nrxx.hilton.com.cn\nsocial-tst.hilton.com.cn\nuat-careers-intra.hilton.com.cn\nlogin-rw5tu.hilton.com.cn\nuat.ali-vault.hilton.com.cn\ndigital-cms-qa.hilton.com.cn\nimgp.hilton.com.cn\nmarket-stg.hilton.com.cn\nminiprogram.hilton.com.cn\nwcstgcms.hilton.com.cn\nwww.hilton.com.cn\nsapi.hilton.com.cn\ncanopy.hilton.com.cn\nchat-qa.hilton.com.cn\ndigital-cms-dev.hilton.com.cn\ntapestry.hilton.com.cn\nsecure.hilton.com.cn\ncdp.hilton.com.cn\nwww.experiences.hilton.com.cn\npep-t.hilton.com.cn\nvault.mgmt.service.hilton.com.cn\nchat-dev.hilton.com.cn\nchat-stg.hilton.com.cn\nmarket.hilton.com.cn\nwcgwh.hilton.com.cn\njira.hilton.com.cn\nsocial.hilton.com.cn\nimages-s-poc.hilton.com.cn\nlls-uat.hilton.com.cn\nlogin-qa.hilton.com.cn\nlogin-tst.hilton.com.cn\npartners-qa.hilton.com.cn\npartners-tst.hilton.com.cn\npartners.hilton.com.cn\nebooking-dev.hilton.com.cn\nvault.awshhc.hilton.com.cn\nali-vault.hilton.com.cn\nebooking-qa.hilton.com.cn\nebooking-stg.hilton.com.cn\nar-china.hilton.com.cn\nimage-s.hilton.com.cn\nopenapi-tst.hilton.com.cn\nsocial-qa-poc.hilton.com.cn\nsonar.hilton.com.cn\nauth-qa.hilton.com.cn\ndockerhub-pro.hilton.com.cn\nmotto.hilton.com.cn\nkipsu.hilton.com.cn\nimage-s-tst.hilton.com.cn\napi.hilton.com.cn\nwcqacms.hilton.com.cn\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:03:54.808923"
+}

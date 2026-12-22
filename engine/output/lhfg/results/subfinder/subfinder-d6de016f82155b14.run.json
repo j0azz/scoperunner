@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "wolt.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.wolt.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-d6de016f82155b14.txt",
+  "started_at": "2026-12-22T00:50:40.150632",
+  "exit_code": 0,
+  "stdout": "careers.wolt.com\nwww.merchant.wolt.com\nambassador.k.wolt.com\nprod.k.wolt.com\nlife.wolt.com\nlinks.wolt.com\natlantis-steiger-ui.prod.fg.wolt.com\nmaster.wolt.com\nmerchant.links.wolt.com\nregatta.wolt.com\nblog.wolt.com\ninternal.wolt.com\nl.wolt.com\nprod2.k.wolt.com\nexplore.wolt.com\nmerchant.wolt.com\ncapital.wolt.com\ndesign.wolt.com\nretailreport.wolt.com\ntesting.k.wolt.com\nrestaurant-api.wolt.com\natlantis-ui.prod.fg.wolt.com\nbrand-insights.wolt.com\ndev2.k.wolt.com\nconsumer-static-assets.wolt.com\nimageproxy.wolt.com\nwolt-menu-images-cdn.wolt.com\nlooker.wolt.com\nenterpriseregistration.external.wolt.com\nconsumer-api.wolt.com\nget.wolt.com\natlantis-test-ui.prod.fg.wolt.com\npreferences.wolt.com\nprod-wolt-venue-images-cdn.wolt.com\nargo-flow-testing.internal.wolt.com\ndash-internal.wolt.com\ndev.k.wolt.com\nemail.comms.wolt.com\nmerchant-app-bff.wolt.com\ncorporate.wolt.com\nit.wolt.com\nauthentication.wolt.com\ncdn.wolt.com\ndeveloper-portal-static-assets.wolt.com\ndrive.wolt.com\ngettest.wolt.com\npress.wolt.com\nstatic.wolt.com\ndd-internal.wolt.com\ngatekeeper.wolt.com\ndesigndelivered.wolt.com\nsubscriptions.wolt.com\natlantis-test.prod.fg.wolt.com\nops.wolt.com\nmerchants.wolt.com\nutil.wolt.com\ncourier.wolt.com\ndeveloper.wolt.com\nmerchaht.wolt.com\natlantis.prod.fg.wolt.com\ndev.wolt.com\nwolt-com-static-assets.wolt.com\nintegrations-authentication-service.wolt.com\nads.wolt.com\natlantis-steiger.prod.fg.wolt.com\ncal.integrations.wolt.com\nlinks.merchant.wolt.com\nmars-grpc.wolt.com\npeople.wolt.com\nwww.wolt.com\ndiscovery-cdn.wolt.com\neu-dd-internal.wolt.com\nlinks.woltforwork.wolt.com\nmerchant-onboarding-service.wolt.com\nwebfonts.wolt.com\nidentity.wolt.com\nstatus.wolt.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T00:51:12.996254"
+}

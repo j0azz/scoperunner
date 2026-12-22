@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "grindr.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.grindr.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-471b0d5dbbe2f99a.txt",
+  "started_at": "2026-12-22T01:03:13.604221",
+  "exit_code": 0,
+  "stdout": "assets.grindr.com\nwww-stage.grindr.com\nadmin-k8s.grindr.com\nienkins.grindr.com\nasia.grindr.com\ng3-beta-upload.grindr.com\npreprod1.grindr.com\nwww.kindr.grindr.com\nweb-waf.grindr.com\njenkins.grindr.com\nunwrapped.grindr.com\nweb.grindr.com\nadbuilder.grindr.com\nneo-account.grindr.com\ntrinity-cf.grindr.com\nfounding-member-hampton.grindr.com\nfounding-member.grindr.com\nextra-test.grindr.com\nlite-test.grindr.com\nlite.grindr.com\ngrindr-aurora-db-prod-lb.grindr.com\ninternal-jenkins.grindr.com\nneo-qax-api.grindr.com\nneo-upload-cf.grindr.com\nyass-test.grindr.com\nhealth-center-web.grindr.com\nhub.grindr.com\nmaven.grindr.com\nweb-waf2.grindr.com\nstaging.grindr.com\nneo-account-testing.grindr.com\nweb-waf1.grindr.com\nuncoupled.grindr.com\nwww.unwrapped.grindr.com\ncaptcha-prod.grindr.com\nfounding-member-store.grindr.com\nsplunk-2-us.grindr.com\nwww-assets-prod.grindr.com\nhush.grindr.com\nneo-cf.grindr.com\neks-gaymoji.grindr.com\nimages.grindr.com\nedge.grindr.com\nhelpdesk.grindr.com\nsafetytips.grindr.com\nneo.grindr.com\nwassup.grindr.com\ngrindrtogo.grindr.com\nshop.grindr.com\nlegal-agreements-dev.grindr.com\nsupport.grindr.com\nblog.grindr.com\ndev1.grindr.com\ncdns.grindr.com\nwww.blog.grindr.com\no958.em.community.grindr.com\nbeta.grindr.com\ninbound.grindr.com\nwww-tmp.grindr.com\nccpa.grindr.com\nwww-assets-dev.grindr.com\ninvestors.grindr.com\ndownloads.grindr.com\ntrinity-cdn.grindr.com\nstatus.grindr.com\nbrandsales.grindr.com\nwww.uncoupled.grindr.com\nneo-upload.grindr.com\nsplunk-1-us.grindr.com\nxtra.grindr.com\nkindr.grindr.com\nftp.grindr.com\nlegal-agreements-prod.grindr.com\npreprod.grindr.com\nqax-cdns-cf.grindr.com\nyass.grindr.com\ng3-beta.grindr.com\nhelp.grindr.com\ncrash.grindr.com\nprimus.grindr.com\nselfservice.grindr.com\nyass-admin.grindr.com\nclicks.grindr.com\nqax-cdns.grindr.com\nwww.investors.grindr.com\nredesign.grindr.com\ncaptcha-dev.grindr.com\nhackerhouse.grindr.com\n1password-scim.grindr.com\ng3-beta-upload-test.grindr.com\nkibanalogging.grindr.com\nvouch.grindr.com\ncdns-preprod.grindr.com\nweb-stage.grindr.com\nwww.grindr.com\nold.grindr.com\no957.em.community.grindr.com\nadmin.grindr.com\nprimus-cf.grindr.com\ndiscuss.grindr.com\nbetweenthecheeks.grindr.com\nprivacy.grindr.com\nwordpress.preprod1.grindr.com\nir.grindr.com\ndev.web.grindr.com\ngo.grindr.com\ntrust.grindr.com\nwww.splunk-2-us.grindr.com\nsplunk.grindr.com\nwww-staging.grindr.com\nlinks.gayborhood.grindr.com\naccount.grindr.com\nxtra-staging.grindr.com\nemail.grindr.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:03:45.044092"
+}

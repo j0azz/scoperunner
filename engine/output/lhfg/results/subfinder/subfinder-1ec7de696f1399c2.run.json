@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "dflow.net",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.dflow.net"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-1ec7de696f1399c2.txt",
+  "started_at": "2026-12-22T01:08:02.735494",
+  "exit_code": 0,
+  "stdout": "d.prediction-markets-api.dflow.net\nduck-bot.dflow.net\ne.quote-api.dflow.net\nfree.quote-api.dflow.net\nhttp-cash.kalshi-gateway.dflow.net\nlicense-audit.dflow.net\nb.prediction-markets-api.dflow.net\nusdc.kalshi-gateway.dflow.net\ndocs.dflow.net\nmain.dashboard.dflow.net\nstaging.dashboard.dflow.net\ndev.dbbo.dflow.net\ndevnet-signatory.dflow.net\nphantom4.quote-api.dflow.net\nquote-api.dflow.net\nlb.sandbox-jose-quote-api.dflow.net\nproof.dflow.net\nws-cash.kalshi-gateway.dflow.net\nfrankfurt.dflow.net\nsignatory-1.dflow.net\napp.dflow.net\ndev.dflow.net\ndbbo.dflow.net\ndevnet.endorsement.dflow.net\nlb-phantom.quote-api.dflow.net\nv1.signatory-1.dflow.net\nstaging.swap.dflow.net\nswap-api.dflow.net\nc.prediction-markets-api.dflow.net\ndev-dproxy-sync-server.dflow.net\ntds.dflow.net\nwww.dflow.net\nsandbox.dev-quote-api.dflow.net\nchicago.dflow.net\ndbbo-lb.dflow.net\ndevnet.swap.dflow.net\nc.dflow.net\ndev-equities-api.dflow.net\ndev.app.dflow.net\ndflow-ci-bot.dev-quote-api.dflow.net\nmarkets.dflow.net\nresolver.dflow.net\nws.kalshi-gateway.dflow.net\nendorsement-lb.dflow.net\nauth.dflow.net\ndev-quote-api.dflow.net\nequities-api.dflow.net\nsubmit.equities-api.dflow.net\nlb.dev-quote-api.dflow.net\nsandbox-jose-quote-api.dflow.net\njupiter.quote-api.dflow.net\nmain.swap.dflow.net\ndashboard.dflow.net\nlogin.dflow.net\nstaging.app.dflow.net\ncash.kalshi-gateway.dflow.net\nclearpools-api.dflow.net\nhttp-usdc.kalshi-gateway.dflow.net\nws-usdc.kalshi-gateway.dflow.net\ndevnet-lb.endorsement.dflow.net\nprediction-markets-api.dflow.net\ntoken-data-service-lb.dflow.net\nindexer-lb.dflow.net\ncli.dflow.net\ndev-proof.dflow.net\nhelp.dflow.net\nquote.equities-api.dflow.net\nweb3auth.dflow.net\ne.prediction-markets-api.dflow.net\nhttp.kalshi-gateway.dflow.net\nportfolio-api.dflow.net\na.prediction-markets-api.dflow.net\ndevnet-maker.dflow.net\nindexer.dflow.net\nswap-api-lb.dflow.net\nhaze-app-backend.dflow.net\nlb.tds.dflow.net\nquote.dev-equities-api.dflow.net\ndev-prediction-markets-api.dflow.net\nexchange-lb.dflow.net\nlocal.dashboard.dflow.net\ndev-lb.dbbo.dflow.net\nv1.devnet-signatory.dflow.net\nkalshi-gateway.dflow.net\ndevnet.indexer.dflow.net\ndevnet.swap-api.dflow.net\nlegacy.dflow.net\ntoken-data-service.dflow.net\nclearpools-api-lb.dflow.net\njose.dev-quote-api.dflow.net\nphantom.quote-api.dflow.net\ndevnet-lb.indexer.dflow.net\ndevnet-lb.swap-api.dflow.net\nhaze-app-backend-lb.dflow.net\ncdn.dflow.net\nderp.dev-quote-api.dflow.net\ndproxy-sync-server.dflow.net\nlb.quote-api.dflow.net\ndevnet.dashboard.dflow.net\ndevnet.dflow.net\nswap.dflow.net\na.quote-api.dflow.net\nd.quote-api.dflow.net\npond.dflow.net\ndev-portal-api.dflow.net\nexchange.dflow.net\nsubmit.dev-equities-api.dflow.net\nendorsement.dflow.net\nmainnet.dflow.net\nb.quote-api.dflow.net\nc.quote-api.dflow.net\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:08:40.134120"
+}

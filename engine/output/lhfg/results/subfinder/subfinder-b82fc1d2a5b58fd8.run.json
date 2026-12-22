@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "jellychat.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.jellychat.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-b82fc1d2a5b58fd8.txt",
+  "started_at": "2026-12-22T01:27:06.071399",
+  "exit_code": 0,
+  "stdout": "ade.jellychat.com\nbe.jellychat.com\ncloud.jellychat.com\n122.jellychat.com\nde.jellychat.com\ngay.jellychat.com\nedu.jellychat.com\nad.jellychat.com\nblog.jellychat.com\n227.jellychat.com\nex.jellychat.com\nhomew.jellychat.com\nfr.jellychat.com\ncf1.jellychat.com\nwww.jellychat.com\na0g.top.jellychat.com\ndev.jellychat.com\na.jellychat.com\nnl.jellychat.com\ncms.jellychat.com\nacm.jellychat.com\nsecure.jellychat.com\ncobrowse.jellychat.com\naws.jellychat.com\nl.jellychat.com\nadmin.jellychat.com\na1.top.jellychat.com\nvideo.jellychat.com\n112.jellychat.com\nc.jellychat.com\ndemo.jellychat.com\ntop.jellychat.com\nwww.secure.jellychat.com\nstg.jellychat.com\n3tzlw4gqhfpyoq2yganvibukohnejm5ddjix67ak.jellychat.com\ncs.jellychat.com\ncore.jellychat.com\neua.jellychat.com\nus.jellychat.com\nuat.jellychat.com\name.jellychat.com\nbetaa.jellychat.com\ncorp.jellychat.com\nate.ex.jellychat.com\napps.jellychat.com\ncollect.jellychat.com\nrrze.jellychat.com\n3tzlw4gqhfpyoq2yganvibukohnejm5ddjix67aki.jellychat.com\nv6.jellychat.com\nadmins.jellychat.com\ncdn.jellychat.com\ncloudk.jellychat.com\nbeta.jellychat.com\nglobal.jellychat.com\nchig.v6.jellychat.com\ndpawc.jellychat.com\nhome.jellychat.com\nfilesi.jellychat.com\nchatc.api.jellychat.com\ncom.jellychat.com\nblogs.jellychat.com\nam1.jellychat.com\ncollecti.jellychat.com\nu.jellychat.com\nsecure2.jellychat.com\nau9.jellychat.com\nes.jellychat.com\ndmy.jellychat.com\npub.jellychat.com\nam.jellychat.com\nsecure-v2.jellychat.com\ndm.jellychat.com\na2g.top.jellychat.com\nfna.jellychat.com\nglobal9.jellychat.com\ncsw.jellychat.com\nen.jellychat.com\napple7.jellychat.com\nau.jellychat.com\napp.jellychat.com\ndpaw.jellychat.com\ncobrowsek.jellychat.com\nsecuree.jellychat.com\nfls.jellychat.com\nrsc.jellychat.com\n1.jellychat.com\neu.jellychat.com\napple.jellychat.com\ncc.jellychat.com\nfiles.jellychat.com\ns.jellychat.com\napi.jellychat.com\ncmsk.rrze.jellychat.com\ncfp.jellychat.com\ninit.jellychat.com\nsandbox.jellychat.com\ncf2.jellychat.com\ncore7.jellychat.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:27:48.819768"
+}

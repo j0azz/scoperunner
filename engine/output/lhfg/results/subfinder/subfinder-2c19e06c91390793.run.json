@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "moonpay.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.moonpay.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-2c19e06c91390793.txt",
+  "started_at": "2026-12-22T01:07:45.561562",
+  "exit_code": 0,
+  "stdout": "landpoc.moonpay.com\nplatform-docs.moonpay.com\npreviews.moonpay.com\nx-api.moonpay.com\nwebdisk.moonpay.com\nwebmail.moonpay.com\ncommerce.moonpay.com\nyellow-fellow.moonpay.com\nwww.moonpay.com\nlive.moonpay.com\naccsking.comwww.moonpay.com\nbuy-staging.moonpay.com\ndashboard.moonpay.com\napp.moonpay.com\nmp-account.moonpay.com\nseaport-352.moonpay.com\ndev.moonpay.com\nprod.mobile-api.moonpay.com\nbuy-tmp.moonpay.com\nqr.moonpay.com\nxapp-sell.moonpay.com\nbayc.moonpay.com\nsecure.moonpay.com\nstatic.moonpay.com\nx-dashboard.moonpay.com\nbuy-sandbox.moonpay.com\nmail.moonpay.com\napi.moonpay.com\nar-go.moonpay.com\nx-demo.moonpay.com\nsell-tmp.moonpay.com\nxapp.moonpay.com\nx-ses.moonpay.com\nbuy-test.moonpay.com\nsell-sandbox.moonpay.com\nstatus.moonpay.com\nclicks.moonpay.com\nmemberships.moonpay.com\nsell-sandbox-tmp.moonpay.com\nwallet.moonpay.com\ndashboard-test.moonpay.com\naccount-sandbox.moonpay.com\nbuy-sandbox-tmp.moonpay.com\ngo.moonpay.com\nmobilecoin-testnet.moonpay.com\nblocks.moonpay.com\nmp-iframe.moonpay.com\npage.moonpay.com\nparinpfp.moonpay.com\ntestselfie.moonpay.com\napp-sandbox.moonpay.com\nledger-sell.moonpay.com\npayload-marketing.moonpay.com\nportal.moonpay.com\nsandbox.enterprise.moonpay.com\nsecurity.moonpay.com\nsell.moonpay.com\nchristiesarttech2024.moonpay.com\ndev.enterprise.moonpay.com\nautodiscover.moonpay.com\naccount.moonpay.com\nfp.moonpay.com\nweb3.moonpay.com\naccess.moonpay.com\nbuy-tmp-tiago.moonpay.com\ndev.support.moonpay.com\nx-iframe.moonpay.com\nns1.amupdate-mainnetko-social-data-infra-insportserverfr.0-nginx-prfsv.yellow-fellow.moonpay.com\nx-docs.moonpay.com\ncollege.moonpay.com\ndocs.moonpay.com\nplatform-partner-demo.moonpay.com\nsecure-sandbox.moonpay.com\nwallet-connect.moonpay.com\ndashboard-old.moonpay.com\nbuy.moonpay.com\nsell-staging.moonpay.com\nstaging.mobile-api.moonpay.com\nagents.moonpay.com\nenterprise.moonpay.com\nplatform.moonpay.com\nmobilecoin-mainnet.moonpay.com\nnft.moonpay.com\ndev.commerce.moonpay.com\nstaging-wallet-api.moonpay.com\napi-ipv6.moonpay.com\nget.moonpay.com\nrequest-headers.moonpay.com\napi-ipv4.moonpay.com\nauth-sdk-demo.moonpay.com\nmoonpay-account-new.preview.moonpay.com\ndevsandbox.moonpay.com\nhelp.moonpay.com\nconcierge.moonpay.com\ncpanel.moonpay.com\nsell-test.moonpay.com\nethpass.moonpay.com\npayops-troubleshooting-portal.moonpay.com\nscim.moonpay.com\ncko-webhook-data-infra.moonpay.com\nclaim.moonpay.com\nframes.moonpay.com\nmoonpay-maintenance-page.moonpay.com\nbrand.moonpay.com\ndiscover.moonpay.com\nprivacy.moonpay.com\nreports.moonpay.com\nwww.buy.moonpay.com\nrequest-headers-no-proxy.moonpay.com\nwallet-api.moonpay.com\nhandsonweb3.moonpay.com\nprivate-api.moonpay.com\nsupport.moonpay.com\nauth.moonpay.com\nchangelog.moonpay.com\nx-trade.moonpay.com\nal-go.moonpay.com\ndonations.moonpay.com\nexample-web3-auth.moonpay.com\napp.enterprise.moonpay.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:08:17.038448"
+}

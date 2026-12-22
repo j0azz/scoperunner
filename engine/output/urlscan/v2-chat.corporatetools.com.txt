@@ -1,0 +1,64 @@
+{
+  "results": [
+    {
+      "canonical": {
+        "task": {
+          "url": "v2-chat.corporatetools.com"
+        },
+        "page": {
+          "url": "v2-chat.corporatetools.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "v2-chat.corporatetools.com",
+        "apexDomain": "corporatetools.com",
+        "time": "2026-12-16T12:22:36.926Z",
+        "uuid": "01a27ecd-da22-752c-a6d0-efe67eeb9f49",
+        "url": "http://v2-chat.corporatetools.com/"
+      },
+      "stats": {
+        "uniqIPs": 2,
+        "uniqCountries": 1,
+        "dataLength": 192185,
+        "encodedDataLength": 184270,
+        "requests": 1
+      },
+      "page": {
+        "country": "US",
+        "redirected": "https-only",
+        "ip": "77.112.230.246",
+        "apexDomainAgeDays": 4087,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "v2-chat.corporatetools.com",
+        "url": "https://v2-chat.corporatetools.com/",
+        "tlsValidDays": 197,
+        "tlsAgeDays": 98,
+        "ptr": "ec2-77-112-230-246.us-east-2.compute.amazonaws.com",
+        "domainAgeDays": 137,
+        "tlsValidFrom": "2026-09-09T00:00:00.000Z",
+        "domain": "v2-chat.corporatetools.com",
+        "apexDomain": "corporatetools.com",
+        "asnname": "AMAZON-02 - Amazon.com, Inc., US",
+        "asn": "AS16509",
+        "tlsIssuer": "Amazon RSA 2048 M01",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a27ecd-da22-752c-a6d0-efe67eeb9f49",
+      "_score": null,
+      "sort": [
+        1797423756926,
+        "01a27ecd-da22-752c-a6d0-efe67eeb9f49"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a27ecd-da22-752c-a6d0-efe67eeb9f49/",
+      "screenshot": "https://urlscan.io/screenshots/01a27ecd-da22-752c-a6d0-efe67eeb9f49.png"
+    }
+  ],
+  "total": 1,
+  "took": 129,
+  "has_more": false,
+  "search_date_limit_days": 30
+}

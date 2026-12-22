@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "doorcrawl.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.doorcrawl.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-eec792d8f6682326.txt",
+  "started_at": "2026-12-22T00:52:15.737598",
+  "exit_code": 0,
+  "stdout": "drive-billing.doorcrawl.com\nhellojenkins.doorcrawl.com\nvgs-integrity.doorcrawl.com\nanalytics-test.doorcrawl.com\ndashbotic-public-static.doorcrawl.com\nexperimentjenkins.doorcrawl.com\njenkins-general-staging.doorcrawl.com\nstatic-edge.doorcrawl.com\ntraffic-backend.doorcrawl.com\nvgs-payment.doorcrawl.com\nwebhook.doorcrawl.com\ndashbotics-public-static.doorcrawl.com\ndashercenter.doorcrawl.com\nwww.doorcrawl.com\nexperiment1jenkins.doorcrawl.com\nvgs-storefront.doorcrawl.com\nvgs.doorcrawl.com\nvgs-fiserv.doorcrawl.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T00:52:34.339302"
+}

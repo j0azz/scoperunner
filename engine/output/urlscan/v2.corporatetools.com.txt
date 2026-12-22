@@ -1,0 +1,63 @@
+{
+  "results": [
+    {
+      "canonical": {
+        "task": {
+          "url": "v2.corporatetools.com"
+        },
+        "page": {
+          "url": "v2.corporatetools.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "v2.corporatetools.com",
+        "apexDomain": "corporatetools.com",
+        "time": "2026-12-16T12:01:05.156Z",
+        "uuid": "01a27eba-2849-7406-829e-b7c7b5864ea1",
+        "url": "http://v2.corporatetools.com/"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 52,
+        "encodedDataLength": 528,
+        "requests": 2
+      },
+      "page": {
+        "country": "US",
+        "server": "CloudFront",
+        "redirected": "https-only",
+        "ip": "2600:9000:20e8:a00:1f:4f7:6840:93a1",
+        "apexDomainAgeDays": 4087,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://v2.corporatetools.com/",
+        "tlsValidDays": 198,
+        "tlsAgeDays": 23,
+        "domainAgeDays": 0,
+        "tlsValidFrom": "2026-11-22T13:04:57.000Z",
+        "domain": "v2.corporatetools.com",
+        "apexDomain": "corporatetools.com",
+        "asnname": "AMAZON-02 - Amazon.com, Inc., US",
+        "asn": "AS16509",
+        "tlsIssuer": "Amazon RSA 2048 S24",
+        "status": "403"
+      },
+      "labels": [],
+      "_id": "01a27eba-2849-7406-829e-b7c7b5864ea1",
+      "_score": null,
+      "sort": [
+        1797422465156,
+        "01a27eba-2849-7406-829e-b7c7b5864ea1"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a27eba-2849-7406-829e-b7c7b5864ea1/",
+      "screenshot": "https://urlscan.io/screenshots/01a27eba-2849-7406-829e-b7c7b5864ea1.png"
+    }
+  ],
+  "total": 1,
+  "took": 16,
+  "has_more": false,
+  "search_date_limit_days": 30
+}

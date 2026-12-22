@@ -1,0 +1,235 @@
+{
+  "results": [
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "redir.epik.com"
+        },
+        "page": {
+          "url": "epik.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "redir.epik.com",
+        "apexDomain": "epik.com",
+        "time": "2026-12-11T16:58:12.208Z",
+        "uuid": "01a2660a-406b-7189-a6d6-0156a82d3708",
+        "url": "http://redir.epik.com/"
+      },
+      "stats": {
+        "uniqIPs": 13,
+        "uniqCountries": 2,
+        "dataLength": 5743944,
+        "encodedDataLength": 3387343,
+        "requests": 70
+      },
+      "page": {
+        "server": "cloudflare",
+        "redirected": "sibling-domain",
+        "ip": "104.18.2.159",
+        "apexDomainAgeDays": 5008,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Epik - A Domain Is Just the Beginning",
+        "url": "https://www.epik.com/",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 48,
+        "domainAgeDays": 3914,
+        "tlsValidFrom": "2026-10-24T00:30:53.000Z",
+        "domain": "www.epik.com",
+        "apexDomain": "epik.com",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2660a-406b-7189-a6d6-0156a82d3708",
+      "_score": null,
+      "sort": [
+        1797008292208,
+        "01a2660a-406b-7189-a6d6-0156a82d3708"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2660a-406b-7189-a6d6-0156a82d3708/",
+      "screenshot": "https://urlscan.io/screenshots/01a2660a-406b-7189-a6d6-0156a82d3708.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "epik.com"
+        },
+        "page": {
+          "url": "epik.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "www.epik.com",
+        "apexDomain": "epik.com",
+        "time": "2026-12-11T16:51:50.485Z",
+        "uuid": "01a26604-2026-759a-a83d-fbb354324e0e",
+        "url": "http://www.epik.com/"
+      },
+      "stats": {
+        "uniqIPs": 14,
+        "uniqCountries": 3,
+        "dataLength": 6031206,
+        "encodedDataLength": 3385035,
+        "requests": 72
+      },
+      "page": {
+        "server": "cloudflare",
+        "redirected": "https-only",
+        "ip": "104.18.2.159",
+        "apexDomainAgeDays": 5008,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Epik - A Domain Is Just the Beginning",
+        "url": "https://www.epik.com/",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 48,
+        "domainAgeDays": 3914,
+        "tlsValidFrom": "2026-10-24T00:30:53.000Z",
+        "domain": "www.epik.com",
+        "apexDomain": "epik.com",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a26604-2026-759a-a83d-fbb354324e0e",
+      "_score": null,
+      "sort": [
+        1797007910485,
+        "01a26604-2026-759a-a83d-fbb354324e0e"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a26604-2026-759a-a83d-fbb354324e0e/",
+      "screenshot": "https://urlscan.io/screenshots/01a26604-2026-759a-a83d-fbb354324e0e.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "epik.com"
+        },
+        "page": {
+          "url": "epik.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "epik.com",
+        "apexDomain": "epik.com",
+        "time": "2026-12-11T16:51:01.575Z",
+        "uuid": "01a26603-b9c4-70cb-add5-0335fa2cf5aa",
+        "url": "http://epik.com/"
+      },
+      "stats": {
+        "uniqIPs": 13,
+        "uniqCountries": 3,
+        "dataLength": 5962899,
+        "encodedDataLength": 3385529,
+        "requests": 70
+      },
+      "page": {
+        "server": "cloudflare",
+        "redirected": "parent-domain",
+        "ip": "104.18.2.159",
+        "apexDomainAgeDays": 5008,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Epik - A Domain Is Just the Beginning",
+        "url": "https://www.epik.com/",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 48,
+        "domainAgeDays": 3914,
+        "tlsValidFrom": "2026-10-24T00:30:53.000Z",
+        "domain": "www.epik.com",
+        "apexDomain": "epik.com",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a26603-b9c4-70cb-add5-0335fa2cf5aa",
+      "_score": null,
+      "sort": [
+        1797007861575,
+        "01a26603-b9c4-70cb-add5-0335fa2cf5aa"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a26603-b9c4-70cb-add5-0335fa2cf5aa/",
+      "screenshot": "https://urlscan.io/screenshots/01a26603-b9c4-70cb-add5-0335fa2cf5aa.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "epik.com"
+        },
+        "page": {
+          "url": "epik.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "epik.com",
+        "apexDomain": "epik.com",
+        "time": "2026-11-29T03:09:59.382Z",
+        "uuid": "01a22547-baa9-7048-a30b-95ac0a199568",
+        "url": "http://epik.com/",
+        "tags": [
+          "tranco_l76g4"
+        ]
+      },
+      "stats": {
+        "uniqIPs": 14,
+        "uniqCountries": 3,
+        "dataLength": 5926184,
+        "encodedDataLength": 3371698,
+        "requests": 68
+      },
+      "page": {
+        "server": "cloudflare",
+        "redirected": "parent-domain",
+        "ip": "104.18.3.159",
+        "apexDomainAgeDays": 4995,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Epik - A Domain Is Just the Beginning",
+        "url": "https://www.epik.com/",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 36,
+        "domainAgeDays": 3901,
+        "tlsValidFrom": "2026-10-24T00:30:53.000Z",
+        "domain": "www.epik.com",
+        "apexDomain": "epik.com",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a22547-baa9-7048-a30b-95ac0a199568",
+      "_score": null,
+      "sort": [
+        1795921799382,
+        "01a22547-baa9-7048-a30b-95ac0a199568"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a22547-baa9-7048-a30b-95ac0a199568/",
+      "screenshot": "https://urlscan.io/screenshots/01a22547-baa9-7048-a30b-95ac0a199568.png"
+    }
+  ],
+  "total": 4,
+  "took": 22,
+  "has_more": false,
+  "search_date_limit_days": 30
+}

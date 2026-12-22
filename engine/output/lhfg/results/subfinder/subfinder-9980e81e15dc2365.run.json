@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "mercadopago.com.co",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.mercadopago.com.co"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-9980e81e15dc2365.txt",
+  "started_at": "2026-12-22T00:57:13.041900",
+  "exit_code": 0,
+  "stdout": "e.mercadopago.com.co\nlink.mercadopago.com.co\nblog.mercadopago.com.co\nr.dllusingssl-1.mercadopago.com.co\nr.mercadopago.com.co\nfinanciera.mercadopago.com.co\nmatt.mercadopago.com.co\nwww.mercadopago.com.co\nmultidc.mercadopago.com.co\nr.okta-cc-6-eo-17usc0.mercadopago.com.co\nr.active.mercadopago.com.co\nregistration.mercadopago.com.co\nomp.e.mercadopago.com.co\nokta-cc-6-eo-17usc0.mercadopago.com.co\ndllusingssl-1.mercadopago.com.co\nmelidata.mercadopago.com.co\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T00:57:44.873533"
+}

@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "modoblack.mercadolivre.com.br",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.modoblack.mercadolivre.com.br"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-f2ed3544ccfba567.txt",
+  "started_at": "2026-12-22T00:58:07.883082",
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "",
+  "updated_at": "2026-12-22T00:59:12.369770"
+}

@@ -1,0 +1,5 @@
+global-chalet-ng.staging.cloud.8x8.com
+tp-aws-usw2-08.staging.cloud.8x8.com
+tp-oci-cp-iad-01.staging.cloud.8x8.com
+unique.6fe079fe.staging.cloud.8x8.com
+unique.96ca564f.staging.cloud.8x8.com

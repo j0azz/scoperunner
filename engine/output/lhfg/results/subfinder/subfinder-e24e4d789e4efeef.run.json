@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "okg.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.okg.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-e24e4d789e4efeef.txt",
+  "started_at": "2026-12-22T01:03:04.943694",
+  "exit_code": 0,
+  "stdout": "santa.basm.okg.com\noffice-fullnode.okg.com\noffice-helix.okg.com\nus-singdataaccount.okg.com\n123-nonexistant-dnsjedi-456.okg.com\nwww.admin.okg.com\nus-singdataapp.okg.com\nus.fullnode-inner.okg.com\nus.fullnode.okg.com\nmail.okg.com\ndevopsinner.okg.com\ndevops.okg.com\nwww.okg.com\nfna.okg.com\nbasm.okg.com\nsentry.okg.com\nadmin.okg.com\naws.okg.com\nfullnode-inner.okg.com\ndev.okg.com\neu.fullnode-inner.okg.com\neu.fullnode.okg.com\nfullnode.okg.com\ntest-okxpayment.okg.com\ndial.okg.com\nco-apmsw.okg.com\nwww.online-adminlanguage.okg.com\nonline-adminlanguage.okg.com\nwww.test-okxpayment.okg.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:03:36.507775"
+}

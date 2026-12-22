@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "ai.8x8.vc",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.ai.8x8.vc"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-42b32ad5a888ff7f.txt",
+  "started_at": "2026-12-22T01:06:18.425695",
+  "exit_code": 0,
+  "stdout": "advisor.ai.8x8.vc\nwidget.ai.8x8.vc\ncopilot.ai.8x8.vc\nflows.ai.8x8.vc\nhooks.ai.8x8.vc\nstore.ai.8x8.vc\nbridge.ai.8x8.vc\ncrawler.ai.8x8.vc\nmcp.ai.8x8.vc\nscheduler.ai.8x8.vc\nsys.ai.8x8.vc\nctx.ai.8x8.vc\nimg.ai.8x8.vc\np.ai.8x8.vc\ntools.ai.8x8.vc\ntxt.ai.8x8.vc\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:06:49.873180"
+}

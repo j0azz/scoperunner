@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "moonpaycloud.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.moonpaycloud.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-062f7e1fa3a8c0f3.txt",
+  "started_at": "2026-12-22T01:07:30.513740",
+  "exit_code": 0,
+  "stdout": "sumsub-webhook-prod-data-infra.moonpaycloud.com\njptracer3.moonpaycloud.com\njptracer2.moonpaycloud.com\nk8s-deployment-restarter.moonpaycloud.com\ndev-kafkaconnect-data.moonpaycloud.com\norion-sandbox.moonpaycloud.com\nmooncrm.moonpaycloud.com\nnotes.moonpaycloud.com\nomid.moonpaycloud.com\nmastercard.moonpaycloud.com\nswag.moonpaycloud.com\ntmp-nft-partner-api.moonpaycloud.com\nmoonx.moonpaycloud.com\notel-collector.moonpaycloud.com\nmoonsense-webhook-data-infra.moonpaycloud.com\natlantis-crypto-vault-spoke-1.moonpaycloud.com\nground-control.moonpaycloud.com\nchangelog-webhook-dev-data-infra.moonpaycloud.com\nlooker-cert-leaderboard.moonpaycloud.com\nemail-templates.moonpaycloud.com\nprod-recovery-redpanda-proxy-data.moonpaycloud.com\ncarina.moonpaycloud.com\niamduck.moonpaycloud.com\nprod-schemaregistry-data.moonpaycloud.com\nagent.moonpaycloud.com\noracle.moonpaycloud.com\nai-dashboard.moonpaycloud.com\nblocks-apple-preview.moonpaycloud.com\nmoonstars.moonpaycloud.com\nplatform-partner-demo.moonpaycloud.com\ntempo.moonpaycloud.com\nauth.bilanc.moonpaycloud.com\ndatadog-webhook-dev-data-infra.moonpaycloud.com\nprod-kafkaconnect-data.moonpaycloud.com\npreboarding-experience.moonpaycloud.com\nsatellite.moonpaycloud.com\ndev-datahub.moonpaycloud.com\nauth-orion.moonpaycloud.com\ndashboard.moonpaycloud.com\ndev-redpanda-proxy-data.moonpaycloud.com\ndev-schemaregistry-data.moonpaycloud.com\nvector.moonpaycloud.com\nbd-crm.moonpaycloud.com\ncustody.moonpaycloud.com\npayops-troubleshooting-portal.moonpaycloud.com\npano.moonpaycloud.com\nagent-extensions.moonpaycloud.com\ndesign-system-storybook.moonpaycloud.com\nprism.moonpaycloud.com\nalchemy-webhook-prod-data-infra.moonpaycloud.com\norion-docs.moonpaycloud.com\nsumsub-webhook-dev-data-infra.moonpaycloud.com\natlantis-crypto-vault-spoke-2.moonpaycloud.com\nfiu.moonpaycloud.com\nfallback.moonpaycloud.com\nfireblocks-webhook-data-infra.moonpaycloud.com\nagents-benchmarks.moonpaycloud.com\ncards.moonpaycloud.com\ncx-agent.moonpaycloud.com\nkorea.moonpaycloud.com\nlanding.moonpaycloud.com\nweb-guidelines.moonpaycloud.com\nalchemy-webhook-dev-data-infra.moonpaycloud.com\nai-legal-hub.moonpaycloud.com\nai-marketing-hub.moonpaycloud.com\nemail-previews.moonpaycloud.com\njptracer.moonpaycloud.com\nsatellite-preview.moonpaycloud.com\nvalo.moonpaycloud.com\nwallets-ai.moonpaycloud.com\nchangelog-webhook-prod-data-infra.moonpaycloud.com\ndatadog-webhook-prod-data-infra.moonpaycloud.com\nprod-redpanda-proxy-data.moonpaycloud.com\nscim.moonpaycloud.com\ntaskforce.moonpaycloud.com\ntf.moonpaycloud.com\nui-kit.moonpaycloud.com\natlantis-crypto-vault-hub.moonpaycloud.com\nai-gtm-hub.moonpaycloud.com\ncards-studio.moonpaycloud.com\nmcp.moonpaycloud.com\nplanninghub.moonpaycloud.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:08:35.653190"
+}

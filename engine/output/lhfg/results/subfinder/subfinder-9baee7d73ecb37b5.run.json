@@ -1,0 +1,16 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "amplitude-game.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "running",
+  "tool": "subfinder",
+  "targets": [
+    "*.amplitude-game.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-9baee7d73ecb37b5.txt",
+  "started_at": "2026-12-22T01:27:07.879788"
+}

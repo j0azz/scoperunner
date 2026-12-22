@@ -1,0 +1,69 @@
+{
+  "results": [
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "agentprocessing.com"
+        },
+        "page": {
+          "url": "agentprocessing.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "agentprocessing.com",
+        "apexDomain": "agentprocessing.com",
+        "time": "2026-12-05T07:29:09.957Z",
+        "uuid": "01a2451b-352b-72d8-bbd1-840aa8739dd3",
+        "url": "http://agentprocessing.com/",
+        "tags": [
+          "tranco_l76g4"
+        ]
+      },
+      "stats": {
+        "uniqIPs": 6,
+        "uniqCountries": 1,
+        "dataLength": 5337746,
+        "encodedDataLength": 3137579,
+        "requests": 27
+      },
+      "page": {
+        "country": "US",
+        "server": "nginx",
+        "redirected": "parent-domain",
+        "ip": "44.225.205.231",
+        "apexDomainAgeDays": 4548,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Agent Processing |",
+        "url": "https://www.agentprocessing.com/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 11,
+        "ptr": "agentprocessing.com",
+        "domainAgeDays": 4548,
+        "tlsValidFrom": "2026-11-24T00:17:27.000Z",
+        "domain": "www.agentprocessing.com",
+        "apexDomain": "agentprocessing.com",
+        "asnname": "AMAZON-02 - Amazon.com, Inc., US",
+        "asn": "AS16509",
+        "tlsIssuer": "YE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2451b-352b-72d8-bbd1-840aa8739dd3",
+      "_score": null,
+      "sort": [
+        1796455749957,
+        "01a2451b-352b-72d8-bbd1-840aa8739dd3"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2451b-352b-72d8-bbd1-840aa8739dd3/",
+      "screenshot": "https://urlscan.io/screenshots/01a2451b-352b-72d8-bbd1-840aa8739dd3.png"
+    }
+  ],
+  "total": 1,
+  "took": 2754,
+  "has_more": false,
+  "search_date_limit_days": 30
+}

@@ -1,0 +1,21 @@
+{
+  "command": [
+    "nuclei",
+    "-l",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/nuclei-f173fedec2eb17b9.txt",
+    "-silent",
+    "-severity",
+    "critical,high",
+    "-jsonl",
+    "-o",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/nuclei/nuclei-f173fedec2eb17b9.txt"
+  ],
+  "status": "running",
+  "tool": "nuclei",
+  "targets": [
+    "https://www.northwestregisteredagent.com/get-a-free-account"
+  ],
+  "target_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/nuclei-f173fedec2eb17b9.txt",
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/nuclei/nuclei-f173fedec2eb17b9.txt",
+  "started_at": "2026-12-22T01:26:03.561484"
+}

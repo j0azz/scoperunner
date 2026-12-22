@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "8x8.engineering",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.8x8.engineering"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-ffd1d09d6fc103ac.txt",
+  "started_at": "2026-12-22T01:06:21.491099",
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:07:22.367793"
+}

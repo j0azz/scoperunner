@@ -1,0 +1,19 @@
+{
+  "command": [
+    "httpx",
+    "-l",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/httpx-fadae9203ce1efa6.txt",
+    "-silent",
+    "-json",
+    "-o",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/httpx/httpx-fadae9203ce1efa6.txt"
+  ],
+  "status": "running",
+  "tool": "httpx",
+  "targets": [
+    "api.agentprocessing.com"
+  ],
+  "target_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/httpx-fadae9203ce1efa6.txt",
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/httpx/httpx-fadae9203ce1efa6.txt",
+  "started_at": "2026-12-22T01:26:05.891612"
+}

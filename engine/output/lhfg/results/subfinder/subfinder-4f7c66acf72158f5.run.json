@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "mlstatic.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.mlstatic.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-4f7c66acf72158f5.txt",
+  "started_at": "2026-12-22T00:57:46.346653",
+  "exit_code": 0,
+  "stdout": "analytics.mlstatic.com\nassets.mlstatic.com\nmla-d2-p.mlstatic.com\nmlm-d1-p.mlstatic.com\nmec-d1-p.mlstatic.com\nmec-d2-p.mlstatic.com\nplay.mlstatic.com\nroc.mlstatic.com\nmla-d1-p.mlstatic.com\nmlm-s1-p.mlstatic.com\nmlu-s1-p.mlstatic.com\nui.mlstatic.com\nmgt-s1-p.mlstatic.com\nmlu-d1-p.mlstatic.com\nmsv-s2-p.mlstatic.com\nmec-s2-p.mlstatic.com\ndescriptions.mlstatic.com\nmpe-d1-p.mlstatic.com\nmhn-s1-p.mlstatic.com\nmni-s1-p.mlstatic.com\nmbo-s1-p.mlstatic.com\nmail.mlstatic.com\nmlm.mlstatic.com\nmlb-d2-p.mlstatic.com\nmlc-d2-p.mlstatic.com\nsecure.mlstatic.com\nmpt-s2-p.mlstatic.com\nmsv-s1-p.mlstatic.com\nmpy-s2-p.mlstatic.com\nmpe-s2-p.mlstatic.com\nmpa-s2-p.mlstatic.com\nbuyingflow.mlstatic.com\nhttps2.mlstatic.com\ng.mlstatic.com\nmlb-s1-p.mlstatic.com\nmlv-s1-p.mlstatic.com\nmpa-d1-p.mlstatic.com\nvip.mlstatic.com\ngoogle.mlstatic.com\nbimg2.mlstatic.com\nimg.mlstatic.com\nmpe-d2-p.mlstatic.com\nmpe-s1-p.mlstatic.com\nvideo-vod-clips.mms.mlstatic.com\n1.mlstatic.com\nmlc-d1-p.mlstatic.com\nmco-s2-p.mlstatic.com\nmec-s1-p.mlstatic.com\nmla-s1-p.mlstatic.com\nmlc-s1-p.mlstatic.com\nmrd-s1-p.mlstatic.com\nvideo-static-clips.mms.mlstatic.com\nmhn-s2-p.mlstatic.com\nmcr-d1-p.mlstatic.com\nmla-s2-p.mlstatic.com\nmlv-s2-p.mlstatic.com\noriginh2.mlstatic.com\nresources.mlstatic.com\nmpa-d2-p.mlstatic.com\na.mlstatic.com\nmpy-s1-p.mlstatic.com\nmgt-s2-p.mlstatic.com\nmlb-s2-p.mlstatic.com\nmpt-s1-p.mlstatic.com\nmclics1.mlstatic.com\nmlv-d1-p.mlstatic.com\nmpt-d1-p.mlstatic.com\nbimg1.mlstatic.com\nimg2.mlstatic.com\nmco-d2-p.mlstatic.com\nmyaccount.mlstatic.com\nmlu-d2-p.mlstatic.com\nmlv-d2-p.mlstatic.com\nmni-s2-p.mlstatic.com\nimg1.mlstatic.com\nwww.ar.mlstatic.com\norigin.mlstatic.com\nmercadopago.mlstatic.com\nwww.mlstatic.com\nimgmp.mlstatic.com\nmlb-d1-p.mlstatic.com\nmlm-d2-p.mlstatic.com\nmlu-s2-p.mlstatic.com\nmpa-s1-p.mlstatic.com\nmcr-s1-p.mlstatic.com\nhome.mlstatic.com\nmco-s1-p.mlstatic.com\nmlm-s2-p.mlstatic.com\nmp-tools.mlstatic.com\nmrd-s2-p.mlstatic.com\n2.mlstatic.com\nmbo-s2-p.mlstatic.com\nmco-d1-p.mlstatic.com\nimages.mlstatic.com\nhttp2.mlstatic.com\nmlc-s2-p.mlstatic.com\nstatic.mlstatic.com\nsearch-ar.mlstatic.com\nsearch.mlstatic.com\nmcr-s2-p.mlstatic.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T00:58:20.520312"
+}

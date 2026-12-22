@@ -1,0 +1,16 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "sketchfab.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "running",
+  "tool": "subfinder",
+  "targets": [
+    "*.sketchfab.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-c1d16ed91dfe3dd0.txt",
+  "started_at": "2026-12-22T01:28:04.108565"
+}

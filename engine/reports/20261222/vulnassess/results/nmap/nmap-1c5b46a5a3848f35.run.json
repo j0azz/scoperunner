@@ -1,0 +1,22 @@
+{
+  "command": [
+    "nmap",
+    "-Pn",
+    "-sV",
+    "-oX",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/nmap/nmap-1c5b46a5a3848f35.xml",
+    "-iL",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/inputs/nmap-1c5b46a5a3848f35.txt"
+  ],
+  "exit_code": 0,
+  "stdout": "Starting Nmap 7.991 ( https://nmap.org ) at 2026-12-22 01:07 -0300\nNmap scan report for admin.staging.corporatetools.com (10.111.2.202)\nHost is up.\nAll 1000 scanned ports on admin.staging.corporatetools.com (10.111.2.202) are in ignored states.\nNot shown: 1000 filtered tcp ports (no-response)\n\nService detection performed. Please report any incorrect results at https://nmap.org/submit/ .\nNmap done: 1 IP address (1 host up) scanned in 202.14 seconds\n",
+  "stderr": "",
+  "status": "done",
+  "tool": "nmap",
+  "targets": [
+    "admin.staging.corporatetools.com"
+  ],
+  "target_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/inputs/nmap-1c5b46a5a3848f35.txt",
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/nmap/nmap-1c5b46a5a3848f35.xml",
+  "updated_at": "2026-12-22T01:10:42.535077"
+}

@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "prod.innovexperiments.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.prod.innovexperiments.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-06a0d0bf926f861b.txt",
+  "started_at": "2026-12-22T01:01:38.410480",
+  "exit_code": 0,
+  "stdout": "platform.prod.innovexperiments.com\nservice.prod.innovexperiments.com\ntransaction.prod.innovexperiments.com\ntxn.prod.innovexperiments.com\ncapability.prod.innovexperiments.com\nportal.prod.innovexperiments.com\ntour.prod.innovexperiments.com\nvr.prod.innovexperiments.com\nwrapperapi.prod.innovexperiments.com\napi.prod.innovexperiments.com\neportal.prod.innovexperiments.com\nexperience.prod.innovexperiments.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:02:09.932858"
+}

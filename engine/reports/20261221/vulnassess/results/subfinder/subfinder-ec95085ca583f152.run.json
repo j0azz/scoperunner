@@ -1,0 +1,10 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "sbgcore.com",
+    "-silent",
+    "-all"
+  ],
+  "error": "[Errno 2] No such file or directory: 'subfinder'"
+}

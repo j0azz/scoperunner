@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "rentals.rei.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.rentals.rei.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-32c4dc170124f6ac.txt",
+  "started_at": "2026-12-22T01:01:38.353758",
+  "exit_code": 0,
+  "stdout": "nationalharbor.rentals.rei.com\nrichmond.rentals.rei.com\nsantamonica.rentals.rei.com\nfresno.rentals.rei.com\nboston.rentals.rei.com\ndillon.rentals.rei.com\nsandiego.rentals.rei.com\nsaratoga.rentals.rei.com\nseattle.rentals.rei.com\nsnoqualmie.rentals.rei.com\nportal.rentals.rei.com\nanchorage.rentals.rei.com\nsaltlakecity.rentals.rei.com\nspokane.rentals.rei.com\nfolsom.rentals.rei.com\nalderwood.rentals.rei.com\nbellevue.rentals.rei.com\nbloomington.rentals.rei.com\nboulder.rentals.rei.com\ncoloradosprings.rentals.rei.com\ndenver.rentals.rei.com\npingtom.rentals.rei.com\nberkeley.rentals.rei.com\nglenwoodsprings.rentals.rei.com\nissaquah.rentals.rei.com\nmeydenbauer.rentals.rei.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:02:09.937631"
+}

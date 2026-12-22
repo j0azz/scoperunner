@@ -1,0 +1,8 @@
+cdc-connect.dev2.grindr.io
+consul.dev2.grindr.io
+legal-agreements.dev2.grindr.io
+martech-assets.dev2.grindr.io
+sammies.dev2.grindr.io
+traefik-proxy-blue-private.dev2.grindr.io
+traefik-proxy-private.dev2.grindr.io
+www-assets.dev2.grindr.io

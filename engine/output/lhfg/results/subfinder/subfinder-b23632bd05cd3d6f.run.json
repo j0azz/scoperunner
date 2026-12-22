@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "eu.floqast.app",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.eu.floqast.app"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-b23632bd05cd3d6f.txt",
+  "started_at": "2026-12-22T01:02:10.201059",
+  "exit_code": 0,
+  "stdout": "notification-integrations.system.eu.floqast.app\ngateway.eu.floqast.app\naudit-log-v2.system.eu.floqast.app\nblackline-downloads.eu.floqast.app\nevents-mgmt-internal.system.eu.floqast.app\nsystem.eu.floqast.app\navatars.eu.floqast.app\nservices.eu.floqast.app\nstatic.eu.floqast.app\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:02:41.921211"
+}

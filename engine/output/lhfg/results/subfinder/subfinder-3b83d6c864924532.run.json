@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "gokangu.cl",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.gokangu.cl"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-3b83d6c864924532.txt",
+  "started_at": "2026-12-22T00:57:32.663334",
+  "exit_code": 0,
+  "stdout": "www.gokangu.cl\nmail.gokangu.cl\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T00:58:06.998997"
+}

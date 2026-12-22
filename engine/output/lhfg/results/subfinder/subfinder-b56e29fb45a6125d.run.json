@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "mercadopago.com.pe",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.mercadopago.com.pe"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-b56e29fb45a6125d.txt",
+  "started_at": "2026-12-22T00:57:18.070023",
+  "exit_code": 0,
+  "stdout": "melidata.mercadopago.com.pe\nregistration.mercadopago.com.pe\nwww.sandbox.mercadopago.com.pe\nu003ewww.mercadopago.com.pe\nwww.mercadopago.com.pe\nayuda-test.mercadopago.com.pe\nlink.mercadopago.com.pe\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T00:58:18.925738"
+}

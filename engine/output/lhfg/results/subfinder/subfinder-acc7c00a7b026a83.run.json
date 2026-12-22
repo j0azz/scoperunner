@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "andurildev.au",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.andurildev.au"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-acc7c00a7b026a83.txt",
+  "started_at": "2026-12-22T00:51:49.568326",
+  "exit_code": 0,
+  "stdout": "claude.andurildev.au\nandromeda.dive-xl.andurildev.au\narmory-aus-cluster.andurildev.au\nbreaker-bot.andurildev.au\ningest.metrics.andurildev.au\nsandbox.andurildev.au\nvwg.dive-xl.andurildev.au\naccf-dev.andurildev.au\neditor.contenta.andurildev.au\nmetrics-archive.andurildev.au\nmetrics-lake.andurildev.au\nmwg.dive-xl.andurildev.au\nnebula.andurildev.au\nvector-enc.maps.andurildev.au\napps.andurildev.au\nceres.dive-xl.andurildev.au\napps-dev.andurildev.au\nawm-outer.sandbox.andurildev.au\nai-auth-stg.andurildev.au\nsovcloud-test.andurildev.au\nauth.mcp-x.andurildev.au\nml.andurildev.au\nsupernova.dive-xl.andurildev.au\nforge-dev.andurildev.au\nauth.mcp-x-stg.andurildev.au\nbifrost-stg.andurildev.au\nbifrost.andurildev.au\nlogin.mcp-x-stg.andurildev.au\nmetrics.andurildev.au\nrecruitment-app.andurildev.au\nai-config-bootstrap.andurildev.au\nawm-inner.sandbox.andurildev.au\nbackend.contenta.andurildev.au\ndev.mcp-x.andurildev.au\ningest.andromeda.dive-xl.andurildev.au\npartybus.andurildev.au\ntc.eng.andurildev.au\nvwg.sandbox.andurildev.au\nwitness.andurildev.au\ncontenta.andurildev.au\ndev1.tc.eng.andurildev.au\nlogin.mcp-x.andurildev.au\nai-auth.andurildev.au\nai-config-bootstrap-stg.andurildev.au\ndevinfra.andurildev.au\nprotected-to-il5-interconnect.andurildev.au\ndev2.tc.eng.andurildev.au\nmcp-x-stg.andurildev.au\nmcp-x.andurildev.au\nmwg.sandbox.andurildev.au\npolicy-bot.andurildev.au\nclaude-stg.andurildev.au\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T00:52:31.340001"
+}

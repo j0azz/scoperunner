@@ -1,0 +1,8 @@
+webdisk.gokangu.mx
+mail.gokangu.mx
+www.gokangu.mx
+cpanel.gokangu.mx
+app.gokangu.mx
+cpcalendars.gokangu.mx
+cpcontacts.gokangu.mx
+webmail.gokangu.mx

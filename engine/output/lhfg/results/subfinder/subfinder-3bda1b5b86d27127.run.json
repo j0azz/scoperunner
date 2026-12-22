@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "varonis.io",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.varonis.io"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-3bda1b5b86d27127.txt",
+  "started_at": "2026-12-22T00:54:45.648732",
+  "exit_code": 0,
+  "stdout": "westernsouthern-com.varonis.io\nauth-us-dc06.api.varonis.io\nmy.varonis.io\nauth-us-dc03.api.varonis.io\nauthuks.api.varonis.io\nleedsbuildingsociety.varonis.io\nauth-us-dc08.api.varonis.io\nauth-us-dc05.api.varonis.io\ncontent.varonis.io\nsitusamc-com.varonis.io\nfoundersfcu.varonis.io\ncentraltransport.varonis.io\nfrederickhealth-org.varonis.io\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T00:55:16.828999"
+}

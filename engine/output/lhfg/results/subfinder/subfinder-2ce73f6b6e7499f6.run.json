@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "epic.superbet.ro",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.epic.superbet.ro"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-2ce73f6b6e7499f6.txt",
+  "started_at": "2026-12-22T01:06:49.951397",
+  "exit_code": 0,
+  "stdout": "test-gw.epic.superbet.ro\ntest.epic.superbet.ro\nsuperstats.epic.superbet.ro\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:07:21.435917"
+}

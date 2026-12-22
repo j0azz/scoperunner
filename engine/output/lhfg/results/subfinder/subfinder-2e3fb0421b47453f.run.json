@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "attorneyskeytitle.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.attorneyskeytitle.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-2e3fb0421b47453f.txt",
+  "started_at": "2026-12-22T01:00:10.415417",
+  "exit_code": 0,
+  "stdout": "www.attorneyskeytitle.com\ninfo.attorneyskeytitle.com\ntrack.attorneyskeytitle.com\nview.attorneyskeytitle.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:01:01.925524"
+}

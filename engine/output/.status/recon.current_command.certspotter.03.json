@@ -1,0 +1,1 @@
+{"procedure": "certspotter", "status": "running", "targets": ["*.dashapi.com"], "command": ["curl", "-s", "https://api.certspotter.com/v1/issuances?domain=dashapi.com&include_subdomains=true&expand=dns_names"], "started_at": "2026-12-22T01:31:43.182999", "timestamp": "2026-12-22T01:31:43.182999"}

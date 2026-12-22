@@ -1,0 +1,5 @@
+student.dynsystem.kr
+luckydraw.dynsystem.kr
+live2.dynsystem.kr
+live3.dynsystem.kr
+student-csat.dynsystem.kr

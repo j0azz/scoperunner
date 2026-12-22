@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "ramp.twilio.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.ramp.twilio.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-a80046192b98f4f9.txt",
+  "started_at": "2026-12-22T00:51:43.291467",
+  "exit_code": 0,
+  "stdout": "dialog.ramp.twilio.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T00:52:15.435687"
+}

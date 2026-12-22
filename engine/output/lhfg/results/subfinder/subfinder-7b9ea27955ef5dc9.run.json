@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "dashapi.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.dashapi.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-7b9ea27955ef5dc9.txt",
+  "started_at": "2026-12-22T00:52:15.691788",
+  "exit_code": 0,
+  "stdout": "doke-assistant.dashapi.com\nhorizon.dashapi.com\nparcel-tools-slack.dashapi.com\npush.dashapi.com\nwww.dashapi.com\ndev-console-nexus.dashapi.com\nmerchant-account-manager-slack.dashapi.com\nunified-gateway.dashapi.com\ncybertron-service.dashapi.com\ndata-control-plane.dashapi.com\notel-edge.dashapi.com\nsamwise-slackbot.dashapi.com\nshared.dashapi.com\ncybertron-service-mcp-gateway.dashapi.com\ndashclaw-slackbot.dashapi.com\nexperimentation-agent.dashapi.com\ntraffic-backend-service.dashapi.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T00:52:34.142048"
+}

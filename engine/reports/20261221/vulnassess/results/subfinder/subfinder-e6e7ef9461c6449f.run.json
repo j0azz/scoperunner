@@ -1,0 +1,19 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "cp.dyson.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "exit_code": 0,
+  "stdout": "app.cp.dyson.com\nproduct.cp.dyson.com\ncfmachinegw.cp.dyson.com\nsrg.c3.cp.dyson.com\nota-firmware.cp.dyson.com\nresolvecontent.cp.dyson.com\nappapigw.cp.dyson.com\nai-chat.cp.dyson.com\nappapi.cp.dyson.com\nauth.cp.dyson.com\nc3-midas-download.cp.dyson.com\nlauncher.c3.cp.dyson.com\nmatter-provisioning.cp.dyson.com\nnfc.cp.dyson.com\npartnerapi.cp.dyson.com\ncfappapi.cp.dyson.com\nlec-mcs.cp.dyson.com\nasset-store.cp.dyson.com\nb2b.cp.dyson.com\nqr.cp.dyson.com\ndsr.c3.cp.dyson.com\nstatuspage.cp.dyson.com\ntime.cp.dyson.com\nota.c3.cp.dyson.com\nwww.gwr.cp.dyson.com\nresolvebackend.cp.dyson.com\nservicetool.c3.cp.dyson.com\nconsole.cp.dyson.com\ngwr.cp.dyson.com\ninterapi.cp.dyson.com\nai-chatbot.cp.dyson.com\napi.cp.dyson.com\nconnected-cloud-cms.cp.dyson.com\ncfqr.cp.dyson.com\n",
+  "stderr": "",
+  "tool": "subfinder",
+  "targets": [
+    "*.cp.dyson.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261221/vulnassess/results/subfinder/subfinder-e6e7ef9461c6449f.txt",
+  "updated_at": "2026-12-22T00:25:29.379008"
+}

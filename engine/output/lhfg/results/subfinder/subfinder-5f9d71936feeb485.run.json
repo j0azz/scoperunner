@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "kangu.tech",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.kangu.tech"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-5f9d71936feeb485.txt",
+  "started_at": "2026-12-22T00:57:45.155202",
+  "exit_code": 0,
+  "stdout": "www.mx.kangu.tech\nmail.kangu.tech\nwww.kangu.tech\nwebdisk.kangu.tech\nmxi.kangu.tech\ncpcalendars.kangu.tech\ncpcontacts.kangu.tech\nwebmail.kangu.tech\ncpanel.kangu.tech\nwww.mxi.kangu.tech\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T00:58:20.461070"
+}

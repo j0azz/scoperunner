@@ -1,0 +1,14 @@
+api-dev.houseoffun.com
+backoffice-ca1.houseoffun.com
+backoffice.houseoffun.com
+bong-ca1.houseoffun.com
+bong.houseoffun.com
+hof-akm.houseoffun.com
+tech-ca1.houseoffun.com
+tech-preprod.houseoffun.com
+tech-va2.houseoffun.com
+tech.houseoffun.com
+vipplus-akm.houseoffun.com
+vipplus.houseoffun.com
+www.houseoffun.com
+www.vipplus.houseoffun.com

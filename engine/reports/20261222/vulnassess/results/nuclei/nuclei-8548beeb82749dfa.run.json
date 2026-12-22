@@ -1,0 +1,22 @@
+{
+  "command": [
+    "nuclei",
+    "-l",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/inputs/nuclei-8548beeb82749dfa.txt",
+    "-silent",
+    "-severity",
+    "medium,low,info,unknown",
+    "-jsonl",
+    "-o",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/nuclei/nuclei-8548beeb82749dfa.jsonl"
+  ],
+  "status": "running",
+  "tool": "nuclei",
+  "targets": [
+    "api.corporatetools.com",
+    "api.corporatetools.com"
+  ],
+  "target_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/inputs/nuclei-8548beeb82749dfa.txt",
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/nuclei/nuclei-8548beeb82749dfa.jsonl",
+  "started_at": "2026-12-22T01:26:09.722541"
+}

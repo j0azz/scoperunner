@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "psyonix.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.psyonix.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-04dd9cb8797e0cf3.txt",
+  "started_at": "2026-12-22T01:09:56.957631",
+  "exit_code": 0,
+  "stdout": "rl-cdn.psyonix.com\nscruffy.psyonix.com\nzendesk4.psyonix.com\nwww.stats.psyonix.com\n3www.psyonix.com\nskpwgwwilw.psyonix.com\nzendesk3.psyonix.com\nzendesk2.psyonix.com\nftp.psyonix.com\nimages.email.psyonix.com\nstaging.psyonix.com\nzendesk1.psyonix.com\nstats.psyonix.com\nca.email.psyonix.com\nwiki.psyonix.com\nemail.psyonix.com\nmail.psyonix.com\nsarb.psyonix.com\nflat.psyonix.com\ncalendar.psyonix.com\ne.email.psyonix.com\ndocs.psyonix.com\nenterpriseregistration.psyonix.com\nrocketleague.psyonix.com\nsteam.psyonix.com\nview.email.psyonix.com\nwww.psyonix.com\nbucket.psyonix.com\ncdn.psyonix.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:10:27.850100"
+}

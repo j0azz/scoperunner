@@ -1,0 +1,16 @@
+account.acx.com
+audible-acx-feature.acx.com
+blog.acx.com
+cdn.acx.com
+celyx.acx.com
+help.acx.com
+origin-celyx.acx.com
+origin-www.acx.com
+ramp-api-alpha.integ.acx.com
+ramp-api-gamma.acx.com
+ramp-api.acx.com
+ramp-api.integ.acx.com
+rampapi.acx.com
+tp.7e1aa8deb-frontier.acx.com
+ww.acx.com
+www.acx.com

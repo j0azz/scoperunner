@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "acx.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.acx.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-d2755989eb58fcdf.txt",
+  "started_at": "2026-12-22T00:52:59.151756",
+  "exit_code": 0,
+  "stdout": "origin-celyx.acx.com\nrampapi.acx.com\naudible-acx-feature.acx.com\ncelyx.acx.com\norigin-www.acx.com\nramp-api-gamma.acx.com\nwww.acx.com\naccount.acx.com\nramp-api-alpha.integ.acx.com\nramp-api.integ.acx.com\ncdn.acx.com\nww.acx.com\nblog.acx.com\nhelp.acx.com\nramp-api.acx.com\ntp.7e1aa8deb-frontier.acx.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T00:53:31.404396"
+}

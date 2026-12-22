@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "gop3.nl",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.gop3.nl"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-6bfd9aef9f621f71.txt",
+  "started_at": "2026-12-22T00:54:27.852220",
+  "exit_code": 0,
+  "stdout": "ping-live.gop3.nl\nsydney-test-lb.test.gop3.nl\nsf9-live.gop3.nl\nwww.gop3.nl\nsf4-live.gop3.nl\nsf11-live.gop3.nl\ndashboard.gop3.nl\ntest.gop3.nl\nauth-live.gop3.nl\nsf1-live.gop3.nl\nsf10-live.gop3.nl\nsf6-live.gop3.nl\nkibana.gop3.nl\ncdn-files-v2-live.gop3.nl\ndev.gop3.nl\nsocial2-live.gop3.nl\nsf14-live.gop3.nl\nadmin-live.gop3.nl\nsfsapi.gop3.nl\namq2-admin.gop3.nl\nsf3-live.gop3.nl\npayment.gop3.nl\nsf5-live.gop3.nl\namq-group-producer.gop3.nl\nsf13-live.gop3.nl\nsf12-live.gop3.nl\ngraph-live.gop3.nl\nplinga-live.gop3.nl\napi-live.gop3.nl\napi.gop3.nl\namq3-admin.gop3.nl\namq1-admin.gop3.nl\nping.gop3.nl\ninternal.gop3.nl\nweb-live.gop3.nl\nsf2-live.gop3.nl\namq4-admin.gop3.nl\nsocial-live.gop3.nl\nsf7-live.gop3.nl\nfluentd.gop3.nl\ncdn-live.gop3.nl\naccept.gop3.nl\ncdn-files-live.gop3.nl\ngrafana.gop3.nl\namq-group-consumer.gop3.nl\nsf8-live.gop3.nl\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T00:55:00.322208"
+}

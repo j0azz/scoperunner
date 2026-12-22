@@ -1,0 +1,8 @@
+guidebook.dev.remitly.com
+jpm-oauth.dev.remitly.com
+jpm-signing.dev.remitly.com
+jpm.dev.remitly.com
+login.dev.remitly.com
+client-tls.dev.remitly.com
+echo-cloudfront.dev.remitly.com
+fastlane.dev.remitly.com

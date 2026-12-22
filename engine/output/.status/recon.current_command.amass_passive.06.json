@@ -1,0 +1,1 @@
+{"procedure": "amass_passive", "status": "running", "targets": ["*.vercel.com"], "command": ["amass", "enum", "-passive", "-d", "vercel.com"], "started_at": "2026-12-22T01:31:28.992545", "timestamp": "2026-12-22T01:31:28.992545"}

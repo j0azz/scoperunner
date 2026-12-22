@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "mercadopago.com.br",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.mercadopago.com.br"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-6d8bae4468fb1ec9.txt",
+  "started_at": "2026-12-22T00:57:12.424185",
+  "exit_code": 0,
+  "stdout": "shipping.mercadopago.com.br\nchattest.mercadopago.com.br\ngamma.mercadopago.com.br\ncertificacao.mercadopago.com.br\nlabs.mercadopago.com.br\nmessages-hub-realestates.mercadopago.com.br\ninvite.mercadopago.com.br\nregistration.mercadopago.com.br\nstaging-cxwidget.mercadopago.com.br\nmelichat-beta.mercadopago.com.br\nstage.mercadopago.com.br\nconteudo.mercadopago.com.br\nmultidc.mercadopago.com.br\nliberdadefinanceira.mercadopago.com.br\nshipping-test.mercadopago.com.br\ndevelopers.mercadopago.com.br\nwww.empreendedores.mercadopago.com.br\nconvide-e-ganhe.mercadopago.com.br\nmelichat-dev.mercadopago.com.br\ndocs08.mercadopago.com.br\nomp.e.mercadopago.com.br\nsdkmetrics.mercadopago.com.br\nmelidata.mercadopago.com.br\nmatt.mercadopago.com.br\npromo.mercadopago.com.br\nwww.promo.mercadopago.com.br\n02111597.mercadopago.com.br\nauth.mercadopago.com.br\nempreendedores.mercadopago.com.br\nempresas.mercadopago.com.br\nludospro.mercadopago.com.br\ndocs04.mercadopago.com.br\ndev-cxwidget.mercadopago.com.br\nbio.mercadopago.com.br\nliveness.mercadopago.com.br\ndocs01.mercadopago.com.br\nconexao.mercadopago.com.br\nwww.mercadopago.com.br\napplications.mercadopago.com.br\nlink.mercadopago.com.br\nparceiros.mercadopago.com.br\ncx-contact-button.mercadopago.com.br\nstaging.mercadopago.com.br\nmeubolso.mercadopago.com.br\nmpos-beta.mercadopago.com.br\ncontato-test.mercadopago.com.br\n2fa-identity-validation.mercadopago.com.br\nclick.mercadopago.com.br\ndocs09.mercadopago.com.br\nanalytics.mercadopago.com.br\nsandbox.mercadopago.com.br\nstape.mercadopago.com.br\ncx-hub.mercadopago.com.br\nomega-bio.mercadopago.com.br\nmail.promo.mercadopago.com.br\ntest.capturador.mercadopago.com.br\ncx-contact-button-dev.mercadopago.com.br\nurl9739.mercadopago.com.br\nmelichat-stage.mercadopago.com.br\npartners.mercadopago.com.br\nmsa.mercadopago.com.br\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T00:57:44.292443"
+}

@@ -1,0 +1,66 @@
+{
+  "results": [
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "alpha.kc.epik.com"
+        },
+        "page": {
+          "url": "alpha.kc.epik.com/cgi-sys/defaultwebpage.cgi"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "alpha.kc.epik.com",
+        "apexDomain": "epik.com",
+        "time": "2026-12-14T05:23:11.353Z",
+        "uuid": "01a27301-0296-7239-93fc-faecd6f16cbc",
+        "url": "https://alpha.kc.epik.com/"
+      },
+      "stats": {
+        "uniqIPs": 2,
+        "uniqCountries": 1,
+        "dataLength": 40624,
+        "encodedDataLength": 27370,
+        "requests": 9
+      },
+      "page": {
+        "country": "US",
+        "server": "LiteSpeed",
+        "redirected": "same-domain",
+        "ip": "66.223.49.20",
+        "apexDomainAgeDays": 5010,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Default Web Site Page",
+        "url": "https://alpha.kc.epik.com/cgi-sys/defaultwebpage.cgi",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 48,
+        "ptr": "alpha.kc.dedicatedserverwebhosting.com",
+        "domainAgeDays": 1747,
+        "tlsValidFrom": "2026-10-26T20:09:10.000Z",
+        "domain": "alpha.kc.epik.com",
+        "apexDomain": "epik.com",
+        "asnname": "EPIK-LLC - Epik LLC, US",
+        "asn": "AS394456",
+        "tlsIssuer": "YR1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a27301-0296-7239-93fc-faecd6f16cbc",
+      "_score": null,
+      "sort": [
+        1797225791353,
+        "01a27301-0296-7239-93fc-faecd6f16cbc"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a27301-0296-7239-93fc-faecd6f16cbc/",
+      "screenshot": "https://urlscan.io/screenshots/01a27301-0296-7239-93fc-faecd6f16cbc.png"
+    }
+  ],
+  "total": 1,
+  "took": 11,
+  "has_more": false,
+  "search_date_limit_days": 30
+}

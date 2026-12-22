@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "kvstitle.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.kvstitle.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-bb33ccaa1ef010ea.txt",
+  "started_at": "2026-12-22T01:00:10.882933",
+  "exit_code": 0,
+  "stdout": "www.kvstitle.com\nremote.kvstitle.com\nsslvpn.kvstitle.com\nproxy.kvstitle.com\ncloud.kvstitle.com\nrds.kvstitle.com\nwww.cloud.kvstitle.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:01:11.788183"
+}

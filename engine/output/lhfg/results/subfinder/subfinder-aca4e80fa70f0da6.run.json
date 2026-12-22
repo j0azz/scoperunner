@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "simpletax.ca",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.simpletax.ca"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-aca4e80fa70f0da6.txt",
+  "started_at": "2026-12-22T01:08:53.787379",
+  "exit_code": 0,
+  "stdout": "app-staging.simpletax.ca\nhelp.simpletax.ca\nwww-staging.simpletax.ca\nspgo.simpletax.ca\nwww.simpletax.ca\naide.simpletax.ca\napp.simpletax.ca\nhelp-staging.simpletax.ca\nstaging.simpletax.ca\naid-staging.simpletax.ca\naide-staging.simpletax.ca\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:09:25.236869"
+}

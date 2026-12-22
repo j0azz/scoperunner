@@ -1,0 +1,16 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "prod.dradis.netflix.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "running",
+  "tool": "subfinder",
+  "targets": [
+    "*.prod.dradis.netflix.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261221/vulnassess/results/subfinder/subfinder-ff2cfb41dac345a4.txt",
+  "started_at": "2026-12-22T00:50:27.531836"
+}

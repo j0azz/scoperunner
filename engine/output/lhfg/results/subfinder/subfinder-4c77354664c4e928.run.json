@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "playwsop.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.playwsop.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-4c77354664c4e928.txt",
+  "started_at": "2026-12-22T00:54:05.557746",
+  "exit_code": 0,
+  "stdout": "swag-shop.playwsop.com\nstage38.playwsop.com\nstage12.playwsop.com\nstage52.playwsop.com\nstage22.playwsop.com\nstage24.playwsop.com\nstage35.playwsop.com\nstage10.playwsop.com\npreprod.playwsop.com\nstage7.playwsop.com\nstage11.playwsop.com\nfb-og-v2-prod.playwsop.com\nstage48.playwsop.com\nstage40.playwsop.com\nstage28.playwsop.com\nstage42.playwsop.com\nwsop-stage-internal.playwsop.com\npoker.playwsop.com\npowerholders.playwsop.com\nstage34.playwsop.com\nstage37.playwsop.com\nstage53.playwsop.com\ntracking.playwsop.com\nwww.playwsop.com\nstage6.playwsop.com\nstage14.playwsop.com\nstage15.playwsop.com\nstage8.playwsop.com\nstage1.playwsop.com\nstage43.playwsop.com\nstage13.playwsop.com\npay.playwsop.com\nstage5.playwsop.com\nstage54.playwsop.com\nstage55.playwsop.com\nstage27.playwsop.com\nstage36.playwsop.com\nstage16.playwsop.com\nstage30.playwsop.com\nstage17.playwsop.com\nstage20.playwsop.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T00:55:07.308157"
+}

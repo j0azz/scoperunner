@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "8x8.uk",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.8x8.uk"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-ef93805194541703.txt",
+  "started_at": "2026-12-22T01:04:46.309039",
+  "exit_code": 0,
+  "stdout": "chatapps.8x8.uk\nsms.8x8.uk\nverify.8x8.uk\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:05:17.681211"
+}

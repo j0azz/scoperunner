@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "houseoffun.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.houseoffun.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-e72112a5e1f77791.txt",
+  "started_at": "2026-12-22T00:54:02.336421",
+  "exit_code": 0,
+  "stdout": "tech-ca1.houseoffun.com\nvipplus.houseoffun.com\nwww.houseoffun.com\nwww.vipplus.houseoffun.com\nbong.houseoffun.com\nbong-ca1.houseoffun.com\nbackoffice.houseoffun.com\nbackoffice-ca1.houseoffun.com\ntech.houseoffun.com\nhof-akm.houseoffun.com\napi-dev.houseoffun.com\nvipplus-akm.houseoffun.com\ntech-va2.houseoffun.com\ntech-preprod.houseoffun.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T00:54:37.226059"
+}

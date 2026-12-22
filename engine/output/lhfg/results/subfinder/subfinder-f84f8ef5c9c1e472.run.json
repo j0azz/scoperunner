@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "meeshosupply.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.meeshosupply.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-f84f8ef5c9c1e472.txt",
+  "started_at": "2026-12-22T00:51:39.043063",
+  "exit_code": 0,
+  "stdout": "wildcard.meeshosupply.com\nwww.static.meeshosupply.com\nwww.secureserver.net.meeshosupply.com\nwww.wildcard.meeshosupply.com\n227e.meeshosupply.com\ndmarc.smtp.secureserver.net.meeshosupply.com\nmailstore1.secureserver.net.meeshosupply.com\n227.meeshosupply.com\nauth.meeshosupply.com\nfarmiso.meeshosupply.com\nai-support-service.meeshosupply.com\nwww.dmarc.mailstore1.secureserver.net.meeshosupply.com\nwww.smtp.secureserver.net.meeshosupply.com\ndmarc.mailstore1.secureserver.net.meeshosupply.com\n_mta-sts.mailstore1.secureserver.net.meeshosupply.com\nsupplier.meeshosupply.com\nstatic.meeshosupply.com\nwww.mailstore1.secureserver.net.meeshosupply.com\nwww.meeshosupply.com\nwww.farmiso.meeshosupply.com\nadmin-v2.stg.meeshosupply.com\nwww.admin-internal.meeshosupply.com\nwww.dmarc.smtp.secureserver.net.meeshosupply.com\nsecureserver.net.meeshosupply.com\nadmin.meeshosupply.com\nwww.supplier.meeshosupply.com\nsmtp.secureserver.net.meeshosupply.com\nwww.net.meeshosupply.com\n_dmarc.smtp.secureserver.net.meeshosupply.com\n_mta-sts.smtp.secureserver.net.meeshosupply.com\n_dmarc.mailstore1.secureserver.net.meeshosupply.com\nwww.farmiso-gcp.meeshosupply.com\nadmin-internal.meeshosupply.com\nadmin-v2.meeshosupply.com\nfarmiso-gcp.meeshosupply.com\nadmin3.meeshosupply.com\nnet.meeshosupply.com\nwww.admin.meeshosupply.com\nmta-sts.mailstore1.secureserver.net.meeshosupply.com\nadmin-internal1.meeshosupply.com\nwww.mta-sts.mailstore1.secureserver.net.meeshosupply.com\nmta-sts.smtp.secureserver.net.meeshosupply.com\nwww.mta-sts.smtp.secureserver.net.meeshosupply.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T00:52:40.606830"
+}

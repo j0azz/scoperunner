@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "magiceden.workers.dev",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.magiceden.workers.dev"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-b96009f80240c02d.txt",
+  "started_at": "2026-12-22T01:08:25.645138",
+  "exit_code": 0,
+  "stdout": "datadome-antibot-worker.magiceden.workers.dev\nkit-anti-bot-test.magiceden.workers.dev\nme-antibot-worker-prod.magiceden.workers.dev\nnotary-dev.magiceden.workers.dev\nnotary-prod.magiceden.workers.dev\nplaywright-report-proxy.magiceden.workers.dev\ntlsproxy.magiceden.workers.dev\nsolmap-render.magiceden.workers.dev\nlettuce.magiceden.workers.dev\nrenderer-staging.magiceden.workers.dev\nrpc-router.magiceden.workers.dev\nerc721m-cosign-server.magiceden.workers.dev\nniko-rpc-router.magiceden.workers.dev\nord-mirror-canary.magiceden.workers.dev\nsecretary.magiceden.workers.dev\nworker-icy-river-5015.magiceden.workers.dev\nbitmap-img.magiceden.workers.dev\nnextjs-static-s3.magiceden.workers.dev\nplaywright-report.magiceden.workers.dev\nrenderer.magiceden.workers.dev\nsanur-dd.magiceden.workers.dev\nlong-cherry-9462.magiceden.workers.dev\nme-antibot-worker-canary.magiceden.workers.dev\nord-mirror.magiceden.workers.dev\nf5-antibot-worker.magiceden.workers.dev\nmagicsite.magiceden.workers.dev\nnotary.magiceden.workers.dev\nssr-test.magiceden.workers.dev\nlwqtest.magiceden.workers.dev\nsecretary-demo.magiceden.workers.dev\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:09:29.513283"
+}

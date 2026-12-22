@@ -1,0 +1,15 @@
+grandstream.in2tel.ie
+internal.in2tel.ie
+mail.in2tel.ie
+myportal.in2tel.ie
+portal-dev.in2tel.ie
+portal.in2tel.ie
+sonus1.in2tel.ie
+web1.in2tel.ie
+web2-external.in2tel.ie
+web3-bt.in2tel.ie
+wordpress.in2tel.ie
+www.admin.in2tel.ie
+www.dialer.in2tel.ie
+www.in2tel.ie
+www.webservices.in2tel.ie

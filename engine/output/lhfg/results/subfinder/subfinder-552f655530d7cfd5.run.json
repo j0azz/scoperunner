@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "sixidmobile.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.sixidmobile.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-552f655530d7cfd5.txt",
+  "started_at": "2026-12-22T01:01:58.031690",
+  "exit_code": 0,
+  "stdout": "dev.sixidmobile.com\niapp.sixidmobile.com\nqa.sixidmobile.com\nwww.sixidmobile.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:02:40.227291"
+}

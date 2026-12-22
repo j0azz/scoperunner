@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "deribit.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.deribit.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-8d1f2b6617512819.txt",
+  "started_at": "2026-12-22T01:08:35.726392",
+  "exit_code": 0,
+  "stdout": "prime-api.deribit.com\nbacchus-asia.deribit.com\nbacchus.asia.deribit.com\ntestcdn.deribit.com\ntestlinear.deribit.com\ncf.deribit.com\nblog.deribit.com\nvc.deribit.com\ntest.metrics.deribit.com\npubsub.chat.deribit.com\nwww.mob-vpn.deribit.com\ntest-proxy.deribit.com\nstatus.deribit.com\ntest.pb.deribit.com\nwww.deribit.com\nstatic-transfer.deribit.com\ngateway2.deribit.com\nr2d2.deribit.com\nsygna-test.deribit.com\nprime.deribit.com\npuppet.deribit.com\nstreams.deribit.com\nkb.deribit.com\nplutus.deribit.com\nelk.deribit.com\nattr2.deribit.com\nhermes.deribit.com\npbbeta.deribit.com\nscim.deribit.com\ntest.deribit.com\npblegacy.deribit.com\nattr3.deribit.com\npb.deribit.com\nlegacy.deribit.com\nv3test.deribit.com\nmobile-charts.deribit.com\nsupport.deribit.com\nechop.deribit.com\nsys.deribit.com\ndata.deribit.com\napi.test.deribit.com\nassets.test.deribit.com\ncareers.deribit.com\ngateway.deribit.com\nhis.deribit.com\nhistory.deribit.com\nlb.deribit.com\ndata.test.deribit.com\nbacchus.deribit.com\nassets-test-new.deribit.com\nmail.deribit.com\ntest.pro.deribit.com\nwww.insights.deribit.com\nk8s.deribit.com\ntrust.deribit.com\nlegacy.test.deribit.com\npro.deribit.com\nconference.chat.deribit.com\nim.deribit.com\nwww.vpn.deribit.com\nld4test.deribit.com\nproxy.chat.deribit.com\ntools.deribit.com\napi.pb.deribit.com\napt.deribit.com\nlb01.deribit.com\nosiris.deribit.com\nchat.deribit.com\nnew.deribit.com\npor.deribit.com\nmob-vpn.deribit.com\nmercury.deribit.com\npositionbuilder.deribit.com\npubsub.chattest.deribit.com\nmp-api.deribit.com\nzero.deribit.com\nchattest.deribit.com\ninsights.deribit.com\nalt.deribit.com\nassets-test.deribit.com\npb.test.deribit.com\nupload.chattest.deribit.com\ndremio.deribit.com\ntestapp.deribit.com\nveriscope.deribit.com\nstatic.deribit.com\ncentreon.deribit.com\nconference.chattest.deribit.com\noffice.deribit.com\ntest.tools.deribit.com\nold.deribit.com\ndocs.deribit.com\nvpn.deribit.com\nattr1.deribit.com\nsygna-test-backend.deribit.com\nstatics.deribit.com\ndlab.deribit.com\ngitlab.deribit.com\nproxy.chattest.deribit.com\nsentillia.deribit.com\npb-test.deribit.com\ntransfer.deribit.com\nassets.deribit.com\nupload.chat.deribit.com\nv3test-aws.deribit.com\nhub.deribit.com\nzh4-test.deribit.com\nasia.deribit.com\nrandomstring.deribit.com\nwordpress.deribit.com\nlanding-page-backend.deribit.com\nmetrics.deribit.com\nnewsfeed.deribit.com\nanalyze.deribit.com\nassets-asia.deribit.com\ngrafana.deribit.com\nmdm.deribit.com\nvmware.deribit.com\nstreams-cf.deribit.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:09:36.492055"
+}

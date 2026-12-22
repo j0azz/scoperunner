@@ -1,0 +1,295 @@
+{
+  "results": [
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "epik.com"
+        },
+        "page": {
+          "url": "epik.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "epik.com",
+        "apexDomain": "epik.com",
+        "time": "2026-12-22T00:55:01.696Z",
+        "uuid": "01a29b3e-871d-748d-ad6b-0b627b1628e7",
+        "url": "http://epik.com/",
+        "tags": [
+          "tranco_l76g4"
+        ]
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 84894,
+        "encodedDataLength": 31980,
+        "requests": 7
+      },
+      "page": {
+        "server": "cloudflare",
+        "redirected": "https-only",
+        "ip": "104.18.3.159",
+        "apexDomainAgeDays": 5018,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Attention Required! | Cloudflare",
+        "url": "https://epik.com/",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 59,
+        "domainAgeDays": 5018,
+        "tlsValidFrom": "2026-10-24T00:30:53.000Z",
+        "domain": "epik.com",
+        "umbrellaRank": 440322,
+        "apexDomain": "epik.com",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "403"
+      },
+      "labels": [],
+      "_id": "01a29b3e-871d-748d-ad6b-0b627b1628e7",
+      "_score": null,
+      "sort": [
+        1797900901696,
+        "01a29b3e-871d-748d-ad6b-0b627b1628e7"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b3e-871d-748d-ad6b-0b627b1628e7/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b3e-871d-748d-ad6b-0b627b1628e7.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "epik.com"
+        },
+        "page": {
+          "url": "epik.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "epik.com",
+        "apexDomain": "epik.com",
+        "time": "2026-12-14T10:44:16.523Z",
+        "uuid": "01a27427-0d2a-72e8-96c5-87187ca68e34",
+        "url": "https://epik.com/"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 82535,
+        "encodedDataLength": 30986,
+        "requests": 7
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "104.18.2.159",
+        "apexDomainAgeDays": 5011,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Attention Required! | Cloudflare",
+        "url": "https://epik.com/",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 51,
+        "domainAgeDays": 5011,
+        "tlsValidFrom": "2026-10-24T00:30:53.000Z",
+        "domain": "epik.com",
+        "umbrellaRank": 518509,
+        "apexDomain": "epik.com",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "403"
+      },
+      "labels": [],
+      "_id": "01a27427-0d2a-72e8-96c5-87187ca68e34",
+      "_score": null,
+      "sort": [
+        1797245056523,
+        "01a27427-0d2a-72e8-96c5-87187ca68e34"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a27427-0d2a-72e8-96c5-87187ca68e34/",
+      "screenshot": "https://urlscan.io/screenshots/01a27427-0d2a-72e8-96c5-87187ca68e34.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "redir2.epik.com"
+        },
+        "page": {
+          "url": "epik.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "redir2.epik.com",
+        "apexDomain": "epik.com",
+        "time": "2026-12-14T05:29:40.256Z",
+        "uuid": "01a27307-13e6-75eb-8245-cada9bca4ac3",
+        "url": "https://redir2.epik.com/"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 2,
+        "dataLength": 84482,
+        "encodedDataLength": 31804,
+        "requests": 7
+      },
+      "page": {
+        "server": "cloudflare",
+        "redirected": "sub-domain",
+        "ip": "104.18.3.159",
+        "apexDomainAgeDays": 5010,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Attention Required! | Cloudflare",
+        "url": "https://epik.com/",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 51,
+        "domainAgeDays": 5010,
+        "tlsValidFrom": "2026-10-24T00:30:53.000Z",
+        "domain": "epik.com",
+        "umbrellaRank": 697144,
+        "apexDomain": "epik.com",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "403"
+      },
+      "labels": [],
+      "_id": "01a27307-13e6-75eb-8245-cada9bca4ac3",
+      "_score": null,
+      "sort": [
+        1797226180256,
+        "01a27307-13e6-75eb-8245-cada9bca4ac3"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a27307-13e6-75eb-8245-cada9bca4ac3/",
+      "screenshot": "https://urlscan.io/screenshots/01a27307-13e6-75eb-8245-cada9bca4ac3.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "lifecyclesfamilysupport.com"
+        },
+        "page": {
+          "url": "epik.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "automatic",
+        "domain": "lifecyclesfamilysupport.com",
+        "apexDomain": "lifecyclesfamilysupport.com",
+        "time": "2026-12-13T20:50:58.083Z",
+        "source": "certstream-suspicious",
+        "uuid": "01a2712c-24f0-767c-a756-a1a435cf03a4",
+        "url": "https://lifecyclesfamilysupport.com/"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 2,
+        "dataLength": 81585,
+        "encodedDataLength": 30332,
+        "requests": 7
+      },
+      "page": {
+        "server": "cloudflare",
+        "redirected": "off-domain",
+        "ip": "104.18.3.159",
+        "apexDomainAgeDays": 5010,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Attention Required! | Cloudflare",
+        "url": "https://epik.com/",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 50,
+        "domainAgeDays": 5010,
+        "tlsValidFrom": "2026-10-24T00:30:53.000Z",
+        "domain": "epik.com",
+        "umbrellaRank": 697144,
+        "apexDomain": "epik.com",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "403"
+      },
+      "labels": [],
+      "_id": "01a2712c-24f0-767c-a756-a1a435cf03a4",
+      "_score": null,
+      "sort": [
+        1797195058083,
+        "01a2712c-24f0-767c-a756-a1a435cf03a4"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2712c-24f0-767c-a756-a1a435cf03a4/",
+      "screenshot": "https://urlscan.io/screenshots/01a2712c-24f0-767c-a756-a1a435cf03a4.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "epik.com"
+        },
+        "page": {
+          "url": "epik.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "epik.com",
+        "apexDomain": "epik.com",
+        "time": "2026-12-11T16:56:19.749Z",
+        "uuid": "01a26608-ad15-735d-85e7-bdbdd0bcec2c",
+        "url": "http://epik.com/"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 84247,
+        "encodedDataLength": 31969,
+        "requests": 7
+      },
+      "page": {
+        "server": "cloudflare",
+        "redirected": "https-only",
+        "ip": "104.18.3.159",
+        "apexDomainAgeDays": 5008,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Attention Required! | Cloudflare",
+        "url": "https://epik.com/",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 48,
+        "domainAgeDays": 5008,
+        "tlsValidFrom": "2026-10-24T00:30:53.000Z",
+        "domain": "epik.com",
+        "umbrellaRank": 697144,
+        "apexDomain": "epik.com",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "403"
+      },
+      "labels": [],
+      "_id": "01a26608-ad15-735d-85e7-bdbdd0bcec2c",
+      "_score": null,
+      "sort": [
+        1797008179749,
+        "01a26608-ad15-735d-85e7-bdbdd0bcec2c"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a26608-ad15-735d-85e7-bdbdd0bcec2c/",
+      "screenshot": "https://urlscan.io/screenshots/01a26608-ad15-735d-85e7-bdbdd0bcec2c.png"
+    }
+  ],
+  "total": 5,
+  "took": 91,
+  "has_more": false,
+  "search_date_limit_days": 30
+}

@@ -1,0 +1,12 @@
+conference.chattest.deribit.com
+proxy.chattest.deribit.com
+proxy7.chattest.deribit.com
+pubsub.chattest.deribit.com
+pubsub7.chattest.deribit.com
+upload.chattest.deribit.com
+uploada.chattest.deribit.com
+www.chattest.deribit.com
+www.conference.chattest.deribit.com
+www.proxy.chattest.deribit.com
+www.pubsub.chattest.deribit.com
+www.upload.chattest.deribit.com

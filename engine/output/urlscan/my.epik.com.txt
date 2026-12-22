@@ -1,0 +1,63 @@
+{
+  "results": [
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "my.epik.com"
+        },
+        "page": {
+          "url": "my.epik.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "my.epik.com",
+        "apexDomain": "epik.com",
+        "time": "2026-12-15T06:41:58.294Z",
+        "uuid": "01a2786f-a45a-7698-aae7-eed905bfeebb",
+        "url": "https://my.epik.com/"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 43201,
+        "encodedDataLength": 18499,
+        "requests": 4
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "104.18.2.159",
+        "apexDomainAgeDays": 5011,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Welcome to nginx!",
+        "url": "https://my.epik.com/",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 52,
+        "domainAgeDays": 2734,
+        "tlsValidFrom": "2026-10-24T00:30:53.000Z",
+        "domain": "my.epik.com",
+        "apexDomain": "epik.com",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2786f-a45a-7698-aae7-eed905bfeebb",
+      "_score": null,
+      "sort": [
+        1797316918294,
+        "01a2786f-a45a-7698-aae7-eed905bfeebb"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2786f-a45a-7698-aae7-eed905bfeebb/",
+      "screenshot": "https://urlscan.io/screenshots/01a2786f-a45a-7698-aae7-eed905bfeebb.png"
+    }
+  ],
+  "total": 1,
+  "took": 27,
+  "has_more": false,
+  "search_date_limit_days": 30
+}

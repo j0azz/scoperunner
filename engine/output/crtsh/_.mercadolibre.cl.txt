@@ -1,0 +1,14 @@
+a.mercadolibre.cl
+articulo.mercadolibre.cl
+assets.mercadolibre.cl
+learninghub.mercadolibre.cl
+listado.mercadolibre.cl
+mercadolibre.cl
+perfil.mercadolibre.cl
+prodeng-internal.mercadolibre.cl
+prodeng-playground-internal.mercadolibre.cl
+realtime-dev.mercadolibre.cl
+realtime-prod.mercadolibre.cl
+realtime-test.mercadolibre.cl
+realtime.mercadolibre.cl
+test-vendedores.mercadolibre.cl

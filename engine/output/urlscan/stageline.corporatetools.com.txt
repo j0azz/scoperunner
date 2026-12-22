@@ -1,0 +1,64 @@
+{
+  "results": [
+    {
+      "canonical": {
+        "task": {
+          "url": "stageline.corporatetools.com"
+        },
+        "page": {
+          "url": "stageline.corporatetools.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "stageline.corporatetools.com",
+        "apexDomain": "corporatetools.com",
+        "time": "2026-12-16T12:44:58.724Z",
+        "uuid": "01a27ee1-ceff-71aa-986b-efefc791210d",
+        "url": "http://stageline.corporatetools.com/"
+      },
+      "stats": {
+        "uniqIPs": 8,
+        "uniqCountries": 2,
+        "dataLength": 3945402,
+        "encodedDataLength": 1313714,
+        "requests": 15
+      },
+      "page": {
+        "country": "US",
+        "server": "nginx",
+        "redirected": "https-only",
+        "ip": "3.132.99.109",
+        "apexDomainAgeDays": 4087,
+        "mimeType": "text/html",
+        "title": "Stageline",
+        "url": "https://stageline.corporatetools.com/",
+        "tlsValidDays": 394,
+        "tlsAgeDays": 308,
+        "ptr": "ec2-3-132-99-109.us-east-2.compute.amazonaws.com",
+        "domainAgeDays": 560,
+        "tlsValidFrom": "2026-02-11T00:00:00.000Z",
+        "domain": "stageline.corporatetools.com",
+        "apexDomain": "corporatetools.com",
+        "asnname": "AMAZON-02 - Amazon.com, Inc., US",
+        "asn": "AS16509",
+        "tlsIssuer": "Amazon RSA 2048 M04",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a27ee1-ceff-71aa-986b-efefc791210d",
+      "_score": null,
+      "sort": [
+        1797425098724,
+        "01a27ee1-ceff-71aa-986b-efefc791210d"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a27ee1-ceff-71aa-986b-efefc791210d/",
+      "screenshot": "https://urlscan.io/screenshots/01a27ee1-ceff-71aa-986b-efefc791210d.png"
+    }
+  ],
+  "total": 1,
+  "took": 1355,
+  "has_more": false,
+  "search_date_limit_days": 30
+}

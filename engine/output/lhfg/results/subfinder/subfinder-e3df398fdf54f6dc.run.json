@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "dropmix.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.dropmix.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-e3df398fdf54f6dc.txt",
+  "started_at": "2026-12-22T01:09:48.949611",
+  "exit_code": 0,
+  "stdout": "share.dropmix.com\nwww.dropmix.com\nhasbro.dropmix.com\nshare-tmp.dropmix.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:10:19.712804"
+}

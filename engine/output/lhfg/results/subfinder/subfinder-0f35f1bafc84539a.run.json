@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "floqast.app",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.floqast.app"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-0f35f1bafc84539a.txt",
+  "started_at": "2026-12-22T01:02:12.966778",
+  "exit_code": 0,
+  "stdout": "notification-integrations.system.au.floqast.app\ndeveloper.floqast.app\nsystem.global-auth.floqast.app\nnotification-integrations.system.eu.floqast.app\npx-esp.floqast.app\npx-sdk.floqast.app\nblackline-downloads.automation.floqast.app\nblackline-downloads.eu.floqast.app\nblackline-downloads.floqast.app\nevents-mgmt-internal.system.au.floqast.app\nhackme.floqast.app\nsystem.floqast.app\naudit-log-v2.system.eu.floqast.app\nautomation-eu.floqast.app\nblackline-downloads.au.floqast.app\nhackme-global-auth.floqast.app\nsystem.automation.floqast.app\nsystem.eu.floqast.app\nsystem.hackme-global-auth.floqast.app\nsystem.hackme.floqast.app\naudit-log-v2.system.au.floqast.app\naudit-log-v2.system.floqast.app\nautomation.floqast.app\ndependencies.system.floqast.app\napi-eu.floqast.app\nenv-config.floqast.app\ngateway.eu.floqast.app\nservices.floqast.app\nauth.automation.floqast.app\nblackline-downloads.automation-eu.floqast.app\nevents-mgmt-internal.system.eu.floqast.app\nglobal-auth.floqast.app\nsystem.au.floqast.app\nsystem.automation-eu.floqast.app\nnotification-integrations.system.floqast.app\nresource-maps.floqast.app\nau.floqast.app\neu.floqast.app\nevents-mgmt-internal.system.floqast.app\nauth.floqast.app\ntlc.system.floqast.app\nservices.au.floqast.app\nstatic.eu.floqast.app\nstatic.floqast.app\naudit-log-v2.system.hackme.floqast.app\nus.floqast.app\nwww.floqast.app\ngateway.us.floqast.app\nstatic.au.floqast.app\nauth.hackme.floqast.app\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:02:44.405360"
+}

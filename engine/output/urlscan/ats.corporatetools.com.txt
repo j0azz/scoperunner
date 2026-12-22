@@ -1,0 +1,64 @@
+{
+  "results": [
+    {
+      "canonical": {
+        "task": {
+          "url": "ats.corporatetools.com"
+        },
+        "page": {
+          "url": "ats.corporatetools.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "ats.corporatetools.com",
+        "apexDomain": "corporatetools.com",
+        "time": "2026-12-16T16:19:27.194Z",
+        "uuid": "01a27fa6-b26c-7155-a7b7-484e9cb29f2e",
+        "url": "http://ats.corporatetools.com/"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 2152,
+        "encodedDataLength": 3585,
+        "requests": 4
+      },
+      "page": {
+        "country": "US",
+        "server": "AmazonS3",
+        "redirected": "https-only",
+        "ip": "18.66.112.8",
+        "apexDomainAgeDays": 4087,
+        "mimeType": "text/html",
+        "title": "Corptools Applicant Tracking System",
+        "url": "https://ats.corporatetools.com/",
+        "tlsValidDays": 198,
+        "tlsAgeDays": 36,
+        "ptr": "server-18-66-112-8.fra56.r.cloudfront.net",
+        "domainAgeDays": 188,
+        "tlsValidFrom": "2026-11-10T12:25:25.000Z",
+        "domain": "ats.corporatetools.com",
+        "apexDomain": "corporatetools.com",
+        "asnname": "AMAZON-02 - Amazon.com, Inc., US",
+        "asn": "AS16509",
+        "tlsIssuer": "Amazon RSA 2048 S20",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a27fa6-b26c-7155-a7b7-484e9cb29f2e",
+      "_score": null,
+      "sort": [
+        1797437967194,
+        "01a27fa6-b26c-7155-a7b7-484e9cb29f2e"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a27fa6-b26c-7155-a7b7-484e9cb29f2e/",
+      "screenshot": "https://urlscan.io/screenshots/01a27fa6-b26c-7155-a7b7-484e9cb29f2e.png"
+    }
+  ],
+  "total": 1,
+  "took": 45,
+  "has_more": false,
+  "search_date_limit_days": 30
+}

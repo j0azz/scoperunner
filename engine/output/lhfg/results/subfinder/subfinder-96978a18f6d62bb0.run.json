@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "mercadolibre.com.mx",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.mercadolibre.com.mx"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-96978a18f6d62bb0.txt",
+  "started_at": "2026-12-22T00:56:44.621026",
+  "exit_code": 0,
+  "stdout": "celulares.mercadolibre.com.mx\ncomputacion.mercadolibre.com.mx\ndeportes.mercadolibre.com.mx\nropa.mercadolibre.com.mx\ninmueble.mercadolibre.com.mx\nlaptops.mercadolibre.com.mx\npmsapp.mercadolibre.com.mx\neshops.mercadolibre.com.mx\nmusica.mercadolibre.com.mx\ninmuebles-home.mercadolibre.com.mx\ndns2.mercadolibre.com.mx\nvehiculos.mercadolibre.com.mx\nrealtime-dev.mercadolibre.com.mx\nmyaccount.mercadolibre.com.mx\nreviews.mercadolibre.com.mx\ndepartamento.mercadolibre.com.mx\nenvios.mercadolibre.com.mx\ndevelopersforum.mercadolibre.com.mx\ncasa.mercadolibre.com.mx\ndevelopers.mercadolibre.com.mx\nautoestereos.mercadolibre.com.mx\nrelojes.mercadolibre.com.mx\nlearninghub.mercadolibre.com.mx\nomp.e.mercadolibre.com.mx\ncoleccionables.mercadolibre.com.mx\njoyas.mercadolibre.com.mx\nmoto.mercadolibre.com.mx\nservicios.mercadolibre.com.mx\nvendedores.mercadolibre.com.mx\nhogar.mercadolibre.com.mx\npmstrk.mercadolibre.com.mx\nhome-theaters.mercadolibre.com.mx\nads.mercadolibre.com.mx\nayuda.mercadolibre.com.mx\ncentrodepartners.mercadolibre.com.mx\nelectronica.mercadolibre.com.mx\nofertas.mercadolibre.com.mx\napps.mercadolibre.com.mx\nrealtime.mercadolibre.com.mx\nauth.mercadolibre.com.mx\nmotos.mercadolibre.com.mx\nrealtime-prod.mercadolibre.com.mx\nbuyingflow.mercadolibre.com.mx\nautos.mercadolibre.com.mx\ndns3.mercadolibre.com.mx\nclick1.mercadolibre.com.mx\narticulo.mercadolibre.com.mx\nservicio.mercadolibre.com.mx\nvideojuegos.mercadolibre.com.mx\ninmuebles.mercadolibre.com.mx\nanalytics.mercadolibre.com.mx\ncontent.mercadolibre.com.mx\nomptrans.e.mercadolibre.com.mx\nsmartad.mercadolibre.com.mx\nnavidad.mercadolibre.com.mx\numlv.mlm.mercadolibre.com.mx\ntematica.mercadolibre.com.mx\nhome.mercadolibre.com.mx\nperfil.mercadolibre.com.mx\ne.mercadolibre.com.mx\nmultidc.mercadolibre.com.mx\nplay.mercadolibre.com.mx\npartners.mercadolibre.com.mx\nshipping-frontend.mercadolibre.com.mx\nvehiculo.mercadolibre.com.mx\nipod.mercadolibre.com.mx\nlibros.mercadolibre.com.mx\ntelefonos.mercadolibre.com.mx\nvender.mercadolibre.com.mx\nllantas-rines.mercadolibre.com.mx\ndns4.mercadolibre.com.mx\nfotografia.mercadolibre.com.mx\nsellercentral.mercadolibre.com.mx\nquestions.mercadolibre.com.mx\nprofesional.mercadolibre.com.mx\nregistration.mercadolibre.com.mx\npublicidad.mercadolibre.com.mx\ncamaras-digitales.mercadolibre.com.mx\npeliculas.mercadolibre.com.mx\nsyi.mercadolibre.com.mx\nelectrodomesticos.mercadolibre.com.mx\nreparacion-mantenimiento.mercadolibre.com.mx\nrealtime-test.mercadolibre.com.mx\nlistado.mercadolibre.com.mx\ncentrodeproveedores.mercadolibre.com.mx\ntendencias.mercadolibre.com.mx\nempresas.mercadolibre.com.mx\nwww.mercadolibre.com.mx\nmatt.mercadolibre.com.mx\nservicios-home.mercadolibre.com.mx\nreproductores-dvd.mercadolibre.com.mx\ntelevisores.mercadolibre.com.mx\nreferral.mercadolibre.com.mx\nbeta.mercadolibre.com.mx\naccountrecovery.mercadolibre.com.mx\nmp3.mercadolibre.com.mx\nnotebooks.mercadolibre.com.mx\nreputacion.mercadolibre.com.mx\ncalzado.mercadolibre.com.mx\nmarketplace.mercadolibre.com.mx\nmercadoclics.mercadolibre.com.mx\nforo.mercadolibre.com.mx\nauto.mercadolibre.com.mx\npmssrv.mercadolibre.com.mx\ndomssl.mercadolibre.com.mx\npa.mercadolibre.com.mx\nfiesta-evento.mercadolibre.com.mx\ninstrumentos.mercadolibre.com.mx\nplaystation-2.mercadolibre.com.mx\nappstore.mercadolibre.com.mx\nproductos.mercadolibre.com.mx\nterreno.mercadolibre.com.mx\nmail.mercadolibre.com.mx\nvehiculos-home.mercadolibre.com.mx\nguia.mercadolibre.com.mx\ntienda.mercadolibre.com.mx\nm.mercadolibre.com.mx\naccesorios-vehiculos.mercadolibre.com.mx\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T00:57:17.991456"
+}

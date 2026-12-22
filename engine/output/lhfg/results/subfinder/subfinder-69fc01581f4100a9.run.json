@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "magiceden.dev",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.magiceden.dev"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-69fc01581f4100a9.txt",
+  "started_at": "2026-12-22T01:08:24.719561",
+  "exit_code": 0,
+  "stdout": "sns-api.magiceden.dev\nipfs-test.magiceden.dev\nnext.cdn.magiceden.dev\napi-mainnet.magiceden.dev\nca.magiceden.dev\nflagrtest.magiceden.dev\nord-mirror-staging.magiceden.dev\nus.magiceden.dev\neng.magiceden.dev\nrenderer-staging.magiceden.dev\nsolana.be.magiceden.dev\nipfs-cdn.magiceden.dev\nipfs-proxy-staging.magiceden.dev\nsolana.magiceden.dev\nwww.magiceden.dev\nord.cdn.magiceden.dev\ncrossplane.magiceden.dev\nord-archiver.cdn.magiceden.dev\nord-mirror.magiceden.dev\nprod-rs4metalxlarge-nyc.magiceden.dev\n0-admin.ar.magiceden.dev\nbitmap-img.magiceden.dev\nicy-river.magiceden.dev\nipfs-proxy.magiceden.dev\nplaywright.magiceden.dev\nimg-cdn.magiceden.dev\nmedia.cdn.magiceden.dev\napi.magiceden.dev\ncdn.magiceden.dev\nprod-rs4metalxlarge-dal.magiceden.dev\nrenderer.magiceden.dev\nsol-devnet1.magiceden.dev\nsolmap-renderer.magiceden.dev\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:08:58.743340"
+}

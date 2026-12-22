@@ -1,0 +1,7 @@
+calendar.cubicmotion.com
+docs.cubicmotion.com
+downloads.cubicmotion.com
+legacy.cubicmotion.com
+staging.cubicmotion.com
+vpn.cubicmotion.com
+www.cubicmotion.com

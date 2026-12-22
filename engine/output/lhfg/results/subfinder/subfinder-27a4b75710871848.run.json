@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "redecor.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.redecor.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-27a4b75710871848.txt",
+  "started_at": "2026-12-22T00:54:13.316339",
+  "exit_code": 0,
+  "stdout": "tr.redecor.com\ntrack.email.redecor.com\nadmin.redecor.com\napi.redecor.com\nencoder.rd.redecor.com\nthumb.cdn.redecor.com\nthumb3.g.redecor.com\nshop-cdn.redecor.com\nrd-s3-redecor-gacha-cdn.redecor.com\nassets-cdn.redecor.com\nshard4.api.redecor.com\ncontributor.redecor.com\nd.g.redecor.com\nd.redecor.com\ndesign-proxy-cdn.redecor.com\nwww.email.redecor.com\ngo.redecor.com\na.redecor.com\nd1.g.redecor.com\nemail.redecor.com\nrd-s3-redecor-designs-cdn.redecor.com\nrd-s3-redecor-ca1-cdn.redecor.com\nd3.g.redecor.com\nthumb3.cdn.redecor.com\ntools.redecor.com\nprofile-cdn.redecor.com\ndp.cdn.redecor.com\nshard1.api.redecor.com\nthumb.rd.redecor.com\nv.cdn.redecor.com\nvideo.share.redecor.com\ntapola-cdn.redecor.com\nd.cdn.redecor.com\nlogin.api.redecor.com\nprofile.cdn.redecor.com\ns.g.redecor.com\ns.redecor.com\nt.redecor.com\ntapola.cdn.redecor.com\nwww.redecor.com\ndesignproxy.tu2.redecor.com\nnews.redecor.com\np.g.redecor.com\np.redecor.com\nshard2.api.redecor.com\nrd-s3-redecor-cdn.redecor.com\nrd-prod-client-cdn.redecor.com\ndesign.dev.redecor.com\ndev.api.redecor.com\nrender.redecor.com\nshard3.api.redecor.com\nshop.cdn.redecor.com\nt.g.redecor.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T00:55:00.324960"
+}

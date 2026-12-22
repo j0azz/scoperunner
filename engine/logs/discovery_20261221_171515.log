@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/discovery.py", line 2, in <module>
+    import keyboard
+ModuleNotFoundError: No module named 'keyboard'

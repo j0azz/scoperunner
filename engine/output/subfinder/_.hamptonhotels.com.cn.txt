@@ -1,0 +1,9 @@
+scrm.hamptonhotels.com.cn
+m.platform.hamptonhotels.com.cn
+www.hamptonhotels.com.cn
+pms.hamptonhotels.com.cn
+api.platform.hamptonhotels.com.cn
+training.hamptonhotels.com.cn
+100.hamptonhotels.com.cn
+platform.hamptonhotels.com.cn
+apitest.hamptonhotels.com.cn

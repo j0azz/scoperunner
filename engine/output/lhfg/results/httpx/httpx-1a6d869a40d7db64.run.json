@@ -1,0 +1,19 @@
+{
+  "command": [
+    "httpx",
+    "-l",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/httpx-1a6d869a40d7db64.txt",
+    "-silent",
+    "-json",
+    "-o",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/httpx/httpx-1a6d869a40d7db64.txt"
+  ],
+  "status": "running",
+  "tool": "httpx",
+  "targets": [
+    "https://www.northwestregisteredagent.com/get-a-free-account"
+  ],
+  "target_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/httpx-1a6d869a40d7db64.txt",
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/httpx/httpx-1a6d869a40d7db64.txt",
+  "started_at": "2026-12-22T01:26:05.276803"
+}

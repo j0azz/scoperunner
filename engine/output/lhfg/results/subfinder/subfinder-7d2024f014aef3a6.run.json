@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "vercel.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.vercel.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-7d2024f014aef3a6.txt",
+  "started_at": "2026-12-22T00:50:40.308313",
+  "exit_code": 0,
+  "stdout": "easein.vercel.com\nmbgames.vercel.com\ntheboringclassroom.vercel.com\nemail.info.vercel.com\nkms.vercel.com\napi.vercel.com\nahmednaoum.vercel.com\nbecampusx.vercel.com\ncross-origin-iframe.vercel.com\ncdn1.vercel.com\nexamples.vercel.com\npyra.vercel.com\nchome.vercel.com\nmehdihassanjony.vercel.com\nmrblinkz.vercel.com\noss-starter-pack.vercel.com\npartners.vercel.com\nsecurity.vercel.com\ndamiaroiz.vercel.com\ndude-perfect-frontend.vercel.com\npassport.vercel.com\nstatus.vercel.com\nimport.vercel.com\nalphaolomi.vercel.com\napi-sfo1.vercel.com\nadmin.vercel.com\ncdn2.vercel.com\nconf-feature-flags.vercel.com\nchangelog.vercel.com\ngenerationcitizen.vercel.com\nenterpriseregistration.vercel.com\navax-price.vercel.com\nconnect.vercel.com\nmarketplace.vercel.com\nsupport.vercel.com\ntrust.vercel.com\nvcr.vercel.com\ncdn.vercel.com\ninfo.vercel.com\ntest.vertex.vercel.com\ntest000002.vercel.com\nanalytics.vercel.com\nf8lite.vercel.com\nfonts.vercel.com\ncustomerio.vercel.com\nai.vercel.com\napi.gateway.ai.vercel.com\nnkpays.vercel.com\nrishikeshgupta.vercel.com\nyour-project-name.vercel.com\nnextjs.examples.vercel.com\ntest.test0001.vercel.com\neducafro.vercel.com\nmcp.vercel.com\nmeetup-sdk.vercel.com\nnonexistent-example.vercel.com\npolicies.vercel.com\nassets.vercel.com\ndatarequest.vercel.com\npcosti.vercel.com\nri2.vercel.com\ntest0000001.vercel.com\nupflow-email.billing.vercel.com\nblog.vercel.com\ncli.vercel.com\nauth.vercel.com\ncheckout.vercel.com\ndocs.vercel.com\ndpacks.vercel.com\ndata.vercel.com\naanoval.vercel.com\nchau-hoang.vercel.com\ncommunity.vercel.com\nmindkey-release.vercel.com\noidc.vercel.com\noikos.vercel.com\nskills.vercel.com\npartners-classic.vercel.com\nawwp.vercel.com\nexample-deployment.vercel.com\njoin.vercel.com\nmhit-knowledgebase.vercel.com\npte-fluent.vercel.com\ntelemetry.vercel.com\ntest.block.vercel.com\ngo.vercel.com\ngateway.vercel.com\nnext-api-decorators.vercel.com\nspf.vercel.com\ntonisa.vercel.com\nimage.ship.vercel.com\nsaml-authentication.vercel.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T00:51:12.946154"
+}

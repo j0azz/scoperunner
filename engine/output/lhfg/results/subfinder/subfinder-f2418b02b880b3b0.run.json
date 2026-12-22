@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "fuze.site",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.fuze.site"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-f2418b02b880b3b0.txt",
+  "started_at": "2026-12-22T01:04:31.916802",
+  "exit_code": 0,
+  "stdout": "api.mgmt.cloud.fuze.site\ngrafana.fuze-cloud-mgmt.fuze.site\ncsp.sec.s.fuze.site\natlantis.8x8-cloud-mgmt.fuze.site\npvif.8x8-cloud-mgmt.fuze.site\ngrafana-dev.fuze-cloud-mgmt.fuze.site\nactivation-brp.uc.fuze.site\nactivation-sgp.uc.fuze.site\nborder.qa.uc.fuze.site\ncloudtest.mgmt.fuze.site\nlogs.internal.fuze.site\natlantis-aws-idp-okta.mgmt.cloud.fuze.site\nedge.brp.uc.fuze.site\nactivation-vad.uc.fuze.site\natlantis.mgmt.cloud.fuze.site\npif.fuze-cloud-mgmt.fuze.site\nedge.vad.uc.fuze.site\ncnamaste.uc.p.fuze.site\nactivation-aup.uc.fuze.site\nstackstorm.d.fuze.site\nedge.vap.uc.fuze.site\nmgmt.fuze.site\nactivation-cas.uc.fuze.site\nborder.dep.uc.fuze.site\nargocd-loki-prod.fuze-cloud-mgmt.fuze.site\nedge.uc.fuze.site\ncsp.sec.d.fuze.site\ndb.s.fuze.site\nborder.vad.uc.fuze.site\nedge.cad.uc.fuze.site\nedge.aup.uc.fuze.site\nedge.cas.uc.fuze.site\nfeedback.bk-os-dev.fuze.site\ndb.d.fuze.site\nactivation-cap.uc.fuze.site\naws-idp-okta-atlantis.mgmt.cloud.fuze.site\ndns-tf.cloud.internal.fuze.site\nedge.hkp.uc.fuze.site\ncnamaste.uc.d.fuze.site\nactivation-ukp.uc.fuze.site\natlantis-infra8.8x8-cloud-mgmt.fuze.site\nedge.vbd.uc.fuze.site\nstackstorm.m.fuze.site\ncsp.sec.fuze.site\ndb.m.fuze.site\ncnamaste.uc.l.fuze.site\nsip.d.fuze.site\nedge.vas.uc.fuze.site\nfuze-cloud-mgmt.fuze.site\nvam-cloudops-jenkins.mgmt.cloud.fuze.site\ncnamaste.uc.s.fuze.site\ncsp.infra.l.fuze.site\nstackstorm.s.fuze.site\ndps.p.fuze.site\nedge.dep.uc.fuze.site\nipman.cloud.internal.fuze.site\nactivation-cad.uc.fuze.site\nansible-events.8x8-cloud-mgmt.fuze.site\napi.rdns.internal.fuze.site\ndps.s.fuze.site\nedge.aux.uc.fuze.site\nactivation-dep.uc.fuze.site\nborder.uc.fuze.site\nconcourse-test.mgmt.cloud.fuze.site\npif.8x8-cloud-mgmt.fuze.site\natlantis-test-elasticsearch.mgmt.cloud.fuze.site\nactivation-vas.uc.fuze.site\nactivation-vbd.uc.fuze.site\nargo-infra8.8x8-cloud-mgmt.fuze.site\nedge.sgp.uc.fuze.site\nedge.zap.uc.fuze.site\nactivation.uc.fuze.site\nedge.cap.uc.fuze.site\nedge.ukp.uc.fuze.site\napi-dev.mgmt.cloud.fuze.site\nactivation-val.uc.fuze.site\nactivation-vap.uc.fuze.site\ncloudmgmt-atlantis-aws-acs-ctrl.8x8-cloud-mgmt.fuze.site\ndps.d.fuze.site\nipfinder.8x8-cloud-mgmt.fuze.site\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:05:33.718030"
+}

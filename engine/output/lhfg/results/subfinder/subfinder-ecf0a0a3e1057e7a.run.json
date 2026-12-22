@@ -1,0 +1,16 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "cheaptickets.nl",
+    "-silent",
+    "-all"
+  ],
+  "status": "running",
+  "tool": "subfinder",
+  "targets": [
+    "*.cheaptickets.nl"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-ecf0a0a3e1057e7a.txt",
+  "started_at": "2026-12-22T00:59:06.116265"
+}

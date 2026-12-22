@@ -1,0 +1,19 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "governorofpoker.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "exit_code": 0,
+  "stdout": "www.governorofpoker.com\ntest.governorofpoker.com\nfeedbackq.governorofpoker.com\ncs.governorofpoker.com\n33.governorofpoker.com\n209.governorofpoker.com\nstaging.governorofpoker.com\nfvu74ugea5ynprns9oidhmt1wwdzcxhvfx8jtm6g.governorofpoker.com\naws.governorofpoker.com\nwiki.governorofpoker.com\nfeedback.governorofpoker.com\n236.governorofpoker.com\n335.governorofpoker.com\nverifyg.governorofpoker.com\ncom.governorofpoker.com\nverify.governorofpoker.com\nresnet.governorofpoker.com\nfiles.governorofpoker.com\n227.governorofpoker.com\ndial.governorofpoker.com\n2.governorofpoker.com\nsales.governorofpoker.com\ncouponadmin.governorofpoker.com\ncloud.governorofpoker.com\nint.governorofpoker.com\nmail.governorofpoker.com\ncorp.governorofpoker.com\nwww.test.governorofpoker.com\nwww.verify.governorofpoker.com\n2m.governorofpoker.com\ntracking.governorofpoker.com\npay.governorofpoker.com\nprometheus.governorofpoker.com\ns3.governorofpoker.com\n229.governorofpoker.com\nwww.couponadmin.governorofpoker.com\ndsl.governorofpoker.com\ndemo.governorofpoker.com\nstatic.governorofpoker.com\ncs7.governorofpoker.com\n118.governorofpoker.com\ni.governorofpoker.com\ndev.governorofpoker.com\nwww.forum.governorofpoker.com\ndhcp.governorofpoker.com\ntracking3.governorofpoker.com\n222.governorofpoker.com\nwww.tracking.governorofpoker.com\nppp.governorofpoker.com\nwww.adminacc.governorofpoker.com\nforum.governorofpoker.com\n",
+  "stderr": "",
+  "tool": "subfinder",
+  "targets": [
+    "*.governorofpoker.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261221/vulnassess/results/subfinder/subfinder-828e27c517c90d35.txt",
+  "updated_at": "2026-12-22T00:44:12.518825"
+}

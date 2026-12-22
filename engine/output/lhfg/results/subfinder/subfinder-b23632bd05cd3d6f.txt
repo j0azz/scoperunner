@@ -1,0 +1,9 @@
+audit-log-v2.system.eu.floqast.app
+avatars.eu.floqast.app
+blackline-downloads.eu.floqast.app
+events-mgmt-internal.system.eu.floqast.app
+gateway.eu.floqast.app
+notification-integrations.system.eu.floqast.app
+services.eu.floqast.app
+static.eu.floqast.app
+system.eu.floqast.app

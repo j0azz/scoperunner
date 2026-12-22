@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "tucarro.com.ve",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.tucarro.com.ve"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-b9e730c5f48ca241.txt",
+  "started_at": "2026-12-22T00:57:50.100848",
+  "exit_code": 0,
+  "stdout": "registration.tucarro.com.ve\narticulo.tucarro.com.ve\ncarros.tucarro.com.ve\nanalytics.tucarro.com.ve\nvender.tucarro.com.ve\nwww.tucarro.com.ve\nadvertising.tucarro.com.ve\nforo.tucarro.com.ve\ndns3.tucarro.com.ve\nmotos.tucarro.com.ve\ndomssl.tucarro.com.ve\nmultidc.tucarro.com.ve\nmelidata.tucarro.com.ve\nmyaccount.tucarro.com.ve\ndns2.tucarro.com.ve\nmarketplace.tucarro.com.ve\npublicar.tucarro.com.ve\nlistado.tucarro.com.ve\nvehiculos.tucarro.com.ve\nadmin.tucarro.com.ve\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T00:58:27.314940"
+}

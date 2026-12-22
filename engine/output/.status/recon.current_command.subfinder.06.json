@@ -1,0 +1,1 @@
+{"procedure": "subfinder", "status": "running", "targets": ["*.vercel.live"], "command": ["subfinder", "-d", "vercel.live", "-silent", "-all"], "started_at": "2026-12-22T01:31:27.351623", "timestamp": "2026-12-22T01:31:27.351623"}

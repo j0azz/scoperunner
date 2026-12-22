@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "rocketleague.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.rocketleague.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-7419270afa8dc29b.txt",
+  "started_at": "2026-12-22T01:27:06.251865",
+  "exit_code": 0,
+  "stdout": "oauth.rocketleague.com\npop.rocketleague.com\nzendesk2.rocketleague.com\nzendesk4.rocketleague.com\nfanclash-staging.rocketleague.com\nqr.rocketleague.com\nftp.rocketleague.com\noauth2.rocketleague.com\nzendesk3.rocketleague.com\nmg.rocketleague.com\npreview.rocketleague.com\nsideswipe.rocketleague.com\ncompetitive.rocketleague.com\nfanclash.rocketleague.com\npass.rocketleague.com\npsynet.rocketleague.com\nwebmail.rocketleague.com\nesports.rocketleague.com\njumpstart.rocketleague.com\nmail.rocketleague.com\nmysql.rocketleague.com\nrewards.rocketleague.com\ntracking.rocketleague.com\nrewards-test.rocketleague.com\nsupport.rocketleague.com\napi.rocketleague.com\nwatch.rocketleague.com\nzendesk1.rocketleague.com\nstatus.rocketleague.com\nwww.rocketleague.com\nsmtp.rocketleague.com\npsynet-test.rocketleague.com\njumpstart-staging.rocketleague.com\nmx.rocketleague.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:27:49.845766"
+}

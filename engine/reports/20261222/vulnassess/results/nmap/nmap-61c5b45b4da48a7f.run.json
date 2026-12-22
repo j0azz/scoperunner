@@ -1,0 +1,22 @@
+{
+  "command": [
+    "nmap",
+    "-Pn",
+    "-sV",
+    "-oX",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/nmap/nmap-61c5b45b4da48a7f.xml",
+    "-iL",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/inputs/nmap-61c5b45b4da48a7f.txt"
+  ],
+  "exit_code": 0,
+  "stdout": "Starting Nmap 7.991 ( https://nmap.org ) at 2026-12-22 01:07 -0300\nNmap scan report for administration.staging.corporatetools.com (184.32.129.83)\nHost is up (0.17s latency).\nOther addresses for administration.staging.corporatetools.com (not scanned): 35.81.249.158\nrDNS record for 184.32.129.83: ec2-184-32-129-83.us-west-2.compute.amazonaws.com\nAll 1000 scanned ports on administration.staging.corporatetools.com (184.32.129.83) are in ignored states.\nNot shown: 945 filtered tcp ports (no-response), 55 closed tcp ports (reset)\n\nService detection performed. Please report any incorrect results at https://nmap.org/submit/ .\nNmap done: 1 IP address (1 host up) scanned in 24.75 seconds\n",
+  "stderr": "Warning: Hostname administration.staging.corporatetools.com resolves to 2 IPs. Using 184.32.129.83.\n",
+  "status": "done",
+  "tool": "nmap",
+  "targets": [
+    "administration.staging.corporatetools.com"
+  ],
+  "target_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/inputs/nmap-61c5b45b4da48a7f.txt",
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/nmap/nmap-61c5b45b4da48a7f.xml",
+  "updated_at": "2026-12-22T01:07:47.477795"
+}

@@ -1,0 +1,20 @@
+{
+  "command": [
+    "httpx",
+    "-l",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/httpx-44b23a29c0f0bb6a.txt",
+    "-silent",
+    "-json",
+    "-o",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/httpx/httpx-44b23a29c0f0bb6a.txt"
+  ],
+  "status": "running",
+  "tool": "httpx",
+  "targets": [
+    "m1.corporatetools.com",
+    "m1.corporatetools.com"
+  ],
+  "target_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/httpx-44b23a29c0f0bb6a.txt",
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/httpx/httpx-44b23a29c0f0bb6a.txt",
+  "started_at": "2026-12-22T01:26:05.019709"
+}

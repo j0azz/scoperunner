@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "hypr.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.hypr.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-fec26aecf8a9e1ac.txt",
+  "started_at": "2026-12-22T01:01:33.422297",
+  "exit_code": 0,
+  "stdout": "mckeefoods.hypr.com\ncybersec.hypr.com\nvault-cachetestingwest.803086651843.hypr.com\nvault-haasv1testing.803086651843.hypr.com\nwww.hypr.com\nfidoalliance.hypr.com\nenhancements.hypr.com\nscube.hypr.com\ndemo.hypr.com\notis-us.hypr.com\ntam.hypr.com\nresources.hypr.com\nvault-cachetestingeast.803086651843.hypr.com\nstateautostg.hypr.com\nlocaltest.dev.hypr.com\nvault-deshaw.923080219292.hypr.com\nbid46eh.explore.hypr.com\nr.dvpn.hypr.com\nv9docs.hypr.com\nget.hypr.com\ng.hypr.com\nstg.hypr.com\nvault-massmutual-prod.923080219292.hypr.com\ndocs.hypr.com\naigw-contents.stg.hypr.com\nr.hypr.com\ntrust.hypr.com\nvault-wellsfargo-rds-test.923080219292.hypr.com\nbp-pns.qa.hypr.com\nofficeea.hypr.com\nstateauto.hypr.com\nverify.hypr.com\nsales.hypr.com\nrtx.hypr.com\nclouddocs.hypr.com\nyourtenant.hypr.com\naigw-contents.dev.hypr.com\naigw.hypr.com\ndev.hypr.com\ngo.hypr.com\nvault-heartland-test.923080219292.hypr.com\nacme.hypr.com\naigw.stg.hypr.com\ncsp.hypr.com\nvault-massmutual-dev.923080219292.hypr.com\nvault-perfv1test.803086651843.hypr.com\nhelp.hypr.com\nprod.hypr.com\nvault-heartland.923080219292.hypr.com\nvault-otis-prod.923080219292.hypr.com\npartners.hypr.com\n001f400000pbfobaal.aigw.hypr.com\napidocs.hypr.com\nblog.hypr.com\nsupport.hypr.com\nclassicdocs.hypr.com\nvpn-pritunl.hypr.com\nreplicationtesting.dev.hypr.com\nmycompany.hypr.com\neogresources.hypr.com\naigw.dev.hypr.com\nint.hypr.com\nbid46f2.2670073t.hypr.com\nci.hypr.com\nstatus.hypr.com\ng.dvpn.hypr.com\nlicensing.hypr.com\nmsoft.hypr.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:02:06.769799"
+}

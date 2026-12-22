@@ -1,0 +1,16 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "travix.io",
+    "-silent",
+    "-all"
+  ],
+  "status": "running",
+  "tool": "subfinder",
+  "targets": [
+    "*.travix.io"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-ca755fc3eee7dd90.txt",
+  "started_at": "2026-12-22T00:58:59.470620"
+}

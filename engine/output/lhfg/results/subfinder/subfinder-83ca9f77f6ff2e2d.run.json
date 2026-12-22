@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "hilton.io",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.hilton.io"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-83ca9f77f6ff2e2d.txt",
+  "started_at": "2026-12-22T01:02:30.317215",
+  "exit_code": 0,
+  "stdout": "api-t2.hilton.io\nit-it.test.hilton.io\ntr-tr.test.hilton.io\nru-ru.test.hilton.io\nfi-fi.stg.hilton.io\nm.stg.hilton.io\npep.hilton.io\napicmgmt-prv.hilton.io\napimgr-zone1.pep-s.hilton.io\nkapic.hilton.io\napicmgmt.hilton.io\nkapi-s-o.hilton.io\nbg-bg.stg.hilton.io\nja-jp.hilton.io\napimgr-zone2.pep-s.hilton.io\nko-kr.hilton.io\napic.hilton.io\napimgmt-s.hilton.io\napipmgmt-t.hilton.io\nes-xm.stg.hilton.io\napip-prv.hilton.io\nen-gb.stg.hilton.io\nnl-nl.stg.hilton.io\nko-kr.test.hilton.io\nfr-fr.hilton.io\nde-de.hilton.io\nsv-se.stg.hilton.io\nth-th.stg.hilton.io\napi-t.hilton.io\nde-de.stg.hilton.io\nid-id.stg.hilton.io\nen-gb.hilton.io\nkapic-t.hilton.io\nkapip-s.hilton.io\nm.test.hilton.io\nmkapip-t.hilton.io\nno-no.test.hilton.io\nkapi.hilton.io\nmkapip-s.hilton.io\nkapic-prv.hilton.io\napimgmt.hilton.io\napip-t2.hilton.io\napim.pep-s.hilton.io\nkapip.hilton.io\nm.hilton.io\nth-th.test.hilton.io\nru-ru.stg.hilton.io\npt-br.stg.hilton.io\napicmgmt-s.hilton.io\npl-pl.stg.hilton.io\nzh-hk.stg.hilton.io\nro-ro.hilton.io\nar-ae.stg.hilton.io\nzh-cn.test.hilton.io\napic-prv.hilton.io\nmcp.hilton.io\nru-ru.hilton.io\napipm.pep.hilton.io\nkapi-s.hilton.io\napip-s2.hilton.io\nvi-vn.hilton.io\nja-jp.stg.hilton.io\nar-ae.test.hilton.io\nnl-nl.hilton.io\napip.hilton.io\napi-s.hilton.io\ndeveloper-t.hilton.io\nno-no.hilton.io\nbg-bg.hilton.io\nes-xm.test.hilton.io\npep-s2.hilton.io\npep-t.hilton.io\napimgmt-t.hilton.io\ntr-tr.stg.hilton.io\nid-id.hilton.io\napipmgmt-prv.hilton.io\napic-s.hilton.io\napip-s.hilton.io\nda-dk.hilton.io\nlogin-emea.pep.hilton.io\nkapip-t.hilton.io\nro-ro.test.hilton.io\nmkapip.hilton.io\nkapi-prv.hilton.io\nkapi-t.hilton.io\npep-t2.hilton.io\napipmgmt-s.hilton.io\nfi-fi.hilton.io\nfi-fi.test.hilton.io\nmcp-s.hilton.io\npep-nonprod.hilton.io\nda-dk.test.hilton.io\ncs-cz.test.hilton.io\nlogin.pep.hilton.io\napi-prv.hilton.io\npep-s.hilton.io\napic-t2.hilton.io\napimgr-zone4.pep.hilton.io\ncs-cz.stg.hilton.io\nsv-se.test.hilton.io\nkapic-s.hilton.io\nth-th.hilton.io\nar-ae.hilton.io\napi-s2.hilton.io\napicmgmt-t.hilton.io\napimgmt-prv.hilton.io\nzh-cn.hilton.io\nkapi-t-o.hilton.io\napipmgmt.hilton.io\npt-br.hilton.io\npl-pl.test.hilton.io\napic-t.hilton.io\nkapip-prv.hilton.io\nzh-hk.hilton.io\npt-br.test.hilton.io\napipm.pep-s.hilton.io\napic-s2.hilton.io\nit-it.stg.hilton.io\nzh-cn.stg.hilton.io\napi.hilton.io\napim.pep.hilton.io\nid-id.test.hilton.io\nkapi-o.hilton.io\nno-no.stg.hilton.io\ntr-tr.hilton.io\napimgr-zone3.pep.hilton.io\nes-xm.hilton.io\nbg-bg.test.hilton.io\napip-t.hilton.io\npl-pl.hilton.io\ndeveloper-s.hilton.io\ndeveloper.hilton.io\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:03:04.832499"
+}

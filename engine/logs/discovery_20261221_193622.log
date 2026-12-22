@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/radar.py", line 9, in <module>
+    from utils import get_csv, group_by_asset_type, batch_operation, get_code, list_bugcrowd_assets_in_program, get_all_open_programs_bugcrowd, create_chrome_driver
+  File "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/utils.py", line 6, in <module>
+    from selenium.webdriver.chrome.options import Options
+ModuleNotFoundError: No module named 'selenium'

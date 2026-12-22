@@ -1,0 +1,64 @@
+{
+  "results": [
+    {
+      "canonical": {
+        "task": {
+          "url": "registeredagentsinc.com"
+        },
+        "page": {
+          "url": "registeredagentsinc.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "www.registeredagentsinc.com",
+        "apexDomain": "registeredagentsinc.com",
+        "time": "2026-12-03T22:05:14.001Z",
+        "uuid": "01a23df0-8ae3-73df-9711-19178b04e18b",
+        "url": "http://www.registeredagentsinc.com/"
+      },
+      "stats": {
+        "uniqIPs": 19,
+        "uniqCountries": 4,
+        "dataLength": 7228810,
+        "encodedDataLength": 2957731,
+        "requests": 74
+      },
+      "page": {
+        "country": "US",
+        "server": "cloudflare",
+        "redirected": "https-only",
+        "ip": "2606:4700::6812:371",
+        "apexDomainAgeDays": 4987,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Trusted Registered Agent | Your Business is Ready!",
+        "url": "https://www.registeredagentsinc.com/",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 45,
+        "domainAgeDays": 4987,
+        "tlsValidFrom": "2026-10-19T15:55:35.000Z",
+        "domain": "www.registeredagentsinc.com",
+        "apexDomain": "registeredagentsinc.com",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a23df0-8ae3-73df-9711-19178b04e18b",
+      "_score": null,
+      "sort": [
+        1796335514001,
+        "01a23df0-8ae3-73df-9711-19178b04e18b"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a23df0-8ae3-73df-9711-19178b04e18b/",
+      "screenshot": "https://urlscan.io/screenshots/01a23df0-8ae3-73df-9711-19178b04e18b.png"
+    }
+  ],
+  "total": 1,
+  "took": 195,
+  "has_more": false,
+  "search_date_limit_days": 30
+}

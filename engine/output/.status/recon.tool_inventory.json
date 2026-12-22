@@ -1,0 +1,97 @@
+{
+  "mode": "passive",
+  "target_count": 4724,
+  "asset_filter": {
+    "assets": 6433,
+    "in_scope": 6433,
+    "out_of_scope": 0,
+    "unsupported": 1700,
+    "platform_urls": 5,
+    "targets": 4724,
+    "inventory": [
+      "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/assets/hackerone_assets.json",
+      "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/assets/bugcrowd_assets.json"
+    ]
+  },
+  "tools": {
+    "subfinder": {
+      "mode": "passive",
+      "available": true,
+      "status": "pending"
+    },
+    "amass_passive": {
+      "mode": "passive",
+      "available": true,
+      "status": "pending"
+    },
+    "crtsh": {
+      "status": "done",
+      "target": "*.vercel.com",
+      "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/crtsh/_.vercel.com.txt",
+      "duration_seconds": 12.335
+    },
+    "certspotter": {
+      "status": "done",
+      "target": "*.anduril.dev",
+      "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.anduril.dev.txt",
+      "duration_seconds": 1.625
+    },
+    "theharvester": {
+      "mode": "passive",
+      "available": false,
+      "status": "pending"
+    },
+    "whois": {
+      "mode": "passive",
+      "available": true,
+      "status": "pending"
+    },
+    "urlscan": {
+      "status": "done",
+      "target": "www.corporatetools.com",
+      "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/urlscan/www.corporatetools.com.txt",
+      "duration_seconds": 6.608
+    },
+    "dns_records": {
+      "mode": "active",
+      "available": true,
+      "status": "skipped: active mode disabled"
+    },
+    "dig_reverse": {
+      "mode": "active",
+      "available": true,
+      "status": "skipped: active mode disabled"
+    },
+    "dnsrecon": {
+      "mode": "active",
+      "available": false,
+      "status": "skipped: active mode disabled"
+    },
+    "amass_active": {
+      "mode": "active",
+      "available": true,
+      "status": "skipped: active mode disabled"
+    },
+    "nmap": {
+      "mode": "active",
+      "available": true,
+      "status": "skipped: active mode disabled"
+    },
+    "whatweb": {
+      "mode": "active",
+      "available": false,
+      "status": "skipped: active mode disabled"
+    },
+    "wafw00f": {
+      "mode": "active",
+      "available": false,
+      "status": "skipped: active mode disabled"
+    },
+    "testssl": {
+      "mode": "active",
+      "available": false,
+      "status": "skipped: active mode disabled"
+    }
+  },
+  "updated_at": "2026-12-22T01:31:17.706424"
+}

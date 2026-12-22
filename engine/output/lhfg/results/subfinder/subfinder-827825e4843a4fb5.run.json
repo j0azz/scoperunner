@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "mercadopago.com.uy",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.mercadopago.com.uy"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-827825e4843a4fb5.txt",
+  "started_at": "2026-12-22T00:57:31.517119",
+  "exit_code": 0,
+  "stdout": "melidata.mercadopago.com.uy\nregistration.mercadopago.com.uy\nwww.mercadopago.com.uy\ncx-contact-button-dev.mercadopago.com.uy\ncapturador.mercadopago.com.uy\nr.mercadopago.com.uy\nmultidc.mercadopago.com.uy\nlink.mercadopago.com.uy\nsandbox.mercadopago.com.uy\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T00:58:33.346936"
+}

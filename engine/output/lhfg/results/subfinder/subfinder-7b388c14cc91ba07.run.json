@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "arc.io",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.arc.io"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-7b388c14cc91ba07.txt",
+  "started_at": "2026-12-22T00:50:40.109375",
+  "exit_code": 0,
+  "stdout": "preview.origin-staging.arc.io\nexplorer.arc.io\nexplorer.testnet.arc.io\nhelp.arc.io\nquicknode.mainnet.arc.io\nportal.arc.io\nblockdaemon.testnet.arc.io\naccount.arc.io\nquicknode.testnet.arc.io\nstatus.arc.io\nwww.arc.io\nwebseed.arc.io\ntcdn.arc.io\ntest-one.arc.io\npreview.origin.arc.io\nrpc.blockdaemon.mainnet.arc.io\ncore.arc.io\ncharity.arc.io\ndemo.arc.io\nblockdaemon.mainnet.arc.io\ndevnet.arc.io\neaas.arc.io\npreview.studio-staging.arc.io\nrpc.quicknode.testnet.arc.io\ninlay.arc.io\ndrpc.testnet.arc.io\nmainnet.arc.io\npreview.studio.arc.io\nrpc.blockdaemon.testnet.arc.io\nrpc.mainnet.arc.io\nstaging.arc.io\nstorage.arc.io\nstatic.arc.io\ncommunity.arc.io\ndrpc.mainnet.arc.io\nprivacynet.arc.io\nrpc.quicknode.mainnet.arc.io\ntestnet.arc.io\nwww.rpc.blockdaemon.testnet.arc.io\nsentry.arc.io\ntest-two.arc.io\nalphanet.arc.io\ndocs.arc.io\nwww.rpc.blockdaemon.mainnet.arc.io\ngateway.arc.io\ntracker.arc.io\nsocket.arc.io\nrpc.testnet.arc.io\nstudio.arc.io\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T00:51:42.986490"
+}

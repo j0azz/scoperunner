@@ -1,0 +1,4 @@
+dev.sixidmobile.com
+qa.sixidmobile.com
+www.sixidmobile.com
+iapp.sixidmobile.com

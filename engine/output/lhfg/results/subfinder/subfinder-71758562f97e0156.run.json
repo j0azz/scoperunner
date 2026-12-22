@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "superbet.gr",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.superbet.gr"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-71758562f97e0156.txt",
+  "started_at": "2026-12-22T01:07:21.540209",
+  "exit_code": 0,
+  "stdout": "cashier.prod.superbet.gr\ncontent-nonprod.superbet.gr\nweb.bigenv6.betler.superbet.gr\nweb.bigenv9.betler.superbet.gr\nweb.e11182025.betler.superbet.gr\nweb.e25112025.betler.superbet.gr\nweb.load.betler.superbet.gr\nweb.stage.betler.superbet.gr\nweb.l230326.betler.superbet.gr\nsecure.prod.incubator.superbet.gr\nsocial.superbet.gr\nsupport.superbet.gr\nweb.bigenv3.betler.superbet.gr\nweb.l100326.betler.superbet.gr\nweb.l160226.betler.superbet.gr\nweb.load2.betler.superbet.gr\naffiliates.superbet.gr\ncashier.nonprod.superbet.gr\nlp.superbet.gr\nweb.06112025.betler.superbet.gr\nweb.e27112025.betler.superbet.gr\nweb.load1.betler.superbet.gr\nweb.mig190126.betler.superbet.gr\nweb.mig220526.betler.superbet.gr\ncashier.superbet.gr\ncontent-prod.superbet.gr\nweb.bigenv7.betler.superbet.gr\nweb.load202540.betler.superbet.gr\nweb.mig090626.betler.superbet.gr\nweb.qa.betler.superbet.gr\nprod.incubator.superbet.gr\nweb.bigenv0.betler.superbet.gr\nweb.load-25-39.betler.superbet.gr\nweb.mig110726.betler.superbet.gr\nwww.affiliates.superbet.gr\nstage.incubator.superbet.gr\nweb.e230226.betler.superbet.gr\nweb.production.betler.superbet.gr\nwww.superbet.gr\non.superbet.gr\nsecure.stage.incubator.superbet.gr\nweb.dev01.betler.superbet.gr\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:07:54.025075"
+}

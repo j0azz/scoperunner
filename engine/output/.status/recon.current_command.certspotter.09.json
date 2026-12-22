@@ -1,0 +1,1 @@
+{"procedure": "certspotter", "status": "running", "targets": ["*.bancoplata.mx"], "command": ["curl", "-s", "https://api.certspotter.com/v1/issuances?domain=bancoplata.mx&include_subdomains=true&expand=dns_names"], "started_at": "2026-12-22T01:31:43.098418", "timestamp": "2026-12-22T01:31:43.098418"}

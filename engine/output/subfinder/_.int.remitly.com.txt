@@ -1,0 +1,15 @@
+mtls-test.infra.int.remitly.com
+vpn-bk.int.remitly.com
+vpn-pa-bk.int.remitly.com
+foo.test-cdn.infra.int.remitly.com
+fastlane.int.remitly.com
+test-cdn.infra.int.remitly.com
+metrics.int.remitly.com
+vpn-pa.int.remitly.com
+vpn.int.remitly.com
+www.test-cdn.infra.int.remitly.com
+membership-landing.int.remitly.com
+echo-cloudfront.int.remitly.com
+caribou.int.remitly.com
+auth0-backend.infra.int.remitly.com
+brendan-webflow.infra.int.remitly.com

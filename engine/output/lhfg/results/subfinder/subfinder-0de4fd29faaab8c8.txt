@@ -1,0 +1,8 @@
+api.super.xyz
+hub.super.xyz
+prototypes.super.xyz
+stan.super.xyz
+stg-hub.super.xyz
+tableau.super.xyz
+tableauhr.super.xyz
+www.super.xyz

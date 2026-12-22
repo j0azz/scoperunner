@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "hamptonhotels.com.cn",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.hamptonhotels.com.cn"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-b0f46691b4569e98.txt",
+  "started_at": "2026-12-22T01:02:42.074797",
+  "exit_code": 0,
+  "stdout": "100.hamptonhotels.com.cn\napitest.hamptonhotels.com.cn\npms.hamptonhotels.com.cn\napi.platform.hamptonhotels.com.cn\nscrm.hamptonhotels.com.cn\ntraining.hamptonhotels.com.cn\nplatform.hamptonhotels.com.cn\nm.platform.hamptonhotels.com.cn\nwww.hamptonhotels.com.cn\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:03:13.559534"
+}

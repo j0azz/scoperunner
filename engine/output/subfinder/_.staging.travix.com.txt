@@ -1,0 +1,14 @@
+apex-tpp-apigee.staging.travix.com
+apex-tpp.staging.travix.com
+api-test.staging.travix.com
+icarus-pipeliner.staging.travix.com
+inrule-catalog-internal.staging.travix.com
+maat.staging.travix.com
+myaccount.staging.travix.com
+api.staging.travix.com
+myaccount-authentication.staging.travix.com
+ordertransferapi.staging.travix.com
+runwayapi-test.staging.travix.com
+runwayapi.staging.travix.com
+vnext.staging.travix.com
+adminservice-internal.staging.travix.com

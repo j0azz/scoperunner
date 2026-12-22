@@ -1,0 +1,22 @@
+{
+  "command": [
+    "nuclei",
+    "-l",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/nuclei-8548beeb82749dfa.txt",
+    "-silent",
+    "-severity",
+    "critical,high",
+    "-jsonl",
+    "-o",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/nuclei/nuclei-8548beeb82749dfa.txt"
+  ],
+  "status": "running",
+  "tool": "nuclei",
+  "targets": [
+    "api.corporatetools.com",
+    "api.corporatetools.com"
+  ],
+  "target_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/nuclei-8548beeb82749dfa.txt",
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/nuclei/nuclei-8548beeb82749dfa.txt",
+  "started_at": "2026-12-22T01:26:03.321099"
+}

@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "magiceden.io",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.magiceden.io"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-bbe12da762a7ee44.txt",
+  "started_at": "2026-12-22T01:08:24.703313",
+  "exit_code": 0,
+  "stdout": "it-bot-prod.s.magiceden.io\nniko.s.magiceden.io\nsentinel.solana.magiceden.io\nteleport-agent.s.magiceden.io\ntest-ns-1.s.magiceden.io\nzhaoyi.s.magiceden.io\nkong-prod.s.magiceden.io\nrarity.solana.magiceden.io\nremote-config.magiceden.io\ndocs.magiceden.io\nindexing-devnet.s.magiceden.io\nkube-public.s.magiceden.io\nmagicinternetmoney.magiceden.io\ns.magiceden.io\nauth.magiceden.io\nhelp.magiceden.io\nvip.magiceden.io\nbeta-access.s.magiceden.io\nistio-system.s.magiceden.io\nkube-system.s.magiceden.io\npreview-38288.s.magiceden.io\nsolana.magiceden.io\ndevnet.magiceden.io\napi-devnet.magiceden.io\nedenhour.magiceden.io\nflagr-wallet.s.magiceden.io\nhttpbin1.s.magiceden.io\nbeta-access-test.s.magiceden.io\nkyverno.s.magiceden.io\npreview.magiceden.io\nrpc.infra.magiceden.io\nscrapy-prod.s.magiceden.io\ntest.creators.magiceden.io\nevm-router.magiceden.io\nsolana.be.magiceden.io\napi-mainnet.magiceden.io\nblog.magiceden.io\n31d17bd9.magiceden.io\ngitops-example.s.magiceden.io\nwiz.s.magiceden.io\nargo-rollouts.s.magiceden.io\nflagr-demo-app.s.magiceden.io\ninfra.magiceden.io\nipfs-proxy-staging.magiceden.io\nistio-gateways.s.magiceden.io\npreview-39503.s.magiceden.io\nteleport-kube-agent.s.magiceden.io\ncareers.magiceden.io\nadmin.s.magiceden.io\nemail.hello.magiceden.io\nknative-operator.s.magiceden.io\nstatus.magiceden.io\ngames.magiceden.io\nartbasel.magiceden.io\ncdn.magiceden.io\ncreators.magiceden.io\ndefault.s.magiceden.io\nflagr-prod.s.magiceden.io\nfluentd.s.magiceden.io\ninfrastructure.s.magiceden.io\nplatform.s.magiceden.io\nargo-workflows.s.magiceden.io\nmainframe.magiceden.io\ntemplate-proj-prod.s.magiceden.io\nwww.magiceden.io\nwk-notary-prod.magiceden.io\ncloudflare-remote.s.magiceden.io\npreview-39922.s.magiceden.io\nrpc-nlb.infra.magiceden.io\ntigera-operator.s.magiceden.io\nadminhub.magiceden.io\ncommunity.magiceden.io\ndemo-app.s.magiceden.io\nkube-node-lease.s.magiceden.io\nmagic-service-ns.s.magiceden.io\npresale-staging.magiceden.io\nsol-rpc.magiceden.io\ncontenthub.magiceden.io\ncorpo.magiceden.io\nwallet.magiceden.io\npolygon.magiceden.io\npresale.magiceden.io\npreview-39588.s.magiceden.io\ncrossplane-system.s.magiceden.io\nelectrs-rpc.magiceden.io\nistio-operator.s.magiceden.io\nknative-serving.s.magiceden.io\nnextjs-migration.s.magiceden.io\npl.magiceden.io\ndd.magiceden.io\ndocs-wallet.magiceden.io\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:08:57.863832"
+}

@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "saytechnologies.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.saytechnologies.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-d764b74c808d37bd.txt",
+  "started_at": "2026-12-22T00:52:36.900597",
+  "exit_code": 0,
+  "stdout": "shared-assets.prod2.saytechnologies.com\nbroker-assets.saytechnologies.com\nlegal-proxy.saytechnologies.com\nsso.prod2.saytechnologies.com\ntabulation-reports.saytechnologies.com\nviewer.saytechnologies.com\nvoting-alt.saytechnologies.com\nvoting.saytechnologies.com\nissuerportal.saytechnologies.com\nassets.saytechnologies.com\nelection-reports.saytechnologies.com\nissuer.saytechnologies.com\nnatedogg.prod2.saytechnologies.com\nnexus.prod2.saytechnologies.com\nportal.saytechnologies.com\nprivacy.saytechnologies.com\ndocs.saytechnologies.com\nmissioncontrol-prod2.saytechnologies.com\nregulated-documents.saytechnologies.com\nmaterials.saytechnologies.com\nbrokerportal.saytechnologies.com\nconsumerapi.saytechnologies.com\npreferences.saytechnologies.com\nwww.saytechnologies.com\npay.saytechnologies.com\nshare-range-analysis.saytechnologies.com\napp.saytechnologies.com\nauth.saytechnologies.com\nbrokers.prod2.saytechnologies.com\nvoting-prod2.saytechnologies.com\nmeeting-attendance.saytechnologies.com\nmissioncontrol-alt.saytechnologies.com\nvote.saytechnologies.com\nwwwproxy.saytechnologies.com\napi.prod2.saytechnologies.com\nbulk-uploads.saytechnologies.com\ndoc.saytechnologies.com\nissuer-alt.saytechnologies.com\nmc-profile-pictures.saytechnologies.com\nmissioncontrol-temp.saytechnologies.com\nmissioncontrol.saytechnologies.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T00:53:14.446020"
+}

@@ -1,0 +1,16 @@
+bybit-test-1.bybit.tr
+file-prod.bybit.tr
+www.bybit.tr
+i.bybit.tr
+api2.bybit.tr
+file-devtest.bybit.tr
+unify-test-3.bybit.tr
+stream.bybit.tr
+announcements.bybit.tr
+app.bybit.tr
+learn.bybit.tr
+file-testnet.bybit.tr
+unify-test-1.bybit.tr
+unify-test-2.bybit.tr
+api.bybit.tr
+static.bybit.tr

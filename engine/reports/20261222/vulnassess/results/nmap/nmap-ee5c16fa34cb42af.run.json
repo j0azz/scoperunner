@@ -1,0 +1,22 @@
+{
+  "command": [
+    "nmap",
+    "-Pn",
+    "-sV",
+    "-oX",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/nmap/nmap-ee5c16fa34cb42af.xml",
+    "-iL",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/inputs/nmap-ee5c16fa34cb42af.txt"
+  ],
+  "exit_code": 0,
+  "stdout": "Starting Nmap 7.991 ( https://nmap.org ) at 2026-12-22 01:20 -0300\nNmap done: 0 IP addresses (0 hosts up) scanned in 5.53 seconds\n",
+  "stderr": "Failed to resolve \"agent-api.fs-mark.testlab.corporatetools.com\".\nWARNING: No targets were specified, so 0 hosts scanned.\n",
+  "status": "done",
+  "tool": "nmap",
+  "targets": [
+    "agent-api.fs-mark.testlab.corporatetools.com"
+  ],
+  "target_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/inputs/nmap-ee5c16fa34cb42af.txt",
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/nmap/nmap-ee5c16fa34cb42af.xml",
+  "updated_at": "2026-12-22T01:20:38.341339"
+}

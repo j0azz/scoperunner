@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "ctccal.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.ctccal.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-e78e1257c3c2d1c8.txt",
+  "started_at": "2026-12-22T01:00:10.432655",
+  "exit_code": 0,
+  "stdout": "www.ctctestinfo.ctccal.com\nwww.rds.ctccal.com\nwww.ctccal.com\nclerk.ctccal.com\nctcinfo.ctccal.com\nctctestinfo.ctccal.com\nmarketing.ctccal.com\nrds.ctccal.com\nmail.ctccal.com\naccounts.ctccal.com\nwww.ctcinfo.ctccal.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:00:44.410603"
+}

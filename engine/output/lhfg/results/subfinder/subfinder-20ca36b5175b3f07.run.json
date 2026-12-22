@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "unreal-agents.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.unreal-agents.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-20ca36b5175b3f07.txt",
+  "started_at": "2026-12-22T01:06:01.092617",
+  "exit_code": 0,
+  "stdout": "anthropic-chat-widget-expriment-1245583.unreal-agents.com\nwww.advisor.unreal-agents.com\nwww.img.unreal-agents.com\nwww.unreal-agents.com\nwww.tools.unreal-agents.com\nadvisor.unreal-agents.com\nstore.unreal-agents.com\nsys.unreal-agents.com\ntools.unreal-agents.com\nwavecell.unreal-agents.com\nwww.txt.unreal-agents.com\nwww.hooks.unreal-agents.com\napi.unreal-agents.com\nhooks.unreal-agents.com\nimg.unreal-agents.com\nmy-horatiu-test.unreal-agents.com\nplatform.unreal-agents.com\ntxt.unreal-agents.com\nwww.sys.unreal-agents.com\nmcp.unreal-agents.com\nwww.wavecell.unreal-agents.com\nwww.my-horatiu-test.unreal-agents.com\nwww.mcp.unreal-agents.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:06:32.468287"
+}

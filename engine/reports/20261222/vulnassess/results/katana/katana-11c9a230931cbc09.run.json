@@ -1,0 +1,19 @@
+{
+  "command": [
+    "katana",
+    "-list",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/inputs/katana-11c9a230931cbc09.txt",
+    "-silent",
+    "-jsonl",
+    "-o",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/katana/katana-11c9a230931cbc09.jsonl"
+  ],
+  "status": "running",
+  "tool": "katana",
+  "targets": [
+    "registeredagentsinc.com"
+  ],
+  "target_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/inputs/katana-11c9a230931cbc09.txt",
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/katana/katana-11c9a230931cbc09.jsonl",
+  "started_at": "2026-12-22T01:26:08.376048"
+}

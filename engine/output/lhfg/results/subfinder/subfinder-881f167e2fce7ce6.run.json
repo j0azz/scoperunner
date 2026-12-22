@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "grindr.io",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.grindr.io"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-881f167e2fce7ce6.txt",
+  "started_at": "2026-12-22T01:03:13.494777",
+  "exit_code": 0,
+  "stdout": "alpha.grindr.io\ndev.grindr.io\nmartech-assets.dev2.grindr.io\nmlops-sensitive.grindr.io\nadmin-k8s.prod.grindr.io\nai.grindr.io\ncdc-connect.dev2.grindr.io\nspammer.dsci.grindr.io\ntraefik-proxy-private.dev2.grindr.io\nk8s-jenkins-abc.prod.grindr.io\ndev2.grindr.io\notlp.security.grindr.io\nprod2.grindr.io\ntraefik-proxy-blue-private.dev2.grindr.io\nlegal-agreements.dev2.grindr.io\nsecurity.grindr.io\ntraefik-proxy-public.dev2.grindr.io\nvpn.preprod.dev.grindr.io\nmlops-nonsensitive.grindr.io\ntraefik-proxy-private.prod2.grindr.io\nneo-k8s.prod.grindr.io\nastro.prod.grindr.io\notlp.prod2.grindr.io\nplatform.grindr.io\nairflow-beta-master.dsci.grindr.io\nconsul.dev2.grindr.io\nlegal-agreements.prod2.grindr.io\nvpn.platform.grindr.io\npresence-direct.prod.grindr.io\npartnervpn.platform.grindr.io\nprod.grindr.io\nwww-assets.prod2.grindr.io\nproxy-abc.prod.grindr.io\nmartech-assets.prod2.grindr.io\nsammies.dev2.grindr.io\ntraefik-proxy-private.uw2-prod2.grindr.io\nconsul.prod2.grindr.io\nuw2-prod2.grindr.io\nwebhook.security.grindr.io\nwww-assets.dev2.grindr.io\ncloudera-manager.dsci.grindr.io\njira-triage-agent.security.grindr.io\ntraefik-private.platform.grindr.io\ntraefik-private.prod2.grindr.io\nsuperset.dsci.grindr.io\ncdc-connect.prod2.grindr.io\nconsul.uw2-prod2.grindr.io\nvpn.dsci.grindr.io\nvpn.prod.grindr.io\nweb-static.dev2.grindr.io\nhue.dsci.grindr.io\nvpn.security.grindr.io\nvpn.uw2-prod2.grindr.io\nwww.prod2.grindr.io\njenkins.dev.grindr.io\nweb.grindr.io\napi.dev2.grindr.io\ntraefik-proxy-blue-public.dev2.grindr.io\nhealth.grindr.io\nwebrt.hub.grindr.io\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:03:45.044368"
+}

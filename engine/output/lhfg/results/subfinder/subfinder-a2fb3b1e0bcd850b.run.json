@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "line-of-credit.koho.ca",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.line-of-credit.koho.ca"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-a2fb3b1e0bcd850b.txt",
+  "started_at": "2026-12-22T00:55:42.305051",
+  "exit_code": 0,
+  "stdout": "secure.line-of-credit.koho.ca\nwww.line-of-credit.koho.ca\nclick.email.line-of-credit.koho.ca\ncloud.email.line-of-credit.koho.ca\nimage.email.line-of-credit.koho.ca\nview.email.line-of-credit.koho.ca\nwwweks.line-of-credit.koho.ca\ngtm.line-of-credit.koho.ca\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T00:56:44.426955"
+}

@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "8x8.studio",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.8x8.studio"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-2c85da77cf711d02.txt",
+  "started_at": "2026-12-22T01:06:20.736496",
+  "exit_code": 0,
+  "stdout": "p.dev.8x8.studio\nstage.8x8.studio\ndeploy-ops.8x8.studio\nimg.8x8.studio\np.stage.8x8.studio\nmail.stage.8x8.studio\nwww.dev.8x8.studio\nwww.stage.8x8.studio\ndeploy-ops.dev.8x8.studio\ndeploy-ops.preview.8x8.studio\nhristo.dev.8x8.studio\nimg.stage.8x8.studio\np.preview.8x8.studio\npreview.8x8.studio\ntollgate.8x8.studio\nmail.dev.8x8.studio\ncanary.8x8.studio\ncanary.preview.8x8.studio\nimg.preview.8x8.studio\np.8x8.studio\nhooks.8x8.studio\nwidget.8x8.studio\ncanary.stage.8x8.studio\ndeploy-ops.stage.8x8.studio\ndev.8x8.studio\nimg.dev.8x8.studio\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:06:52.147116"
+}

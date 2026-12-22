@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "mercadolibre.com.ve",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.mercadolibre.com.ve"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-aa7bbde12a9dd798.txt",
+  "started_at": "2026-12-22T00:58:07.789764",
+  "exit_code": 0,
+  "stdout": "dns3.mercadolibre.com.ve\nperfil.mercadolibre.com.ve\nlistado.mercadolibre.com.ve\nropa.mercadolibre.com.ve\nservicios.mercadolibre.com.ve\nlibros.mercadolibre.com.ve\ncomputacion.mercadolibre.com.ve\nreproductores-dvd.mercadolibre.com.ve\nvehiculos-home.mercadolibre.com.ve\ninmueble.mercadolibre.com.ve\ncasa.mercadolibre.com.ve\npmssrv.mercadolibre.com.ve\nrticulo.mercadolibre.com.ve\nwww.articulo.mercadolibre.com.ve\ndns2.mercadolibre.com.ve\nretenciones.mercadolibre.com.ve\ndevelopers.mercadolibre.com.ve\npublicidad.mercadolibre.com.ve\nnegocio.mercadolibre.com.ve\nbuyingflow.mercadolibre.com.ve\nopinion.mercadolibre.com.ve\nfiesta-evento.mercadolibre.com.ve\ninstrumentos.mercadolibre.com.ve\ntuning.mercadolibre.com.ve\npa.mercadolibre.com.ve\ncarros.mercadolibre.com.ve\ninmuebles.mercadolibre.com.ve\nzapatos.mercadolibre.com.ve\nempresas.mercadolibre.com.ve\nmp3.mercadolibre.com.ve\npublicar.mercadolibre.com.ve\ndns4.mercadolibre.com.ve\nmultidc.mercadolibre.com.ve\nvideojuegos.mercadolibre.com.ve\nmyaccount.mercadolibre.com.ve\nreviews.mercadolibre.com.ve\nquestions.mercadolibre.com.ve\nreputacion.mercadolibre.com.ve\nsse-server-1.realtime-prod.mercadolibre.com.ve\nofertas.mercadolibre.com.ve\nmediations.mercadolibre.com.ve\nmoto.mercadolibre.com.ve\nmotos.mercadolibre.com.ve\nnautica.mercadolibre.com.ve\nvehiculos.mercadolibre.com.ve\nomp.e.mercadolibre.com.ve\nforo.mercadolibre.com.ve\ndash-attributes-prod.mercadolibre.com.ve\ndeportes.mercadolibre.com.ve\ncarro.mercadolibre.com.ve\nvehiculo.mercadolibre.com.ve\nsmartad.mercadolibre.com.ve\nrealtime.mercadolibre.com.ve\nrealtime-dev.mercadolibre.com.ve\nfeedback.mercadolibre.com.ve\neshops.mercadolibre.com.ve\ndomssl.mercadolibre.com.ve\nmatt.mercadolibre.com.ve\nguia.mercadolibre.com.ve\naccountrecovery.mercadolibre.com.ve\ncompra.mercadolibre.com.ve\npmsapp.mercadolibre.com.ve\nreparacion-instalacion.mercadolibre.com.ve\nservicio.mercadolibre.com.ve\nmercadoclics.mercadolibre.com.ve\ntendencias.mercadolibre.com.ve\nelectronica.mercadolibre.com.ve\nhome-theaters.mercadolibre.com.ve\napartamento.mercadolibre.com.ve\ncelulares.mercadolibre.com.ve\ntelevisores.mercadolibre.com.ve\nappstore.mercadolibre.com.ve\nipod.mercadolibre.com.ve\nproductos.mercadolibre.com.ve\nvender.mercadolibre.com.ve\nservicios-home.mercadolibre.com.ve\nwww.mercadolibre.com.ve\npmstrk.mercadolibre.com.ve\nomptrans.e.mercadolibre.com.ve\nnavidad.mercadolibre.com.ve\nprofesional.mercadolibre.com.ve\nanalytics.mercadolibre.com.ve\nelectrodomesticos.mercadolibre.com.ve\napps.mercadolibre.com.ve\ncamaras.mercadolibre.com.ve\nclick1.mercadolibre.com.ve\nsyi.mercadolibre.com.ve\nhome.mercadolibre.com.ve\ninmuebles-home.mercadolibre.com.ve\nayuda.mercadolibre.com.ve\nmarketplace.mercadolibre.com.ve\ne.mercadolibre.com.ve\nrealtime-prod.mercadolibre.com.ve\ntienda.mercadolibre.com.ve\ncamaras-digitales.mercadolibre.com.ve\nenvios.mercadolibre.com.ve\nrealtime-test.mercadolibre.com.ve\nvendedores.mercadolibre.com.ve\ntelefonos.mercadolibre.com.ve\nauth.mercadolibre.com.ve\nregistration.mercadolibre.com.ve\ncoleccionables.mercadolibre.com.ve\narticulo.mercadolibre.com.ve\nhogar.mercadolibre.com.ve\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T00:58:43.113941"
+}

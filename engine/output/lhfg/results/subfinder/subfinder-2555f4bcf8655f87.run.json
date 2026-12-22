@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "nflximg.net",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.nflximg.net"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-2555f4bcf8655f87.txt",
+  "started_at": "2026-12-22T00:55:17.047557",
+  "exit_code": 0,
+  "stdout": "cdn9.nflximg.net\ndnm2.nflximg.net\ndnm3.nflximg.net\nhelp.nflximg.net\ncdn3.nflximg.net\nso-s.nflximg.net\ndnmt5.nflximg.net\njobsite-staging.nflximg.net\ndnm1.nflximg.net\nso-s-0.nflximg.net\nart-1.nflximg.net\ncdn2.nflximg.net\ncdn.nflximg.net\ndnmt0.nflximg.net\nartwork.akam.nflximg.net\nadtech.nflximg.net\nso-s-4.nflximg.net\ndnmt9.nflximg.net\nart-s.nflximg.net\ncdn5.nflximg.net\ncdn6.nflximg.net\ndnmt8.nflximg.net\nso-s-7.nflximg.net\noldsecure.nflximg.net\ndnm8.nflximg.net\nso-s-5.nflximg.net\nscdn.nflximg.net\nart-2.nflximg.net\ncdn8.nflximg.net\nso-s-2.nflximg.net\ndnmt7.nflximg.net\nso-s-8.nflximg.net\nsecure-assets.nflximg.net\ndnmt6.nflximg.net\nart.nflximg.net\ndnmt4.nflximg.net\nsecure.cdn.nflximg.net\ndnm9.nflximg.net\ns-iko.nflximg.net\nart-2-s.nflximg.net\nso-s-6.nflximg.net\nwww3-ext-s.nflximg.net\nnrd.nflximg.net\ncdn0.nflximg.net\ncdn4.nflximg.net\nwww1-ext.nflximg.net\nart-0-s.nflximg.net\ndnmt1.nflximg.net\nwww2-ext-s.nflximg.net\njobsite.nflximg.net\njobs.nflximg.net\ndnm.nflximg.net\ndnmt.nflximg.net\ncdn1.nflximg.net\ndnm4.nflximg.net\ndnm0.nflximg.net\ntp-s.nflximg.net\nwww3-ext.nflximg.net\ndnmt3.nflximg.net\nae.nflximg.net\ndnm5.nflximg.net\ndnm7.nflximg.net\niko.nflximg.net\nwww1-ext-s.nflximg.net\nwww2-ext.nflximg.net\nsha2.san.akam.nflximg.net\nart-s-test.nflximg.net\nart-cold-s.nflximg.net\nso-s-9.nflximg.net\ndnmt2.nflximg.net\ndnm-z.nflximg.net\nart-0.nflximg.net\nart-1-s.nflximg.net\ndnm6.nflximg.net\nart-test.nflximg.net\ndefcontent-secure-assets.nflximg.net\ncdn7.nflximg.net\nso-s-3.nflximg.net\nart-cold.nflximg.net\nso-s-1.nflximg.net\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T00:55:52.164786"
+}

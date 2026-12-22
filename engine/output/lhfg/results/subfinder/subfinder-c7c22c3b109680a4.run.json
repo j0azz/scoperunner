@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "intomore.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.intomore.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-c7c22c3b109680a4.txt",
+  "started_at": "2026-12-22T01:03:25.592873",
+  "exit_code": 0,
+  "stdout": "i.intomore.com\ntest.intomore.com\nwww1.intomore.com\nwww.cms.intomore.com\nwww.newsletter.intomore.com\no963.em.community.intomore.com\ncmsg.test.intomore.com\nmedias.intomore.com\ncms-bypass.intomore.com\ncms.test.intomore.com\nrum.intomore.com\niom.intomore.com\nnewsletter.intomore.com\nwww.intomore.com\ncms7.intomore.com\nwww.i.intomore.com\ncms.intomore.com\ntollbit.intomore.com\nwww.tollbit.intomore.com\ntesth.intomore.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:04:06.374609"
+}

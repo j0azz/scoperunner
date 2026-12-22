@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "int.remitly.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.int.remitly.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-2fae34727cfc26f4.txt",
+  "started_at": "2026-12-22T00:55:52.261957",
+  "exit_code": 0,
+  "stdout": "brendan-webflow.infra.int.remitly.com\necho-cloudfront.int.remitly.com\nmtls-test.infra.int.remitly.com\ntest-cdn.infra.int.remitly.com\nfastlane.int.remitly.com\nvpn-bk.int.remitly.com\nvpn-pa-bk.int.remitly.com\nvpn-pa.int.remitly.com\nvpn.int.remitly.com\nwww.test-cdn.infra.int.remitly.com\nmembership-landing.int.remitly.com\nmetrics.int.remitly.com\nauth0-backend.infra.int.remitly.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T00:56:36.156577"
+}

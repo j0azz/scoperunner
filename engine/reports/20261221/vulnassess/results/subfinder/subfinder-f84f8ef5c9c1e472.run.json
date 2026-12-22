@@ -1,0 +1,19 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "meeshosupply.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "exit_code": 0,
+  "stdout": "admin.meeshosupply.com\nfarmiso.meeshosupply.com\n_dmarc.smtp.secureserver.net.meeshosupply.com\nsupplier.meeshosupply.com\nwww.meeshosupply.com\nmailstore1.secureserver.net.meeshosupply.com\nsecureserver.net.meeshosupply.com\n_mta-sts.smtp.secureserver.net.meeshosupply.com\n_dmarc.mailstore1.secureserver.net.meeshosupply.com\nsmtp.secureserver.net.meeshosupply.com\n_mta-sts.mailstore1.secureserver.net.meeshosupply.com\nstatic.meeshosupply.com\n",
+  "stderr": "",
+  "tool": "subfinder",
+  "targets": [
+    "*.meeshosupply.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261221/vulnassess/results/subfinder/subfinder-f84f8ef5c9c1e472.txt",
+  "updated_at": "2026-12-22T00:13:21.207545"
+}

@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "coupons.kiwi.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.coupons.kiwi.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-266e6573007729bf.txt",
+  "started_at": "2026-12-22T01:03:45.153041",
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:04:16.660210"
+}

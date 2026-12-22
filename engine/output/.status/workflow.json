@@ -1,0 +1,70 @@
+{
+  "run_id": "8928635c3c",
+  "scope": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/assets",
+  "recon_mode": "passive",
+  "updated_at": "2026-12-22T01:31:44.574781",
+  "sessions": [],
+  "subtasks": {},
+  "stages": {
+    "discovery": {
+      "status": "queued",
+      "current_task": "interrupted; resumable",
+      "session": null,
+      "exit_code": null,
+      "log_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/logs/discovery_20261222_013112.log",
+      "command": "export PATH=/home/kali/.local/share/bountyflow/venv/bin:$PATH; /home/kali/.local/share/bountyflow/venv/bin/python /mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/radar.py 2>&1 | tee /mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/logs/discovery_20261222_013112.log",
+      "started_at": "2026-12-22T01:31:13.143094",
+      "finished_at": null
+    },
+    "recon": {
+      "status": "queued",
+      "current_task": "interrupted; resumable",
+      "session": null,
+      "exit_code": null,
+      "log_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/logs/recon_20261222_013113.log",
+      "command": "export PATH=/home/kali/.local/share/bountyflow/venv/bin:$PATH; /home/kali/.local/share/bountyflow/venv/bin/python /mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/recon.py /mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/assets --once --mode passive --resume 2>&1 | tee /mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/logs/recon_20261222_013113.log",
+      "started_at": "2026-12-22T01:31:14.193841",
+      "finished_at": null
+    },
+    "lhfg": {
+      "status": "queued",
+      "current_task": "interrupted; resumable",
+      "session": null,
+      "exit_code": null,
+      "log_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/logs/lhfg_20261222_013114.log",
+      "command": "export PATH=/home/kali/.local/share/bountyflow/venv/bin:$PATH; /home/kali/.local/share/bountyflow/venv/bin/python /mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/lhfg.py /mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/assets 2>&1 | tee /mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/logs/lhfg_20261222_013114.log",
+      "started_at": "2026-12-22T01:31:14.495060",
+      "finished_at": null
+    },
+    "vulnassess": {
+      "status": "queued",
+      "current_task": "interrupted; resumable",
+      "session": null,
+      "exit_code": null,
+      "log_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/logs/vulnassess_20261222_013114.log",
+      "command": "export PATH=/home/kali/.local/share/bountyflow/venv/bin:$PATH; /home/kali/.local/share/bountyflow/venv/bin/python /mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/vulnassess.py /mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/assets 2>&1 | tee /mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/logs/vulnassess_20261222_013114.log",
+      "started_at": "2026-12-22T01:31:14.893214",
+      "finished_at": null
+    },
+    "codesec": {
+      "status": "queued",
+      "current_task": "waiting for completed dependencies: recon",
+      "session": null,
+      "exit_code": null,
+      "log_file": null,
+      "command": null,
+      "started_at": null,
+      "finished_at": null
+    },
+    "report": {
+      "status": "queued",
+      "current_task": "waiting for completed dependencies: vulnassess, codesec",
+      "session": null,
+      "exit_code": null,
+      "log_file": null,
+      "command": null,
+      "started_at": null,
+      "finished_at": null
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "moobicast.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.moobicast.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-2ea3065bc8418057.txt",
+  "started_at": "2026-12-22T01:06:18.398846",
+  "exit_code": 0,
+  "stdout": "ix.moobicast.com\nkir.moobicast.com\nmlb-jenkins-64.moobicast.com\nwww.moobicast.com\nedm-devt.moobicast.com\nauth.moobicast.com\napi2.moobicast.com\nteleport.moobicast.com\nsmpp.moobicast.com\nai.moobicast.com\nemailer.moobicast.com\nmail.ix.moobicast.com\nauth-stag.moobicast.com\nlogin.moobicast.com\nauth2.moobicast.com\napp.moobicast.com\napps.moobicast.com\nwww.kir.moobicast.com\nv2c.moobicast.com\napp21.moobicast.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:06:49.872991"
+}

@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "meeshoapi.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.meeshoapi.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-90898c6d42a3f6c4.txt",
+  "started_at": "2026-12-22T00:51:43.241628",
+  "exit_code": 0,
+  "stdout": "affiliate-link-mee-bot.meeshoapi.com\nss-ep-int.meeshoapi.com\nprod.meeshoapi.com\npre-prod.meeshoapi.com\nsmtp.secureserver.net.meeshoapi.com\nbac-p-whatsapp-client-gcp.meeshoapi.com\nevents-web.meeshoapi.com\npreprod.meeshoapi.com\nprod-app-internal.meeshoapi.com\nprod-id.meeshoapi.com\nbac-p-whatsapp-client.meeshoapi.com\nprod-c.meeshoapi.com\nevents.meeshoapi.com\nss-ep.meeshoapi.com\nmailstore1.secureserver.net.meeshoapi.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T00:52:15.479774"
+}

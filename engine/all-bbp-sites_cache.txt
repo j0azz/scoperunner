@@ -1,0 +1,246 @@
+{
+  "schema": "bountyflow.programs.v1",
+  "updated_at": "2026-12-19T23:52:16.049855+00:00",
+  "check_interval_seconds": 300,
+  "sites": [
+    {
+      "name": "HackerOne",
+      "url": "https://hackerone.com/",
+      "public": "https://hackerone.com/programs",
+      "last_checked": "2026-12-19T23:52:16.049855+00:00",
+      "last_change": null,
+      "programs": [],
+      "discovery": {
+        "http_status": 404,
+        "accessible": false,
+        "source": "https://hackerone.com/programs",
+        "note": "Public discovery reached. Interactive/authenticated program data and exact scope require the platform's official API or manual import."
+      }
+    },
+    {
+      "name": "Bugcrowd",
+      "url": "https://www.bugcrowd.com/",
+      "public": "https://bugcrowd.com/engagements",
+      "last_checked": "2026-12-19T23:52:16.049855+00:00",
+      "last_change": "2026-12-19T23:52:16.049855+00:00",
+      "programs": [],
+      "discovery": {
+        "http_status": 200,
+        "accessible": true,
+        "source": "https://bugcrowd.com/engagements",
+        "note": "Public discovery reached. Interactive/authenticated program data and exact scope require the platform's official API or manual import."
+      }
+    },
+    {
+      "name": "Intigriti",
+      "url": "https://www.intigriti.com/",
+      "public": "https://app.intigriti.com/researcher/programs",
+      "last_checked": "2026-12-19T23:52:16.049855+00:00",
+      "last_change": "2026-12-19T23:52:16.049855+00:00",
+      "programs": [],
+      "discovery": {
+        "http_status": 200,
+        "accessible": true,
+        "source": "https://app.intigriti.com/researcher/programs",
+        "note": "Public discovery reached. Interactive/authenticated program data and exact scope require the platform's official API or manual import."
+      }
+    },
+    {
+      "name": "YesWeHack",
+      "url": "https://www.yeswehack.com/",
+      "public": "https://yeswehack.com/programs",
+      "last_checked": "2026-12-19T23:52:16.049855+00:00",
+      "last_change": "2026-12-19T23:52:16.049855+00:00",
+      "programs": [],
+      "discovery": {
+        "http_status": 200,
+        "accessible": true,
+        "source": "https://yeswehack.com/programs",
+        "note": "Public discovery reached. Interactive/authenticated program data and exact scope require the platform's official API or manual import."
+      }
+    },
+    {
+      "name": "Synack Red Team",
+      "url": "https://www.synack.com/",
+      "public": "https://www.synack.com/red-team/",
+      "last_checked": "2026-12-19T23:52:16.049855+00:00",
+      "last_change": "2026-12-19T23:52:16.049855+00:00",
+      "programs": [],
+      "discovery": {
+        "http_status": 200,
+        "accessible": true,
+        "source": "https://www.synack.com/red-team/",
+        "note": "Public discovery reached. Interactive/authenticated program data and exact scope require the platform's official API or manual import."
+      }
+    },
+    {
+      "name": "Open Bug Bounty",
+      "url": "https://www.openbugbounty.org/",
+      "public": "https://www.openbugbounty.org/bugbounty-list/",
+      "last_checked": "2026-12-19T23:52:16.049855+00:00",
+      "last_change": null,
+      "programs": [],
+      "discovery": {
+        "http_status": 403,
+        "accessible": false,
+        "source": "https://www.openbugbounty.org/bugbounty-list/",
+        "note": "Public discovery reached. Interactive/authenticated program data and exact scope require the platform's official API or manual import."
+      }
+    },
+    {
+      "name": "Huntr",
+      "url": "https://huntr.com/",
+      "public": "https://huntr.com/bounties",
+      "last_checked": "2026-12-19T23:52:16.049855+00:00",
+      "last_change": null,
+      "programs": [],
+      "discovery": {
+        "http_status": 404,
+        "accessible": false,
+        "source": "https://huntr.com/bounties",
+        "note": "Public discovery reached. Interactive/authenticated program data and exact scope require the platform's official API or manual import."
+      }
+    },
+    {
+      "name": "BountiExec",
+      "url": "https://bountiexec.com/",
+      "public": "https://bountiexec.com/programs",
+      "last_checked": "2026-12-19T23:52:16.049855+00:00",
+      "last_change": null,
+      "programs": [],
+      "discovery": {
+        "http_status": null,
+        "accessible": false,
+        "source": "https://bountiexec.com/programs",
+        "error": "ConnectError"
+      }
+    },
+    {
+      "name": "Cobalt",
+      "url": "https://www.cobalt.io/",
+      "public": "https://app.cobalt.io/programs",
+      "last_checked": "2026-12-19T23:52:16.049855+00:00",
+      "last_change": "2026-12-19T23:52:16.049855+00:00",
+      "programs": [],
+      "discovery": {
+        "http_status": 200,
+        "accessible": true,
+        "source": "https://app.cobalt.io/programs",
+        "note": "Public discovery reached. Interactive/authenticated program data and exact scope require the platform's official API or manual import."
+      }
+    },
+    {
+      "name": "HackenProof",
+      "url": "https://hackenproof.com/",
+      "public": "https://hackenproof.com/programs",
+      "last_checked": "2026-12-19T23:52:16.049855+00:00",
+      "last_change": "2026-12-19T23:52:16.049855+00:00",
+      "programs": [],
+      "discovery": {
+        "http_status": 200,
+        "accessible": true,
+        "source": "https://hackenproof.com/programs",
+        "note": "Public discovery reached. Interactive/authenticated program data and exact scope require the platform's official API or manual import."
+      }
+    },
+    {
+      "name": "Anthem",
+      "url": "https://pentester.ventures/",
+      "public": "https://pentester.ventures/bug-bounty-programs",
+      "last_checked": "2026-12-19T23:52:16.049855+00:00",
+      "last_change": null,
+      "programs": [],
+      "discovery": {
+        "http_status": null,
+        "accessible": false,
+        "source": "https://pentester.ventures/bug-bounty-programs",
+        "error": "ConnectError"
+      }
+    },
+    {
+      "name": "Immunefi",
+      "url": "https://immunefi.com/",
+      "public": "https://immunefi.com/bounty/",
+      "last_checked": "2026-12-19T23:52:16.049855+00:00",
+      "last_change": null,
+      "programs": [],
+      "discovery": {
+        "http_status": 404,
+        "accessible": false,
+        "source": "https://immunefi.com/bounty/",
+        "note": "Public discovery reached. Interactive/authenticated program data and exact scope require the platform's official API or manual import."
+      }
+    },
+    {
+      "name": "Code4rena",
+      "url": "https://code4rena.com/",
+      "public": "https://code4rena.com/audits",
+      "last_checked": "2026-12-19T23:52:16.049855+00:00",
+      "last_change": "2026-12-19T23:52:16.049855+00:00",
+      "programs": [],
+      "discovery": {
+        "http_status": 200,
+        "accessible": true,
+        "source": "https://code4rena.com/audits",
+        "note": "Public discovery reached. Interactive/authenticated program data and exact scope require the platform's official API or manual import."
+      }
+    },
+    {
+      "name": "Sherlock",
+      "url": "https://sherlock.xyz/",
+      "public": "https://audits.sherlock.xyz/contests",
+      "last_checked": "2026-12-19T23:52:16.049855+00:00",
+      "last_change": "2026-12-19T23:52:16.049855+00:00",
+      "programs": [],
+      "discovery": {
+        "http_status": 200,
+        "accessible": true,
+        "source": "https://audits.sherlock.xyz/contests",
+        "note": "Public discovery reached. Interactive/authenticated program data and exact scope require the platform's official API or manual import."
+      }
+    },
+    {
+      "name": "Cantina",
+      "url": "https://cantina.xyz/",
+      "public": "https://cantina.xyz/competitions",
+      "last_checked": "2026-12-19T23:52:16.049855+00:00",
+      "last_change": "2026-12-19T23:52:16.049855+00:00",
+      "programs": [],
+      "discovery": {
+        "http_status": 200,
+        "accessible": true,
+        "source": "https://cantina.xyz/competitions",
+        "note": "Public discovery reached. Interactive/authenticated program data and exact scope require the platform's official API or manual import."
+      }
+    },
+    {
+      "name": "BugRap",
+      "url": "https://bugrap.io/",
+      "public": "https://bugrap.io/programs",
+      "last_checked": "2026-12-19T23:52:16.049855+00:00",
+      "last_change": "2026-12-19T23:52:16.049855+00:00",
+      "programs": [],
+      "discovery": {
+        "http_status": 200,
+        "accessible": true,
+        "source": "https://bugrap.io/programs",
+        "note": "Public discovery reached. Interactive/authenticated program data and exact scope require the platform's official API or manual import."
+      }
+    },
+    {
+      "name": "Bounty Factory",
+      "url": "https://bountyfactory.io/",
+      "public": "https://bountyfactory.io/",
+      "last_checked": "2026-12-19T23:52:16.049855+00:00",
+      "last_change": "2026-12-19T23:52:16.049855+00:00",
+      "programs": [],
+      "discovery": {
+        "http_status": 200,
+        "accessible": true,
+        "source": "https://bountyfactory.io/",
+        "note": "Public discovery reached. Interactive/authenticated program data and exact scope require the platform's official API or manual import."
+      }
+    }
+  ],
+  "_discovery_digest": "bd7ede4e9414c10b267a4f9572dde7e48f0c20b6e4d8f7fffa0e269632ae8663"
+}

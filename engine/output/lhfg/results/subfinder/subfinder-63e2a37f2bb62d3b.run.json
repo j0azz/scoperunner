@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "maxbet.ro",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.maxbet.ro"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-63e2a37f2bb62d3b.txt",
+  "started_at": "2026-12-22T01:07:22.477340",
+  "exit_code": 0,
+  "stdout": "track.maxbet.ro\nweb.qa.betler.maxbet.ro\ndev-api-v2.maxbet.ro\nt-dev.maxbet.ro\ndev-api.maxbet.ro\nsports2-stage.maxbet.ro\nadmin.aff.maxbet.ro\ndev-affiliates.maxbet.ro\ndev-api-nwa.maxbet.ro\nretailer.maxbet.ro\no1288.em.info.maxbet.ro\nlanding1.maxbet.ro\nsuport.maxbet.ro\nnotificari.maxbet.ro\nstiri.maxbet.ro\ndemo.maxbet.ro\nweb.production.betler.maxbet.ro\nclickhouse.maxbet.ro\npayment.maxbet.ro\nstage-cms.maxbet.ro\nweb.stage.betler.maxbet.ro\nsports.maxbet.ro\nt.maxbet.ro\naffiliates.maxbet.ro\ndev-jackpot-backoffice.maxbet.ro\ndev-jackpot.maxbet.ro\nstage-api-v2.maxbet.ro\nweb.eph01.betler.maxbet.ro\npromo.maxbet.ro\npartners.maxbet.ro\ndev-be.maxbet.ro\ndev-new-ui.maxbet.ro\nrecord.aff.maxbet.ro\nweb.dev01.betler.maxbet.ro\ndemo-api.maxbet.ro\ndev-cms.maxbet.ro\nl.maxbet.ro\npayments.maxbet.ro\nurl8303.promo.maxbet.ro\nmail.maxbet.ro\n47974815.maxbet.ro\no1276.em.mail.maxbet.ro\nemail.maxbet.ro\ndev-payments.maxbet.ro\ncms.maxbet.ro\ndev-retailer-api.maxbet.ro\ndoc-front.maxbet.ro\nstage-api-external.maxbet.ro\nstage-jackpot-backoffice.maxbet.ro\nurl2603.r.maxbet.ro\napi.maxbet.ro\nlogin.aff.maxbet.ro\nstage-payment.maxbet.ro\ncapig.maxbet.ro\no1274.em.mail.maxbet.ro\nurl1436.notificari.maxbet.ro\np-dev.maxbet.ro\nwww.maxbet.ro\ntracker-pm2.maxbet.ro\napi-external.maxbet.ro\ncontent-prod.maxbet.ro\nstage.maxbet.ro\nu.maxbet.ro\nmaintenance.maxbet.ro\nm.maxbet.ro\nutils.maxbet.ro\nmedia.aff.maxbet.ro\nnotificari.t.maxbet.ro\nsilent-be.maxbet.ro\nstage-be.maxbet.ro\nactivate.maxbet.ro\nmaxim.maxbet.ro\ndev-api-external.maxbet.ro\njs.aff.maxbet.ro\nurl3421.r.maxbet.ro\nm-affiliates.maxbet.ro\nblog.maxbet.ro\nlp.maxbet.ro\nanalyticsmaxbet.maxbet.ro\ncashier.nonprod.maxbet.ro\ndemo-cms.maxbet.ro\ndev-casino-api.maxbet.ro\ndev-payment.maxbet.ro\nblog-new.maxbet.ro\ndev-casino-api-ws.maxbet.ro\ndev-feat.maxbet.ro\njackpot.maxbet.ro\njackpot-backoffice.maxbet.ro\nqa-be.maxbet.ro\nr.maxbet.ro\nretailer-api.maxbet.ro\ndev.maxbet.ro\nstatic.maxbet.ro\n47974815.promo.maxbet.ro\ncontent-nonprod.maxbet.ro\ndev-retailer.maxbet.ro\nproxy.maxbet.ro\nstage-api.maxbet.ro\nstage-be.on.maxbet.ro\nsports2.maxbet.ro\ncashier.prod.maxbet.ro\nstage-api-nwa.maxbet.ro\nstage-jackpot.maxbet.ro\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:08:02.650073"
+}

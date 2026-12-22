@@ -1,0 +1,17 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "vercel.app",
+    "-silent",
+    "-all"
+  ],
+  "error": "subfinder is missing; automatic installation failed (exit 1); see installer output above",
+  "status": "failed",
+  "tool": "subfinder",
+  "targets": [
+    "*.vercel.app"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261221/vulnassess/results/subfinder/subfinder-dfc7cfb46796306d.txt",
+  "updated_at": "2026-12-21T23:28:35.364433"
+}

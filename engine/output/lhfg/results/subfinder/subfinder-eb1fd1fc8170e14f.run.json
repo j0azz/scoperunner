@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "boredapeyachtclub.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.boredapeyachtclub.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-eb1fd1fc8170e14f.txt",
+  "started_at": "2026-12-22T01:08:17.064445",
+  "exit_code": 0,
+  "stdout": "madeby.boredapeyachtclub.com\nassets.boredapeyachtclub.com\ncdn.boredapeyachtclub.com\nkingsaladeen.boredapeyachtclub.com\nmail.boredapeyachtclub.com\nopenhouse.boredapeyachtclub.com\nstonrok.boredapeyachtclub.com\nuchi.boredapeyachtclub.com\nbmw.boredapeyachtclub.com\ncigars.boredapeyachtclub.com\nkingsaladeenworldcup.boredapeyachtclub.com\nmanifests.boredapeyachtclub.com\nstore.boredapeyachtclub.com\nswflag.boredapeyachtclub.com\ntickets.boredapeyachtclub.com\napefestsurvey.boredapeyachtclub.com\neth.boredapeyachtclub.com\nnfclisbon.boredapeyachtclub.com\nwww.boredapeyachtclub.com\nimg.boredapeyachtclub.com\nog.boredapeyachtclub.com\nauth.boredapeyachtclub.com\nstage-cdn.boredapeyachtclub.com\n3dmodels.boredapeyachtclub.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:09:17.865711"
+}

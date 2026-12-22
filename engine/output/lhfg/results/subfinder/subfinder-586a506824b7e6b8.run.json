@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "dynsystem.kr",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.dynsystem.kr"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-586a506824b7e6b8.txt",
+  "started_at": "2026-12-22T00:52:37.166790",
+  "exit_code": 0,
+  "stdout": "student-csat.dynsystem.kr\nwww.dynsystem.kr\nlive2.dynsystem.kr\nlive3.dynsystem.kr\nlive5.dynsystem.kr\nlivefaq.dynsystem.kr\nstudent.dynsystem.kr\nluckydraw.dynsystem.kr\nlive4.dynsystem.kr\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T00:53:13.553106"
+}

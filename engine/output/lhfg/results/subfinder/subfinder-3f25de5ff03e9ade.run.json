@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "dev2.grindr.io",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.dev2.grindr.io"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-3f25de5ff03e9ade.txt",
+  "started_at": "2026-12-22T01:03:37.032733",
+  "exit_code": 0,
+  "stdout": "sammies.dev2.grindr.io\nwww-assets.dev2.grindr.io\ntraefik-proxy-blue-private.dev2.grindr.io\ntraefik-proxy-private.dev2.grindr.io\ncdc-connect.dev2.grindr.io\nlegal-agreements.dev2.grindr.io\nconsul.dev2.grindr.io\nmartech-assets.dev2.grindr.io\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:04:09.257595"
+}

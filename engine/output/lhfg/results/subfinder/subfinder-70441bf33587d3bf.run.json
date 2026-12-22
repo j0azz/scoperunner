@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "nflxext.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.nflxext.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-70441bf33587d3bf.txt",
+  "started_at": "2026-12-22T00:55:01.259894",
+  "exit_code": 0,
+  "stdout": "ncds.test.nflxext.com\nmail.games.nflxext.com\ncdn3.nflxext.com\ngames.nflxext.com\nhelp.nflxext.com\nwww.assets.nflxext.com\nassets-atv.nflxext.com\nwebvtt.nflxext.com\nassets.nflxext.com\nncds-sha1.nflxext.com\nmail.assets.nflxext.com\ncdn2.nflxext.com\nwww.games.nflxext.com\ncdn1.nflxext.com\natv.assets.nflxext.com\ncdn.nflxext.com\nwebvtt-s.nflxext.com\ncodex.nflxext.com\nassets-sha1.nflxext.com\nncds.nflxext.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T00:56:03.801747"
+}

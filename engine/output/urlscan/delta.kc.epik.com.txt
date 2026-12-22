@@ -1,0 +1,123 @@
+{
+  "results": [
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "delta.kc.epik.com"
+        },
+        "page": {
+          "url": "delta.kc.epik.com/cgi-sys/defaultwebpage.cgi"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "delta.kc.epik.com",
+        "apexDomain": "epik.com",
+        "time": "2026-12-15T06:31:34.189Z",
+        "uuid": "01a27866-18b3-772c-9c40-0f71dce81210",
+        "url": "https://delta.kc.epik.com/"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 40624,
+        "encodedDataLength": 27378,
+        "requests": 8
+      },
+      "page": {
+        "country": "US",
+        "server": "LiteSpeed",
+        "redirected": "same-domain",
+        "ip": "66.223.49.29",
+        "apexDomainAgeDays": 5011,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Default Web Site Page",
+        "url": "https://delta.kc.epik.com/cgi-sys/defaultwebpage.cgi",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 49,
+        "ptr": "delta.kc.dedicatedserverwebhosting.com",
+        "domainAgeDays": 1544,
+        "tlsValidFrom": "2026-10-26T14:17:21.000Z",
+        "domain": "delta.kc.epik.com",
+        "apexDomain": "epik.com",
+        "asnname": "EPIK-LLC - Epik LLC, US",
+        "asn": "AS394456",
+        "tlsIssuer": "YR1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a27866-18b3-772c-9c40-0f71dce81210",
+      "_score": null,
+      "sort": [
+        1797316294189,
+        "01a27866-18b3-772c-9c40-0f71dce81210"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a27866-18b3-772c-9c40-0f71dce81210/",
+      "screenshot": "https://urlscan.io/screenshots/01a27866-18b3-772c-9c40-0f71dce81210.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "delta.kc.epik.com"
+        },
+        "page": {
+          "url": "delta.kc.epik.com/cgi-sys/defaultwebpage.cgi"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "delta.kc.epik.com",
+        "apexDomain": "epik.com",
+        "time": "2026-12-15T06:30:59.169Z",
+        "uuid": "01a27865-96bb-7539-aae9-cdf2e3b2a89c",
+        "url": "https://delta.kc.epik.com/"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 51016,
+        "encodedDataLength": 32390,
+        "requests": 9
+      },
+      "page": {
+        "country": "US",
+        "server": "LiteSpeed",
+        "redirected": "same-domain",
+        "ip": "66.223.49.29",
+        "apexDomainAgeDays": 5011,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Default Web Site Page",
+        "url": "https://delta.kc.epik.com/cgi-sys/defaultwebpage.cgi",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 49,
+        "ptr": "delta.kc.dedicatedserverwebhosting.com",
+        "domainAgeDays": 1544,
+        "tlsValidFrom": "2026-10-26T14:17:21.000Z",
+        "domain": "delta.kc.epik.com",
+        "apexDomain": "epik.com",
+        "asnname": "EPIK-LLC - Epik LLC, US",
+        "asn": "AS394456",
+        "tlsIssuer": "YR1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a27865-96bb-7539-aae9-cdf2e3b2a89c",
+      "_score": null,
+      "sort": [
+        1797316259169,
+        "01a27865-96bb-7539-aae9-cdf2e3b2a89c"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a27865-96bb-7539-aae9-cdf2e3b2a89c/",
+      "screenshot": "https://urlscan.io/screenshots/01a27865-96bb-7539-aae9-cdf2e3b2a89c.png"
+    }
+  ],
+  "total": 2,
+  "took": 49,
+  "has_more": false,
+  "search_date_limit_days": 30
+}

@@ -1,0 +1,8 @@
+auth.8x8.id
+bumpt.8x8.id
+chatapps.8x8.id
+contacts.8x8.id
+lookup.8x8.id
+sms.8x8.id
+verify.8x8.id
+wavecellapi.8x8.id

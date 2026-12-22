@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "mercadopago.cl",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.mercadopago.cl"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-55a39f8c61cc43e4.txt",
+  "started_at": "2026-12-22T00:57:09.889965",
+  "exit_code": 0,
+  "stdout": "blog.mercadopago.cl\nludospro.mercadopago.cl\nbeta.mercadopago.cl\nprod-cxwidget.mercadopago.cl\nauth.mercadopago.cl\nliveness.mercadopago.cl\noptout.mercadopago.cl\nmelidata.mercadopago.cl\nwww.mercadopago.cl\ng2.mercadopago.cl\npmstrk.mercadopago.cl\nanalytics.mercadopago.cl\nmatt.mercadopago.cl\ng.mercadopago.cl\nmultidc.mercadopago.cl\nregistration.mercadopago.cl\nayuda-test.mercadopago.cl\nlink.mercadopago.cl\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T00:58:10.890422"
+}

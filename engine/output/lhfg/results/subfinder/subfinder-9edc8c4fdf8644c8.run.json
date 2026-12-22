@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "khealth-test.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.khealth-test.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-9edc8c4fdf8644c8.txt",
+  "started_at": "2026-12-22T00:53:31.817232",
+  "exit_code": 0,
+  "stdout": "www.khealth-test.com\nmail.khealth-test.com\nmedical-conversation-apiu.k-test.khealth-test.com\nhvp-akeylessq.khealth-test.com\nwww.cape-assistant.khealth-test.com\napp-hhc247.khealth-test.com\nkas.khealth-test.com\nmail.k-dev.khealth-test.com\ndevs.khealth-test.com\nwww.api-akeyless.khealth-test.com\ndev.khealth-test.com\napp.k-dev.khealth-test.com\ntest-app.k-staging.khealth-test.com\nkmed.khealth-test.com\napp-hmh2473.khealth-test.com\nconf-akeyless.khealth-test.com\nmarketing-app-mayo.khealth-test.com\nwildcard.khealth-test.com\nwww.wildcard.khealth-test.com\nwww.wildcard.k-test.khealth-test.com\nstatic.khealth-test.com\ncape-assistant.khealth-test.com\nmarketing-app-mgb.khealth-test.com\ninfra-np.khealth-test.com\ninternalw.k-test.khealth-test.com\nwww.app-hmh247.khealth-test.com\nwww.app-hhc247.khealth-test.com\nauth.khealth-test.com\ninfra.khealth-test.com\ninternal.khealth-test.com\ninternal.k-test.khealth-test.com\nwww.rest-akeyless.khealth-test.com\ncape-assistantc.khealth-test.com\nwww.infra-np.khealth-test.com\ndescope.khealth-test.com\nui-akeyless.khealth-test.com\nwww.pages.khealth-test.com\nwildcard.k-dev.khealth-test.com\nwww.infra.khealth-test.com\nwildcard.k-test.khealth-test.com\nwww.wildcard.internal.k-dev.khealth-test.com\nwww.internal.k-dev.khealth-test.com\napp-hmh247.khealth-test.com\nhvp-akeyless.khealth-test.com\napi-akeyless.infra-np.khealth-test.com\nquestionnaire-intake.khealth-test.com\nwww.k-test.khealth-test.com\nwww.api-akeyless.infra-np.khealth-test.com\nwww.descope.khealth-test.com\nwww.internal.k-test.khealth-test.com\nregistry.gitlab.khealth-test.com\nrest-akeylesss.khealth-test.com\nconf-akeylesse.khealth-test.com\nui-akeylessc.khealth-test.com\nmarketing-app-hmh.khealth-test.com\nk-test.khealth-test.com\npages.khealth-test.com\nwww.cape-assistant.k-test.khealth-test.com\nwww.ui-akeyless.khealth-test.com\ncape-assistant.k-test.khealth-test.com\napi-akeyless.khealth-test.com\nk-dev.khealth-test.com\nk-dev7.khealth-test.com\ninternalc.k-dev.khealth-test.com\ngitlab.khealth-test.com\napi-akeylesso.khealth-test.com\nwww.conf-akeyless.khealth-test.com\nwww.dev.khealth-test.com\ndemo.khealth-test.com\ngeosteering.khealth-test.com\nmarketing-app-khealth.khealth-test.com\nplatforms.khealth-test.com\nmail.pages.khealth-test.com\nwildcard.internal.k-test.khealth-test.com\nwww.internal.khealth-test.com\ncape-assistantg.k-test.khealth-test.com\nmarketing-app-hhc.khealth-test.com\nwww.k-dev.khealth-test.com\nwww.staging.khealth-test.com\nrest-akeyless.khealth-test.com\nmail.k-test.khealth-test.com\nwww.hvp-akeyless.khealth-test.com\nwww.demo.khealth-test.com\nwww.auth.khealth-test.com\ninternal.k-dev.khealth-test.com\nmarketing-app-northwell.khealth-test.com\nquestionnaire-intake-intake.khealth-test.com\nwww.wildcard.k-dev.khealth-test.com\ndemoe.khealth-test.com\nwildcard.internal.k-dev.khealth-test.com\nwww.wildcard.internal.k-test.khealth-test.com\ntest-app.k-dev.khealth-test.com\nstaging.khealth-test.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T00:54:05.220397"
+}

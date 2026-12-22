@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "trip.biz",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.trip.biz"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-1625e6ecc95dd86e.txt",
+  "started_at": "2026-12-22T01:00:10.625143",
+  "exit_code": 0,
+  "stdout": "www.trip.biz\nau.trip.biz\nt.trip.biz\ntw.trip.biz\nchina.trip.biz\nin.trip.biz\nhk.trip.biz\nmy.trip.biz\nvn.trip.biz\nuk.trip.biz\nid.trip.biz\nopenapi.trip.biz\njp.trip.biz\nlinktrace.trip.biz\nconnect.trip.biz\nsg.trip.biz\nkr.trip.biz\nnephele.trip.biz\nconnector.trip.biz\nreport.trip.biz\nnl.trip.biz\nbr.trip.biz\nca.trip.biz\nph.trip.biz\nnz.trip.biz\ndesk.trip.biz\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:00:44.408103"
+}

@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "century21global.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.century21global.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-633fc63c6accdf76.txt",
+  "started_at": "2026-12-22T01:01:06.548259",
+  "exit_code": 0,
+  "stdout": "py.century21global.com\nwww.century21global.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:01:38.151653"
+}

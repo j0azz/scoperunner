@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "napoleongames.ro",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.napoleongames.ro"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-843a0172ff5bb098.txt",
+  "started_at": "2026-12-22T01:07:30.494291",
+  "exit_code": 0,
+  "stdout": "web.bigenv3.betler.napoleongames.ro\nweb.dev01.betler.napoleongames.ro\nweb.eph190226.betler.napoleongames.ro\nweb.gofast.betler.napoleongames.ro\nweb.l100326.betler.napoleongames.ro\nweb.load-25-39.betler.napoleongames.ro\nsuport.napoleongames.ro\nweb.bigenv0.betler.napoleongames.ro\nweb.e27112025.betler.napoleongames.ro\nweb.ephm202542.betler.napoleongames.ro\nweb.l230326.betler.napoleongames.ro\nweb.load.betler.napoleongames.ro\nweb.mig.betler.napoleongames.ro\ncashier.napoleongames.ro\ncashier.nonprod.napoleongames.ro\nweb.bigenv6.betler.napoleongames.ro\nweb.e11182025.betler.napoleongames.ro\nweb.qa.betler.napoleongames.ro\nweb.stage.betler.napoleongames.ro\nweb.ephm202546.betler.napoleongames.ro\ncashier.prod.napoleongames.ro\ncontent-nonprod.napoleongames.ro\ncontent-prod.napoleongames.ro\nweb.l160226.betler.napoleongames.ro\nweb.load1.betler.napoleongames.ro\nweb.load2.betler.napoleongames.ro\ndev.content-nonprod.napoleongames.ro\nweb.mig110726.betler.napoleongames.ro\nweb.production.betler.napoleongames.ro\nqa.content-nonprod.napoleongames.ro\nweb.bigenv7.betler.napoleongames.ro\nweb.e230226.betler.napoleongames.ro\nweb.e25112025.betler.napoleongames.ro\nweb.mig220526.betler.napoleongames.ro\nweb.06112025.betler.napoleongames.ro\nweb.l130426.betler.napoleongames.ro\nweb.l230226.betler.napoleongames.ro\nlp.napoleongames.ro\non.napoleongames.ro\nweb.bigenv9.betler.napoleongames.ro\nweb.mig090626.betler.napoleongames.ro\nwww.napoleongames.ro\nweb.jerm2.betler.napoleongames.ro\nweb.load202540.betler.napoleongames.ro\nweb.mig190126.betler.napoleongames.ro\nweb.mig02.betler.napoleongames.ro\nweb.sep25.betler.napoleongames.ro\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:08:35.642022"
+}

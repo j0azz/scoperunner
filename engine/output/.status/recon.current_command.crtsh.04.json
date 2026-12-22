@@ -1,0 +1,1 @@
+{"procedure": "crtsh", "status": "running", "targets": ["*.vercel.app"], "command": ["curl", "-s", "https://crt.sh/?q=%25.vercel.app&output=json"], "started_at": "2026-12-22T01:31:28.592800", "timestamp": "2026-12-22T01:31:28.592800"}

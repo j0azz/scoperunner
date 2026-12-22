@@ -1,0 +1,12 @@
+ordertransferapi.development.travix.com
+runwayapi-test.development.travix.com
+runwayapi.development.travix.com
+pricecomputation.development.travix.com
+voucherapi-old.development.travix.com
+adminservice-internal.development.travix.com
+api-test.development.travix.com
+maat.development.travix.com
+marginmetacost.development.travix.com
+rules-lib-app.development.travix.com
+api.development.travix.com
+inrule-catalog-internal.development.travix.com

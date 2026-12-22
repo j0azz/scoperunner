@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "easy.ac",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.easy.ac"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-37ea75956202ba97.txt",
+  "started_at": "2026-12-22T01:09:48.872884",
+  "exit_code": 0,
+  "stdout": "dashboard.easy.ac\nwww.easy.ac\nsupport.easy.ac\ndev.easy.ac\nconnect.easy.ac\nstatus.easy.ac\nportals-cdn.easy.ac\nimg.easy.ac\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:10:19.632131"
+}

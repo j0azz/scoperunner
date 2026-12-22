@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "governorofpoker.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.governorofpoker.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-828e27c517c90d35.txt",
+  "started_at": "2026-12-22T00:54:27.432421",
+  "exit_code": 0,
+  "stdout": "couponadmin.governorofpoker.com\nforum.governorofpoker.com\ntracking.governorofpoker.com\nverify.governorofpoker.com\ntest.governorofpoker.com\nwww.governorofpoker.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T00:54:59.747313"
+}

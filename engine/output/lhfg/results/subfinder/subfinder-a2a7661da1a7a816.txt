@@ -1,0 +1,10 @@
+api.demo.rekap.8x8.com
+api.rekap.8x8.com
+api.stage.rekap.8x8.com
+api.stage2.rekap.8x8.com
+attendee-api-stage.rekap.8x8.com
+attendee-prod-api.rekap.8x8.com
+attendee-prod-vpn.rekap.8x8.com
+attendee-stage.rekap.8x8.com
+auth.rekap.8x8.com
+auth.stage.rekap.8x8.com

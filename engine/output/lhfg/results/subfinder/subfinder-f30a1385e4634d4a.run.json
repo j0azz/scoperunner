@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "sheingsp.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.sheingsp.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-f30a1385e4634d4a.txt",
+  "started_at": "2026-12-22T01:09:07.231894",
+  "exit_code": 0,
+  "stdout": "br.sheingsp.com\nth.sheingsp.com\nus.sheingsp.com\ncn.sheingsp.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:09:38.535860"
+}

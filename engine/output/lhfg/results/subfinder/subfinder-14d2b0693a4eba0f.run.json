@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "bancoplata.mx",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.bancoplata.mx"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-14d2b0693a4eba0f.txt",
+  "started_at": "2026-12-22T00:51:58.246824",
+  "exit_code": 0,
+  "stdout": "3ds.bancoplata.mx\nauth-beta.bancoplata.mx\nevent.bancoplata.mx\nir.bancoplata.mx\npay.bancoplata.mx\nsandbox.bancoplata.mx\nsentry.bancoplata.mx\nwww-empresa-beta.bancoplata.mx\nbeta-3ds.bancoplata.mx\nsummit.bancoplata.mx\nwww-sandbox.bancoplata.mx\nqa-interview.bancoplata.mx\nbase.bancoplata.mx\ncareers.bancoplata.mx\ndesign.bancoplata.mx\ndespegar.bancoplata.mx\ndifiere-beta.bancoplata.mx\noauth-beta.bancoplata.mx\nor.bancoplata.mx\nwww-auth-beta.bancoplata.mx\nbeta.bancoplata.mx\noauth.bancoplata.mx\ntracking.ib31680.bancoplata.mx\nwww-bancong.bancoplata.mx\ncerts.bancoplata.mx\ndifiere.bancoplata.mx\nor-beta.bancoplata.mx\npay-beta.bancoplata.mx\nbancong.bancoplata.mx\nfr.bancoplata.mx\nrefiere.bancoplata.mx\nwww-beta.bancoplata.mx\nauth.bancoplata.mx\nempresa.bancoplata.mx\nauth-prime.bancoplata.mx\ncareer.bancoplata.mx\nhistory.bancoplata.mx\nprime.bancoplata.mx\nwhiteboard.bancoplata.mx\nwww.bancoplata.mx\ntest-cert.bancoplata.mx\ncerts-beta.bancoplata.mx\nmock-beta.bancoplata.mx\nwww-banco.bancoplata.mx\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T00:52:30.754649"
+}

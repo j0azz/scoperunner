@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "prod.cloud.netflix.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.prod.cloud.netflix.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-34a4c1a296d83ea8.txt",
+  "started_at": "2026-12-22T00:55:06.657307",
+  "exit_code": 0,
+  "stdout": "ios18.ws.prod.cloud.netflix.com\nitunes.prod.cloud.netflix.com\nvenkman.cluster.eu-west-1.prod.cloud.netflix.com\nvenkman.cluster.us-east-2.prod.cloud.netflix.com\nandroid.ngp.prod.cloud.netflix.com\nandroid14.ws.prod.cloud.netflix.com\nandroid13.prod.cloud.netflix.com\ntvos.prod.cloud.netflix.com\nios.prod.cloud.netflix.com\nngp.prod.cloud.netflix.com\nvenkman.cluster.us-east-1.prod.cloud.netflix.com\nnrdp.prod.cloud.netflix.com\nios.ngp.prod.cloud.netflix.com\ncluster.eu-west-1.prod.cloud.netflix.com\ncluster.us-east-1.prod.cloud.netflix.com\ncluster.us-west-2.prod.cloud.netflix.com\nandroid.prod.cloud.netflix.com\nandroid9.ws.prod.cloud.netflix.com\nweb.prod.cloud.netflix.com\ncluster.us-east-2.prod.cloud.netflix.com\nios26.ws.prod.cloud.netflix.com\nssic.prod.cloud.netflix.com\nvenkman.cluster.us-west-2.prod.cloud.netflix.com\nws.prod.cloud.netflix.com\nandroid10.prod.cloud.netflix.com\ncloud.prod.cloud.netflix.com\nandroid16.prod.cloud.netflix.com\npulse.prod.cloud.netflix.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T00:56:07.974033"
+}

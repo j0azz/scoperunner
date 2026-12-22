@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "gokangu.mx",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.gokangu.mx"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-ff31b97725a09cd4.txt",
+  "started_at": "2026-12-22T00:57:43.058638",
+  "exit_code": 0,
+  "stdout": "cpanel.gokangu.mx\ncpcontacts.gokangu.mx\nwebmail.gokangu.mx\ncpcontactsc.gokangu.mx\napp.gokangu.mx\ncpcalendars.gokangu.mx\nwww.app.gokangu.mx\nwww.gokangu.mx\nwebdisk.gokangu.mx\nwww.cpcontacts.gokangu.mx\nwww.cpanel.gokangu.mx\ncpcalendars3.gokangu.mx\nwww.cpcalendars.gokangu.mx\nwebmaila.gokangu.mx\nmail.gokangu.mx\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T00:58:17.797367"
+}

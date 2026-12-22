@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "cyral.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.cyral.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-6343b1778d271c84.txt",
+  "started_at": "2026-12-22T00:55:01.131099",
+  "exit_code": 0,
+  "stdout": "ad0706-eng5456-wo-a02.aday01.cyral.com\nsplunk-a01.aws-e2e-tests.dev.cyral.com\nlattice-0821-a01.prod.cyral.com\nad0708-eng5804-a01.aday01.cyral.com\nad0715-main-wo-b01.aday01.cyral.com\nad0825-dev-main-b01.aday01.cyral.com\nad0827-swisscom-main-b02.aday01.cyral.com\nad0914-swisscom-main-b01.aday01.cyral.com\nkeycloak-idp-a01.aws-e2e-tests.dev.cyral.com\nad0728-main-a01.aday01.cyral.com\nad0714-eng5339-wo-c01.aday01.cyral.com\nad0712-eng5339-wo-a01.aday01.cyral.com\nad0713-eng5339-w-b01.aday01.cyral.com\nad0915-swisscom-main-a01.aday01.cyral.com\nad0714-eng5339-wo-b01.aday01.cyral.com\nsf-dev-test1.hhiu.cyral.com\nad0715-main-wo-c01.aday01.cyral.com\nad0703-eng5456-w-a02.aday01.cyral.com\nad0709-eng5339-wo-a03.aday01.cyral.com\nad0706-eng5339-wo-a02.aday01.cyral.com\ncyral-auth-1.app.cyral.com\nassurance.dev.cyral.com\nsnowflake-sidecar.s01.jcezar.dev.cyral.com\nad0630-eng5339-b01.aday01.cyral.com\nautofi.cyral.com\ncedar.cyral.com\nlattice.cyral.com\nhumaninterest2105251632.app.cyral.com\ninformatica-dev2106011335.app.cyral.com\nad1006-swisscom-main-a02.aday01.cyral.com\nad0706-eng5339-wo-a01.aday01.cyral.com\nad0714-eng5339-wo-a02.aday01.cyral.com\nregister.cyral.com\ninformatica2105202106.app.cyral.com\nad0629-eng5339-f01.aday01.cyral.com\nad0922-swisscom-main-a01.aday01.cyral.com\nad0914-swisscom-main-a01.aday01.cyral.com\nhhiu.cyral.com\nhumaninterest.cyral.com\n7c2b73d095f8.dev.cyral.com\nad0713-eng5339-w-a01.aday01.cyral.com\nad0706-eng5456-wo-a01.aday01.cyral.com\nad0714-eng5339-wo-d01.aday01.cyral.com\ncedar2104201844.app.cyral.com\nopenam.hhiu.cyral.com\npoc.cyral.com\nfabric.cyral.com\nad0914-dev-main-a01.aday01.cyral.com\nad0908-dev-eng4468-a01.aday01.cyral.com\nsidecar-test.hhiu.cyral.com\nrobinhood2112011616.app.cyral.com\ne2e-openam.hhiu.cyral.com\naptible.dev.cyral.com\nad0825-dev-main-a01.aday01.cyral.com\nad0825-dev-main-c01.aday01.cyral.com\nad0915-swisscom-main-a02.aday01.cyral.com\nlogin.support.cyral.com\nad0701-eng5339-a01.aday01.cyral.com\nad0712-eng5339-wo-a02.aday01.cyral.com\nad1015-swisscom-main-d01.aday01.cyral.com\nad0709-eng5339-wo-a01.aday01.cyral.com\nlogin2.dev.cyral.com\ncharts.cyral.com\nwww.cyral.com\nad0703-eng5456-w-a01.aday01.cyral.com\nad0812-main-d01.aday01.cyral.com\nad0712-eng5339-wo-b02.aday01.cyral.com\naptible2.dev.cyral.com\nprod.cyral.com\nbelcorp.app.cyral.com\nhimsandhers.cyral.com\nwwwstaging2.cyral.com\nwwwstaging2-test.cyral.com\nad0716-main-wo-a01.aday01.cyral.com\nad0714-eng5339-wo-a01.aday01.cyral.com\nengage.cyral.com\nlogin.dev.cyral.com\nbelcorp2102221744.app.cyral.com\nassurance.cyral.com\ns3-us-east-1.sf-dev-test1.hhiu.cyral.com\nad0712-eng5339-wo-b01.aday01.cyral.com\nad0812-main-b01.aday01.cyral.com\ns3-us-west-2.sf-dev-test1.hhiu.cyral.com\ninformatica.cyral.com\ninformatica-dev.cyral.com\napp.cyral.com\nauth.cyral.com\ndev.cyral.com\nsupport.cyral.com\ndocs.cyral.com\nsidecar.app.cyral.com\ns3.us-west-2.sf-dev-test1.hhiu.cyral.com\nrobinhood.cyral.com\ngo.cyral.com\nad0826-dev-main-b01.aday01.cyral.com\nad0702-eng5339-c02.aday01.cyral.com\nad0710-eng5339-wo-a01.aday01.cyral.com\nad0629-eng5339-c01.aday01.cyral.com\nlogin.cyral.com\nsidecar-east.hhiu.cyral.com\nad0728-main-b01.aday01.cyral.com\nad0703-eng5573-a01.aday01.cyral.com\nad0922-swisscom-main-a02.aday01.cyral.com\nad0812-main-a01.aday01.cyral.com\nad0827-swisscom-main-a01.aday01.cyral.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T00:55:41.344089"
+}

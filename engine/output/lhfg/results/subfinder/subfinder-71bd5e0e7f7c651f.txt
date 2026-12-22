@@ -1,0 +1,4 @@
+flags.caesarsgames.com
+new.caesarsgames.com
+pay.caesarsgames.com
+www.caesarsgames.com

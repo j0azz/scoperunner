@@ -1,0 +1,3 @@
+superstats.epic.superbet.ro
+test-gw.epic.superbet.ro
+test.epic.superbet.ro

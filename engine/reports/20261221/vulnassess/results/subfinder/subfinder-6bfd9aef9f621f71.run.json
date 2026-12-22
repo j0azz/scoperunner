@@ -1,0 +1,19 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "gop3.nl",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "exit_code": 0,
+  "stdout": "demo.gop3.nl\ndns.api-live.gop3.nl\nsf14-live.gop3.nl\ngraph-livey.gop3.nl\ninternal.gop3.nl\naccount.gop3.nl\nimages.gop3.nl\nau.gop3.nl\nauth.gop3.nl\nkibana.gop3.nl\nns2.api-live.gop3.nl\nplinga-live.gop3.nl\nwww.ping.gop3.nl\n222.gop3.nl\naccept.gop3.nl\nprivate.api-live.gop3.nl\ncdn-live.gop3.nl\nkr.gop3.nl\ncdn-files-live5.gop3.nl\nforum.cdn-files-live.gop3.nl\namq2-admin.gop3.nl\namq4-admin.gop3.nl\nwww.sf9-live.gop3.nl\ncdn-accept.gop3.nl\ncom.gop3.nl\npayment.gop3.nl\nping.gop3.nl\ndb.gop3.nl\ndsl.gop3.nl\nping-live.gop3.nl\nads.cdn-files-live.gop3.nl\ngcp.gop3.nl\nsocial-live.gop3.nl\nsf5-live.gop3.nl\nwww.sf1-live.gop3.nl\nnews.api-live.gop3.nl\nsf7-live.gop3.nl\nsf6-live.gop3.nl\namq2.gop3.nl\napi-live9.gop3.nl\ncdn-files-live.gop3.nl\nguzzmkwxc3lo8dv2jietqlah0snyvxnrsh6m7euc.gop3.nl\nwww.cdn-files-v2-live.gop3.nl\nfiles.gop3.nl\nwww.api-live.gop3.nl\nsf9-live.gop3.nl\nwiki.api-live.gop3.nl\nsydney-test-lb.test.gop3.nl\nautodiscover.cdn-files-v2-live.gop3.nl\nwww.auth-live.gop3.nl\ncdn.cdn-files-live.gop3.nl\nvpn.cdn-files-v2-live.gop3.nl\nauth-accept.gop3.nl\nwww.payment.gop3.nl\nblog.gop3.nl\napi-live.gop3.nl\n121.gop3.nl\n227.gop3.nl\nimap.cdn-files-live.gop3.nl\nk8s.cdn-files-v2-live.gop3.nl\nmy.gop3.nl\nstaging.cdn-files-live.gop3.nl\nsf10-live.gop3.nl\nsf11-live.gop3.nl\ntest.gop3.nl\nlogin.cdn-files-v2-live.gop3.nl\nnews.cdn-files-live.gop3.nl\nns1.cdn-files-v2-live.gop3.nl\nprometheus.cdn-files-v2-live.gop3.nl\nsf8-live.gop3.nl\ncdn-livee.gop3.nl\nwww.social2-live.gop3.nl\npublic.cdn-files-live.gop3.nl\nitcs.gop3.nl\nwww.cdn-files-live.gop3.nl\nadmin-lives.gop3.nl\nwww.sydney-test-lb.test.gop3.nl\n33.gop3.nl\neu.gop3.nl\nwww.ping-live.gop3.nl\nmail2.cdn-files-live.gop3.nl\nsf1-live.gop3.nl\ncloud.gop3.nl\ndev.gop3.nl\nweb.gop3.nl\nde.gop3.nl\nweb-live.gop3.nl\ngrafana.gop3.nl\nwww.web-live.gop3.nl\napi.gop3.nl\ncdn-files-v2-live.gop3.nl\nauth-live.gop3.nl\nadmin-live.gop3.nl\nlive.cdn-files-live.gop3.nl\npublic.cdn-files-v2-live.gop3.nl\namq-group-producer.gop3.nl\namq3-admina.gop3.nl\ncs.gop3.nl\nsf12-live.gop3.nl\ngraph-live.gop3.nl\ncorp.gop3.nl\namq3-admin.gop3.nl\nsfsapi.gop3.nl\nsf3-live.gop3.nl\nsf13-live.gop3.nl\n229.gop3.nl\namq4-admins.gop3.nl\na.gop3.nl\nfr.gop3.nl\n118.gop3.nl\namq1-adminu.gop3.nl\nprometheus.gop3.nl\nassets.gop3.nl\nhub.gop3.nl\namq1-admin.gop3.nl\ncdn.gop3.nl\nsf2-live.gop3.nl\nsf4-live.gop3.nl\nsf9-live3.gop3.nl\nfluentd.gop3.nl\ndashboard.gop3.nl\n236.gop3.nl\nad.gop3.nl\ndocs.api-live.gop3.nl\nclick.cdn-files-live.gop3.nl\ndemo.cdn-files-v2-live.gop3.nl\nsql.cdn-files-v2-live.gop3.nl\nwww.gop3.nl\namq-group-consumer.gop3.nl\nguzzmkwxc3lo8dv2jietqlah0snyvxnrsh6m7euc1.gop3.nl\nmedia.api-live.gop3.nl\nsocial2-live.gop3.nl\nci1.gop3.nl\n",
+  "stderr": "",
+  "tool": "subfinder",
+  "targets": [
+    "*.gop3.nl"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261221/vulnassess/results/subfinder/subfinder-6bfd9aef9f621f71.txt",
+  "updated_at": "2026-12-22T00:44:43.393378"
+}

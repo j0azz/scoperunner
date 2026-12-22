@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "bingoblitz.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.bingoblitz.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-c4c5efb1335e938c.txt",
+  "started_at": "2026-12-22T00:53:53.915373",
+  "exit_code": 0,
+  "stdout": "o1.email.bingoblitz.com\no6.email.bingoblitz.com\ncdn-ec.bingoblitz.com\n96586.bingoblitz.com\no7.email.bingoblitz.com\nftp.bingoblitz.com\nwww.bingoblitz.com\no14.email.bingoblitz.com\no5.email.bingoblitz.com\ntrack.news.bingoblitz.com\ncdn-akm.bingoblitz.com\nnews.bingoblitz.com\n0-0000-advisor.news02.bingoblitz.com\no4.email.bingoblitz.com\nlink.bingoblitz.com\ntrs-cdn.bingoblitz.com\nwww.news.bingoblitz.com\ngnocchi-cdn-web.bingoblitz.com\ntest-20211021.bingoblitz.com\ndev.bingoblitz.com\nemails.bingoblitz.com\nbounce.news.bingoblitz.com\no11.email.bingoblitz.com\no13.email.bingoblitz.com\no3.email.bingoblitz.com\nxtra.bingoblitz.com\nnews02.bingoblitz.com\no8.email.bingoblitz.com\no12.email.bingoblitz.com\nplay.bingoblitz.com\nbb-api-dsa.bingoblitz.com\ngnocchi-cdn-nc.bingoblitz.com\n0-0000-cg.news02.bingoblitz.com\nvip.bingoblitz.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T00:54:27.939142"
+}

@@ -1,0 +1,19 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "monopoly-poker.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "exit_code": 0,
+  "stdout": "www.monopoly-poker.com\ndev.monopoly-poker.com\nsfsapi.monopoly-poker.com\nemail.monopoly-poker.com\ncdn-files-lives.monopoly-poker.com\nwww.auth-live.monopoly-poker.com\nsf1-live.monopoly-poker.com\ngrafana.monopoly-poker.com\nsf2-live.monopoly-poker.com\nkibana.monopoly-poker.com\nping.monopoly-poker.com\nping-live.monopoly-poker.com\ntest.monopoly-poker.com\ndev7.monopoly-poker.com\napi.monopoly-poker.com\nadmin-live.monopoly-poker.com\nweb-live.monopoly-poker.com\namq2-admin.monopoly-poker.com\nsf3-live.monopoly-poker.com\ncdn-files-live.monopoly-poker.com\nnewsletter.monopoly-poker.com\namq-group-consumer.monopoly-poker.com\nsf4-live.monopoly-poker.com\ndashboard.monopoly-poker.com\napi-livebd.monopoly-poker.com\ncdn-live.monopoly-poker.com\ninternal.monopoly-poker.com\napi-liveq.monopoly-poker.com\naccept.monopoly-poker.com\namq1-admin.monopoly-poker.com\nauth.monopoly-poker.com\nfluentd.monopoly-poker.com\nauth-live.monopoly-poker.com\napi-live.monopoly-poker.com\nem7119.monopoly-poker.com\namq-group-producer.monopoly-poker.com\nsocial-live.monopoly-poker.com\nlenses.monopoly-poker.com\nem8.monopoly-poker.com\n",
+  "stderr": "",
+  "tool": "subfinder",
+  "targets": [
+    "*.monopoly-poker.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261221/vulnassess/results/subfinder/subfinder-fa7bdb966f697b0c.txt",
+  "updated_at": "2026-12-22T00:45:14.200861"
+}

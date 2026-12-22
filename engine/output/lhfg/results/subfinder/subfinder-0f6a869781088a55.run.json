@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "moobidesk.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.moobidesk.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-0f6a869781088a55.txt",
+  "started_at": "2026-12-22T01:06:11.305581",
+  "exit_code": 0,
+  "stdout": "gavrifb-burma-bilin.moobidesk.com\napi.moobidesk.com\nblog.moobidesk.com\nlinzms2.moobidesk.com\nredis.moobidesk.com\nwallboard.moobidesk.com\nwww.moobidesk.com\ngavriwab2.moobidesk.com\napi18.moobidesk.com\nlinzdata.moobidesk.com\nauth.gavri8x8-fa.moobidesk.com\ne18.moobidesk.com\nredis-gavriwab2.moobidesk.com\ntest.moobidesk.com\nf2.moobidesk.com\napp-ee.moobidesk.com\nconversev2.moobidesk.com\ngavri8x8.moobidesk.com\ngavrimailboxv2.moobidesk.com\napp.moobidesk.com\nlinzjuly.moobidesk.com\ngavri8x8-fa.moobidesk.com\nlinzms1.moobidesk.com\nlinzoct.moobidesk.com\nhermes-dev.moobidesk.com\napp-burma-bilin.moobidesk.com\nhermes.moobidesk.com\napp-gke.moobidesk.com\ndev-ee.moobidesk.com\napp-aussie-jil.moobidesk.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:06:47.717925"
+}

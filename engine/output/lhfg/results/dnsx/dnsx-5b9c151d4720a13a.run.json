@@ -1,0 +1,19 @@
+{
+  "command": [
+    "dnsx",
+    "-l",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/dnsx-5b9c151d4720a13a.txt",
+    "-silent",
+    "-json",
+    "-o",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/dnsx/dnsx-5b9c151d4720a13a.txt"
+  ],
+  "status": "running",
+  "tool": "dnsx",
+  "targets": [
+    "at.test3.onlineaccount.net"
+  ],
+  "target_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/dnsx-5b9c151d4720a13a.txt",
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/dnsx/dnsx-5b9c151d4720a13a.txt",
+  "started_at": "2026-12-22T01:26:03.128477"
+}

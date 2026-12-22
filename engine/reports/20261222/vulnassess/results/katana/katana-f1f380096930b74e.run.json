@@ -1,0 +1,19 @@
+{
+  "command": [
+    "katana",
+    "-list",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/inputs/katana-f1f380096930b74e.txt",
+    "-silent",
+    "-jsonl",
+    "-o",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/katana/katana-f1f380096930b74e.jsonl"
+  ],
+  "status": "running",
+  "tool": "katana",
+  "targets": [
+    "api.agentprocessing.com"
+  ],
+  "target_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/inputs/katana-f1f380096930b74e.txt",
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/katana/katana-f1f380096930b74e.jsonl",
+  "started_at": "2026-12-22T01:26:08.535507"
+}

@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "prod.dradis.netflix.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.prod.dradis.netflix.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-ff2cfb41dac345a4.txt",
+  "started_at": "2026-12-22T00:55:07.694720",
+  "exit_code": 0,
+  "stdout": "android.prod.dradis.netflix.com\nios.prod.dradis.netflix.com\nnrdp.prod.dradis.netflix.com\nmobile.prod.dradis.netflix.com\npush.prod.dradis.netflix.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T00:55:41.283613"
+}

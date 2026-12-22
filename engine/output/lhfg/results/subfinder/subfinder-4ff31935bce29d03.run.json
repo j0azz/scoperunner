@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "8x8.co.uk",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.8x8.co.uk"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-4ff31935bce29d03.txt",
+  "started_at": "2026-12-22T01:04:46.148595",
+  "exit_code": 0,
+  "stdout": "campaign.8x8.co.uk\nhostmaster.8x8.co.uk\nwww.8x8.co.uk\nwww-old.8x8.co.uk\nwww-staging.8x8.co.uk\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:05:46.942592"
+}

@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "hmxwebservices.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.hmxwebservices.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-e33bc25adbbd21eb.txt",
+  "started_at": "2026-12-22T01:10:19.707891",
+  "exit_code": 0,
+  "stdout": "rb4ca-staging.hmxwebservices.com\nvideos.hmxwebservices.com\naudica-prod-api.hmxwebservices.com\ndropmix-dev-admin.hmxwebservices.com\ndc-live.hmxwebservices.com\ndcvr-live-admin.hmxwebservices.com\nstatic.hmxwebservices.com\ndc-dev.hmxwebservices.com\nhype-dev-unstable.hmxwebservices.com\nkata-dev.hmxwebservices.com\ndcvr-prod-admin.hmxwebservices.com\nrb4ca-prod-admin.hmxwebservices.com\nrb4ca-staging-admin.hmxwebservices.com\ndropmix-dev.hmxwebservices.com\nhype-dev.hmxwebservices.com\nrb4ca-prod.hmxwebservices.com\naudica-api.hmxwebservices.com\nkata-dev-admin.hmxwebservices.com\nrb4ca-dev.hmxwebservices.com\ndropmix-prod-admin.hmxwebservices.com\nhype-dev-admin.hmxwebservices.com\ndc-prod.hmxwebservices.com\ndropmix-prod.hmxwebservices.com\naudica-loadtest-api.hmxwebservices.com\ndc-staging.hmxwebservices.com\naudica-prod-admin.hmxwebservices.com\naudica-live-admin.hmxwebservices.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:10:50.499319"
+}

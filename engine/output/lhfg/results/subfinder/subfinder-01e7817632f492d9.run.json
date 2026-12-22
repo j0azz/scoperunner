@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "fallguys.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.fallguys.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-01e7817632f492d9.txt",
+  "started_at": "2026-12-22T01:10:28.032791",
+  "exit_code": 0,
+  "stdout": "survery.fallguys.com\nwww-westeurope.fallguys.com\nwww.fallguys.com\n2.fallguys.com\nemail.fallguys.com\nlegal.fallguys.com\nmerchwww.fallguys.com\nout.fallguys.com\nsmtpauth.fallguys.com\nengine.fallguys.com\nmailgw.fallguys.com\npostmaster.fallguys.com\n2014.fallguys.com\nantispam.fallguys.com\nforum.fallguys.com\nmail6.fallguys.com\nmerch.fallguys.com\nskins.fallguys.com\nturk.fallguys.com\n16-www.fallguys.com\n2010.fallguys.com\nbackup.fallguys.com\nbrand.fallguys.com\ndemo.fallguys.com\nmxs.fallguys.com\nnl.fallguys.com\noceania.fallguys.com\nlink.fallguys.com\nsurvey.fallguys.com\ncontainer.fallguys.com\ngit.fallguys.com\nhome.fallguys.com\nnorthamerica-www.fallguys.com\nprofile.fallguys.com\nproxy.fallguys.com\n2012www.fallguys.com\namerica.fallguys.com\nmailrelay.fallguys.com\nsearch.fallguys.com\nstaging.fallguys.com\nuat.fallguys.com\nwwwelb.fallguys.com\n2012.fallguys.com\nbabymashi.fallguys.com\nswagger.fallguys.com\nwww-accept.fallguys.com\nwww-ci.fallguys.com\nwww-internal.fallguys.com\nsupport.fallguys.com\nchefwww.fallguys.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:10:59.924549"
+}

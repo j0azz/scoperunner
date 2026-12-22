@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "say.rocks",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.say.rocks"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-7d8b577d978783fa.txt",
+  "started_at": "2026-12-22T00:52:34.554080",
+  "exit_code": 0,
+  "stdout": "bulk-uploads.say.rocks\nlegal-proxy.say.rocks\nmeeting-attendance.say.rocks\nnotifications.qa.say.rocks\npostal.cloud.say.rocks\npostal.qa.say.rocks\nviewer.sandbox.say.rocks\nissuer-rob.cloud.say.rocks\nauth.say.rocks\nelection-reports.say.rocks\nissuer.cloud.say.rocks\nissuer.sandbox.say.rocks\nmissioncontrol-jazz.cloud.say.rocks\nmissioncontrol-pa.say.rocks\nmissioncontrol-qa.qa.say.rocks\nregulated-documents.say.rocks\napp.sandbox.say.rocks\nmissioncontrol-rob.cloud.say.rocks\nnatedogg.cloud.say.rocks\nnotifications.cloud.say.rocks\nportal-test.say.rocks\npreferences.say.rocks\nvoting.qa.say.rocks\nshareholder-assets.say.rocks\nvoting-alt.say.rocks\ntrades.qa.say.rocks\nbroker-assets.say.rocks\nportal-adhoc.say.rocks\nportal.cloud.say.rocks\ntabulation-reports.say.rocks\nbrokerportal.say.rocks\nmc-profile-pictures.say.rocks\napi.qa.say.rocks\napp.cloud.say.rocks\ndocs.say.rocks\nhghiatest.say.rocks\nnexus.qa.say.rocks\napp.say.rocks\nconsumerapi.cloud.say.rocks\ndocs-test.say.rocks\nhosting.say.rocks\nhub.qa.say.rocks\nmissioncontrol-test-temp.say.rocks\nnexus.cloud.say.rocks\nportal.sandbox.say.rocks\napp-alt.say.rocks\nmaterials.say.rocks\nauth.sandbox.say.rocks\nbrokers.cloud.say.rocks\npreferences.sandbox.say.rocks\nshared-assets.cloud.say.rocks\nintermediaryportal.say.rocks\nissuer-test.say.rocks\nmissioncontrol.say.rocks\nvoting-test.say.rocks\nwww.say.rocks\napi.say.rocks\napp-adhoc.say.rocks\nissuer-adhoc.say.rocks\nmissioncontrol-test.say.rocks\napi.cloud.say.rocks\nmissioncontrol-temp.say.rocks\npreferences-test.say.rocks\nsantasworkshop.qa.say.rocks\nshared-assets.qa.say.rocks\nvote.sandbox.say.rocks\nwaitlist.say.rocks\nviewer.say.rocks\nassets.cloud.say.rocks\nmissioncontrol-temp2.say.rocks\nshare.say.rocks\nsso.qa.say.rocks\nactivistportal.say.rocks\nissuer-alt.say.rocks\nbrokerportal.cloud.say.rocks\nhub.cloud.say.rocks\nvote-adhoc.say.rocks\nvote-test.say.rocks\nvoting-rob.cloud.say.rocks\nassets.say.rocks\nvoting.say.rocks\ncloud.say.rocks\nconsumerapi.qa.say.rocks\nsso.cloud.say.rocks\nvote.say.rocks\nviewer-test.say.rocks\nbrokerportal-test.say.rocks\nissuer.say.rocks\nmissioncontrol-alt.say.rocks\nmissioncontrol-cloud.cloud.say.rocks\nmissioncontrol.qa.say.rocks\ntabulation-reports.cloud.say.rocks\nhoop.cloud.say.rocks\nmissioncontrol-adhoc.say.rocks\nmissioncontrol-sandbox.say.rocks\nmissioncontrol.cloud.say.rocks\nportal.say.rocks\npreferences-cloud.say.rocks\nsantasworkshop.cloud.say.rocks\nvote.cloud.say.rocks\napp-test.say.rocks\nissuerportal.say.rocks\nbrokers.qa.say.rocks\nnatedogg.qa.say.rocks\nsandbox.say.rocks\ntrades.cloud.say.rocks\nvoting.cloud.say.rocks\nshare-range-analysis.say.rocks\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T00:53:08.296078"
+}

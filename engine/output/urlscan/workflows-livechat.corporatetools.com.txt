@@ -1,0 +1,64 @@
+{
+  "results": [
+    {
+      "canonical": {
+        "task": {
+          "url": "workflows-livechat.corporatetools.com"
+        },
+        "page": {
+          "url": "workflows-livechat.corporatetools.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "workflows-livechat.corporatetools.com",
+        "apexDomain": "corporatetools.com",
+        "time": "2026-12-16T11:57:47.179Z",
+        "uuid": "01a27eb6-e37c-71aa-a924-d299d18292e2",
+        "url": "http://workflows-livechat.corporatetools.com/"
+      },
+      "stats": {
+        "uniqIPs": 2,
+        "uniqCountries": 1,
+        "dataLength": 334,
+        "encodedDataLength": 725,
+        "requests": 2
+      },
+      "page": {
+        "country": "US",
+        "server": "AmazonS3",
+        "redirected": "https-only",
+        "ip": "143.204.181.112",
+        "apexDomainAgeDays": 4087,
+        "language": "en",
+        "mimeType": "application/xml",
+        "url": "https://workflows-livechat.corporatetools.com/",
+        "tlsValidDays": 198,
+        "tlsAgeDays": 23,
+        "ptr": "server-143-204-181-112.fra56.r.cloudfront.net",
+        "domainAgeDays": 0,
+        "tlsValidFrom": "2026-11-22T13:04:57.000Z",
+        "domain": "workflows-livechat.corporatetools.com",
+        "apexDomain": "corporatetools.com",
+        "asnname": "AMAZON-02 - Amazon.com, Inc., US",
+        "asn": "AS16509",
+        "tlsIssuer": "Amazon RSA 2048 S24",
+        "status": "403"
+      },
+      "labels": [],
+      "_id": "01a27eb6-e37c-71aa-a924-d299d18292e2",
+      "_score": null,
+      "sort": [
+        1797422267179,
+        "01a27eb6-e37c-71aa-a924-d299d18292e2"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a27eb6-e37c-71aa-a924-d299d18292e2/",
+      "screenshot": "https://urlscan.io/screenshots/01a27eb6-e37c-71aa-a924-d299d18292e2.png"
+    }
+  ],
+  "total": 1,
+  "took": 303,
+  "has_more": false,
+  "search_date_limit_days": 30
+}

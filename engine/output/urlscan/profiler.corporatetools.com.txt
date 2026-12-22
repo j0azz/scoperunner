@@ -1,0 +1,64 @@
+{
+  "results": [
+    {
+      "canonical": {
+        "task": {
+          "url": "profiler.corporatetools.com"
+        },
+        "page": {
+          "url": "profiler.corporatetools.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "profiler.corporatetools.com",
+        "apexDomain": "corporatetools.com",
+        "time": "2026-12-15T21:51:42.149Z",
+        "uuid": "01a27bb0-8515-7741-a43a-fdb51353a574",
+        "url": "http://profiler.corporatetools.com/"
+      },
+      "stats": {
+        "uniqIPs": 2,
+        "uniqCountries": 1,
+        "dataLength": 192201,
+        "encodedDataLength": 184286,
+        "requests": 1
+      },
+      "page": {
+        "country": "US",
+        "redirected": "https-only",
+        "ip": "32.189.227.75",
+        "apexDomainAgeDays": 4086,
+        "language": "de",
+        "mimeType": "text/html",
+        "title": "profiler.corporatetools.com",
+        "url": "https://profiler.corporatetools.com/",
+        "tlsValidDays": 198,
+        "tlsAgeDays": 29,
+        "ptr": "ec2-32-189-227-75.us-west-2.compute.amazonaws.com",
+        "domainAgeDays": 1618,
+        "tlsValidFrom": "2026-11-15T23:15:34.000Z",
+        "domain": "profiler.corporatetools.com",
+        "apexDomain": "corporatetools.com",
+        "asnname": "AMAZON-02 - Amazon.com, Inc., US",
+        "asn": "AS16509",
+        "tlsIssuer": "Amazon RSA 2048 S18",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a27bb0-8515-7741-a43a-fdb51353a574",
+      "_score": null,
+      "sort": [
+        1797371502149,
+        "01a27bb0-8515-7741-a43a-fdb51353a574"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a27bb0-8515-7741-a43a-fdb51353a574/",
+      "screenshot": "https://urlscan.io/screenshots/01a27bb0-8515-7741-a43a-fdb51353a574.png"
+    }
+  ],
+  "total": 1,
+  "took": 301,
+  "has_more": false,
+  "search_date_limit_days": 30
+}

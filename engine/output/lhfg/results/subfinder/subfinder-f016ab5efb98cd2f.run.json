@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "mercadolibre.com.uy",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.mercadolibre.com.uy"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-f016ab5efb98cd2f.txt",
+  "started_at": "2026-12-22T00:56:58.712435",
+  "exit_code": 0,
+  "stdout": "marketplace.mercadolibre.com.uy\nanalytics.mercadolibre.com.uy\nappstore.mercadolibre.com.uy\ninmuebles.mercadolibre.com.uy\npmsapp.mercadolibre.com.uy\nrealtime.mercadolibre.com.uy\nwww.mercadolibre.com.uy\nservicio.mercadolibre.com.uy\npmstrk.mercadolibre.com.uy\ndns3.mercadolibre.com.uy\nmultidc.mercadolibre.com.uy\ntelefonia.mercadolibre.com.uy\nvehiculos-home.mercadolibre.com.uy\nfiesta-evento.mercadolibre.com.uy\nservicios.mercadolibre.com.uy\nsyi.mercadolibre.com.uy\nvideojuegos.mercadolibre.com.uy\napps.mercadolibre.com.uy\nguia.mercadolibre.com.uy\ndomssl.mercadolibre.com.uy\ncamioneta.mercadolibre.com.uy\nservicios-home.mercadolibre.com.uy\napartamento.mercadolibre.com.uy\nlistado.mercadolibre.com.uy\narticulo.mercadolibre.com.uy\ndevelopers.mercadolibre.com.uy\nmercadoclics.mercadolibre.com.uy\nlearninghub.mercadolibre.com.uy\ndns4.mercadolibre.com.uy\npa.mercadolibre.com.uy\nnavidad.mercadolibre.com.uy\nmatt.mercadolibre.com.uy\ndns2.mercadolibre.com.uy\neshops.mercadolibre.com.uy\ntienda.mercadolibre.com.uy\nmoto.mercadolibre.com.uy\ninmueble.mercadolibre.com.uy\nelectronica.mercadolibre.com.uy\nvender.mercadolibre.com.uy\nayuda.mercadolibre.com.uy\nrealtime-test.mercadolibre.com.uy\nsalud-belleza.mercadolibre.com.uy\npublicidad.mercadolibre.com.uy\nperfil.mercadolibre.com.uy\ndeportes.mercadolibre.com.uy\nmp3.mercadolibre.com.uy\nhome.mercadolibre.com.uy\nrealtime-prod.mercadolibre.com.uy\ntest-vendedores.mercadolibre.com.uy\nshipping-frontend.mercadolibre.com.uy\nreparacion-instalacion.mercadolibre.com.uy\nofertas.mercadolibre.com.uy\nbebes.mercadolibre.com.uy\nplay.mercadolibre.com.uy\ntendencias.mercadolibre.com.uy\nads.mercadolibre.com.uy\nvendedores.mercadolibre.com.uy\nforo.mercadolibre.com.uy\nvehiculo.mercadolibre.com.uy\nauth.mercadolibre.com.uy\nfotografia.mercadolibre.com.uy\nmyaccount.mercadolibre.com.uy\ninmobiliarias.mercadolibre.com.uy\nmotos.mercadolibre.com.uy\narte-antiguedades.mercadolibre.com.uy\nipod.mercadolibre.com.uy\ncoleccionables.mercadolibre.com.uy\nauto.mercadolibre.com.uy\ncasas.mercadolibre.com.uy\nclick1.mercadolibre.com.uy\nreputacion.mercadolibre.com.uy\nenvios.mercadolibre.com.uy\nproductos.mercadolibre.com.uy\naccountrecovery.mercadolibre.com.uy\nterreno.mercadolibre.com.uy\nturismo.mercadolibre.com.uy\nvehiculos.mercadolibre.com.uy\ninmuebles-home.mercadolibre.com.uy\ncasa.mercadolibre.com.uy\ncentrodepartners.mercadolibre.com.uy\nrealtime-dev.mercadolibre.com.uy\napartamentos.mercadolibre.com.uy\nbuyingflow.mercadolibre.com.uy\nprofesional.mercadolibre.com.uy\nautos.mercadolibre.com.uy\nregistration.mercadolibre.com.uy\ncomputacion.mercadolibre.com.uy\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T00:57:30.760763"
+}

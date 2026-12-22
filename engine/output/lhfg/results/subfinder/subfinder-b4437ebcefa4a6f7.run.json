@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "indrive.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.indrive.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-b4437ebcefa4a6f7.txt",
+  "started_at": "2026-12-22T01:03:05.378914",
+  "exit_code": 0,
+  "stdout": "internal.qa.delivery.indrive.com\nbook.indrive.com\ndxy.indrive.com\ngreenseat.indrive.com\nplatform.jlml.indrive.com\nservices.indrive.com\nwww.sparklab.indrive.com\ncompany.indrive.com\nwww.intercity.indrive.com\nlp-food.indrive.com\nhandbook.indrive.com\nshare.indrive.com\ndelivery.indrive.com\nfr.indrive.com\ninvestors.indrive.com\napi.platform.jlml.indrive.com\njob.indrive.com\nwww.lp-services.indrive.com\nwww.book.indrive.com\ninternal.tpl.delivery.indrive.com\nsparklab.indrive.com\nwww.supernovas.indrive.com\nrideshare.indrive.com\nsandbox.delivery.indrive.com\nempleo.indrive.com\nrd.indrive.com\nbus.br.indrive.com\ncr.indrive.com\nwww.delivery.indrive.com\npromotion.indrive.com\ninapps.indrive.com\ninternal.dev.delivery.indrive.com\ndemo.indrive.com\ns.indrive.com\ncatalogue.indrive.com\nbrand.indrive.com\ntrustgame.indrive.com\ncargo.indrive.com\ninternal.delivery.indrive.com\njlml.indrive.com\nwww.platform.jlml.indrive.com\npromo.indrive.com\ngentecondrive.indrive.com\nwww.juntasllegamos.indrive.com\nmovie.indrive.com\nyourpace.indrive.com\ntpl.delivery.indrive.com\nsale.indrive.com\nbus.indrive.com\nwww.updrive.indrive.com\nbeginit.indrive.com\nwww.beginit.indrive.com\nuser-identification.invision.indrive.com\nwww.api.platform.jlml.indrive.com\nfood.indrive.com\ncoaching.supernovas.indrive.com\ninfaces.indrive.com\nraqmet.indrive.com\nsharetrip-origin.indrive.com\nwww.advent.indrive.com\ngroupbuy.indrive.com\njlml-wf.indrive.com\nrabota.indrive.com\nbirthday.indrive.com\nsupernovas.indrive.com\ndelivery-webview.indrive.com\nkazakhstan-intercity.indrive.com\nupdrive.indrive.com\nanalytics.indrive.com\ninternal.sandbox.delivery.indrive.com\nic.indrive.com\nmedia.indrive.com\nwww.trustgame.indrive.com\ndev.delivery.indrive.com\npartners.delivery.indrive.com\njuntasllegamos.indrive.com\nlanding.indrive.com\nsgtm.indrive.com\nsharetrip.indrive.com\nhostmaster.indrive.com\nav.indrive.com\nbus.mx.indrive.com\ntech.indrive.com\nurl-checker.indrive.com\nwa-auth.indrive.com\ncouriers.indrive.com\ninapps3.indrive.com\nwww.lp-food.indrive.com\nlp-services.indrive.com\nref.indrive.com\nwww.yourpace.indrive.com\nwww.id.indrive.com\nadvent.indrive.com\nclassified.indrive.com\nqa.delivery.indrive.com\npvz.indrive.com\nservicos.indrive.com\narsentomsky.indrive.com\nfairchoice.indrive.com\nwww.fairchoice.indrive.com\nwww.jlml.indrive.com\nwpcms-stage.indrive.com\nresults.2024.indrive.com\nwww.indrive.com\ncompliance.indrive.com\nfreight.indrive.com\nid.indrive.com\ninapps2.indrive.com\nintercity.indrive.com\nmobility-summit.indrive.com\nweb.indrive.com\nblog.indrive.com\ninlab.indrive.com\nmoney.indrive.com\nwww.pvz.indrive.com\nimpact-together.indrive.com\nmamapproved.indrive.com\nnavidadenruedas.indrive.com\npristegnimechty.indrive.com\nventures.indrive.com\nwpcms.indrive.com\nus.indrive.com\ncareers.indrive.com\ninjob.indrive.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:03:36.902368"
+}

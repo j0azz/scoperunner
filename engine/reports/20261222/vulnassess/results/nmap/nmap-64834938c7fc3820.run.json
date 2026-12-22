@@ -1,0 +1,22 @@
+{
+  "command": [
+    "nmap",
+    "-Pn",
+    "-sV",
+    "-oX",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/nmap/nmap-64834938c7fc3820.xml",
+    "-iL",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/inputs/nmap-64834938c7fc3820.txt"
+  ],
+  "exit_code": 0,
+  "stdout": "Starting Nmap 7.991 ( https://nmap.org ) at 2026-12-22 01:06 -0300\nNmap scan report for 2fa-enroll.corporatetools.com (108.139.113.108)\nHost is up (0.020s latency).\nOther addresses for 2fa-enroll.corporatetools.com (not scanned): 108.139.113.77 108.139.113.31 108.139.113.35\nrDNS record for 108.139.113.108: server-108-139-113-108.for50.r.cloudfront.net\nNot shown: 998 filtered tcp ports (no-response)\nPORT    STATE SERVICE   VERSION\n80/tcp  open  http      Amazon CloudFront httpd\n443/tcp open  ssl/https CloudFront\n\nService detection performed. Please report any incorrect results at https://nmap.org/submit/ .\nNmap done: 1 IP address (1 host up) scanned in 20.01 seconds\n",
+  "stderr": "Warning: Hostname 2fa-enroll.corporatetools.com resolves to 4 IPs. Using 108.139.113.108.\n",
+  "status": "done",
+  "tool": "nmap",
+  "targets": [
+    "2fa-enroll.corporatetools.com"
+  ],
+  "target_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/inputs/nmap-64834938c7fc3820.txt",
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/nmap/nmap-64834938c7fc3820.xml",
+  "updated_at": "2026-12-22T01:06:31.976754"
+}

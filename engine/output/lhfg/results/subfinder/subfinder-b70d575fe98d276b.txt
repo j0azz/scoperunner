@@ -1,0 +1,12 @@
+admin-vpn.dev.grindr.io
+astro.dev.grindr.io
+astrobf.dev.grindr.io
+astrodev.dev.grindr.io
+graph-service.api.dev.grindr.io
+jenkins-client.dev.grindr.io
+jenkins.dev.grindr.io
+lite-grpc.dev.grindr.io
+lite-qa.dev.grindr.io
+lite.dev.grindr.io
+techradar.dev.grindr.io
+vpn.preprod.dev.grindr.io

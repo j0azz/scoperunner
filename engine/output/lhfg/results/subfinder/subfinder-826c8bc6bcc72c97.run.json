@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "hmxservices.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.hmxservices.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-826c8bc6bcc72c97.txt",
+  "started_at": "2026-12-22T01:27:07.087838",
+  "exit_code": 0,
+  "stdout": "xboxauth-dev.hmxservices.com\nrb-rivals-prod.hmxservices.com\ncdn-rb.hmxservices.com\nrb-dev-admin.hmxservices.com\nazure-int-proxy.hmxservices.com\nsompmgr-dev-proxy-aws.hmxservices.com\ndocker-swarm-service-cluster.hmxservices.com\nsensu.hmxservices.com\nrb-rivals-dev.hmxservices.com\nweb-api-admin.hmxservices.com\nxboxauth.hmxservices.com\naws-legacy.hmxservices.com\nmon.hmxservices.com\nsompmgr-proxy-ext.hmxservices.com\nsompmgr.hmxservices.com\nrb-cdn.hmxservices.com\npublic-web-swarm-cluster.hmxservices.com\nrb4-admin.hmxservices.com\nwww-api.hmxservices.com\nvpn.hmxservices.com\nwww.hmxservices.com\nsompmgr-proxy-ext-dev.hmxservices.com\nsompmgr-proxy-int-dev.hmxservices.com\nkibana.hmxservices.com\nrb-rivals-admin-dev.hmxservices.com\nrb-rivals-prod-p16.hmxservices.com\nprototype-static-private.hmxservices.com\nrb4-dev-admin.hmxservices.com\nswarm-monitoring-node-01.hmxservices.com\nmsoid.hmxservices.com\nsompmgr-admin.hmxservices.com\naws-misc.hmxservices.com\nrb-rivals-admin-prod.hmxservices.com\nxboxauth-v4.hmxservices.com\nxboxauth-v6.hmxservices.com\nperforce-proxy.hmxservices.com\ncdn.hmxservices.com\nfuser-admin-dev-external.hmxservices.com\nfuser-admin-live-external.hmxservices.com\nlogstash-shipper-azure.hmxservices.com\nsompmgr-int.hmxservices.com\nsompmgr-proxy-int.hmxservices.com\ndocker-api.hmxservices.com\nrb-cdn-dev.hmxservices.com\nsompmgr-dev-proxy-azure.hmxservices.com\nteamcity.hmxservices.com\ngrafana.hmxservices.com\nrb-prod-admin.hmxservices.com\nrb-dev.hmxservices.com\nxboxauth-v2.hmxservices.com\nxboxauth-v3.hmxservices.com\nrb-cdn-prod.hmxservices.com\nsompmgr-dev.hmxservices.com\nsompmgr-frontend.hmxservices.com\nsompmgr-int-dev.hmxservices.com\nprototype-static.hmxservices.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:28:07.789564"
+}

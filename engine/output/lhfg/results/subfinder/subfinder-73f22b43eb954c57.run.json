@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "psynet.gg",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.psynet.gg"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-73f22b43eb954c57.txt",
+  "started_at": "2026-12-22T01:27:07.363673",
+  "exit_code": 0,
+  "stdout": "mothership-test.analytics.internal.psynet.gg\nrlbackend-rlmt.prod.internal.psynet.gg\nrlbackend-rlplt.prod.internal.psynet.gg\nrlmt.psynet.gg\napi.rlpp.psynet.gg\nkato.ttd.internal.psynet.gg\nswagger.rlmt.internal.psynet.gg\nswagger.rlps-cert.internal.psynet.gg\n0.1.37.internal.psynet.gg\napi-staging.analytics.psynet.gg\ncoaching-engine.dev-monroe.internal.psynet.gg\nws.rlpp.psynet.gg\nbc2backend.dev.internal.psynet.gg\ngrafana.internal.psynet.gg\npies.rlpx.internal.psynet.gg\ncdn-qa.bc2.psynet.gg\nasap.internal.psynet.gg\nhoney-staging.analytics.psynet.gg\nmothership-staging.analytics.internal.psynet.gg\nrlmp.psynet.gg\nbc2backend.mesa.internal.psynet.gg\nws.rlmt.psynet.gg\nws.rlpx.psynet.gg\nconfig.psynet.gg\npsydentity.prod.internal.psynet.gg\npsymap.internal.psynet.gg\napi.rlmt.psynet.gg\nbc2backend-cdn.prime.psynet.gg\nbc2backend-cdn.dev.psynet.gg\n1.37.internal.psynet.gg\napi.rlps.psynet.gg\natlantis.ttd.internal.psynet.gg\nrlbackend-rlps.prod.internal.psynet.gg\napi.rlpt.psynet.gg\nrlms.psynet.gg\nrlps-cert.psynet.gg\napi.analytics.psynet.gg\nrlplt.psynet.gg\nswagger.rlbt.internal.psynet.gg\ninternal.psynet.gg\neasr.global-test.psynet.gg\nrlbt.psynet.gg\nswagger.rlps.internal.psynet.gg\npam.rlpp.psynet.gg\npmm2.rlpp.psynet.gg\napi.psynet.gg\nswagger.dev-monroe.internal.psynet.gg\nws.rlplt.psynet.gg\nrlpp.psynet.gg\nstats.internal.psynet.gg\nautodandomain-vendorerarizonag-lab.internal.psynet.gg\nwebviewer.analytics.psynet.gg\npsyoauth.prod.psynet.gg\napi.rlps-cert.psynet.gg\nhoney.analytics.psynet.gg\nrlbackend-rlmp.prod.internal.psynet.gg\nrlbackend-rlpt.prod.internal.psynet.gg\nproxy2.psynet.gg\napi.rlbt.psynet.gg\nrlbackend-rlms.prod.internal.psynet.gg\npies.rlps.internal.psynet.gg\nproxy.psynet.gg\nrlps.psynet.gg\nws.rlps.psynet.gg\nrlbt.internal.psynet.gg\napi-test.analytics.psynet.gg\nbc2backend.dev-monroe.internal.psynet.gg\npsyclone.prime-qa.internal.psynet.gg\nws.rlbt.psynet.gg\nbc2backend-cdn.mesa-qa.psynet.gg\nbc2backend.prime.internal.psynet.gg\nwebviewer-test.analytics.internal.psynet.gg\nws.rlms.psynet.gg\nws.rlpt.psynet.gg\neasr.global.psynet.gg\nrlbackend.prod.internal.psynet.gg\nrlpt.psynet.gg\ntest.config.psynet.gg\nws.rlps-cert.psynet.gg\nbc2backend-cdn.prime-qa.psynet.gg\nwebviewer.analytics.internal.psynet.gg\napi.rlms.psynet.gg\npmm2.rlplt.psynet.gg\n37.internal.psynet.gg\njoplin.dev-monroe.internal.psynet.gg\npies.rlpp.internal.psynet.gg\npsyclone.dev-monroe.internal.psynet.gg\npam.rlps.psynet.gg\ngrafana-test.internal.psynet.gg\nswagger.rlpt.internal.psynet.gg\napi.rlplt.psynet.gg\nrlbackend-rlps-cert.prod.internal.psynet.gg\nbc2backend.mesa-qa.internal.psynet.gg\nrlbackend-rlpp.prod.internal.psynet.gg\napi.rlpx.psynet.gg\nargocd.ttd.internal.psynet.gg\nbc2backend.prime-qa.internal.psynet.gg\nhoney-test.analytics.psynet.gg\npsychart.ttd.internal.psynet.gg\npam.rlpt.psynet.gg\npies.rlps-cert.internal.psynet.gg\nrlmlt.psynet.gg\nttd.psynet.gg\nws.rlmp.psynet.gg\npam.rlps-cert.psynet.gg\nfantasy.dev-monroe.internal.psynet.gg\npies.rlpt.internal.psynet.gg\nargocd.barrett.internal.psynet.gg\nrl-backend.internal.psynet.gg\nswagger.rlms.internal.psynet.gg\napi.rlmp.psynet.gg\nbc2backend-cdn.mesa.psynet.gg\nrlbackend-rlpx.prod.internal.psynet.gg\nrlpx.psynet.gg\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:28:07.819994"
+}

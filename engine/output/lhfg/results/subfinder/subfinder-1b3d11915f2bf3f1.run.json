@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "epik.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.epik.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-1b3d11915f2bf3f1.txt",
+  "started_at": "2026-12-22T00:50:39.415423",
+  "exit_code": 0,
+  "stdout": "hosting11.epik.com\nrdap-whois.epik.com\nappraise.epik.com\nauctions.epik.com\nchappell-and-co.epik.com\ndocs.userapi.epik.com\nbeta.kc.epik.com\nmetrics.alpha.kc.epik.com\nsuspended.epik.com\nhau-lung-pin.epik.com\nimaginasian.epik.com\nsupport.epik.com\ndelta.kc.epik.com\nmetrics.gamma.kc.epik.com\nsmtp1.epik.com\nchaim-soutine.epik.com\nid.epik.com\nmanage.epik.com\nmarketplace.epik.com\nbeta2.kc.epik.com\nemail.epik.com\nmta2.epik.com\nrdap.epik.com\nhenry-ergas.epik.com\nmetrics.epsilon.kc.epik.com\nchristian-von-koenigsegg.epik.com\nwww.epik.com\nalpha.kc.epik.com\nalpha2.kc.epik.com\nmetrics.beta.kc.epik.com\nmetrics.delta.kc.epik.com\nstaging-rdapd.epik.com\nkanga-sakukawa.epik.com\nmy.epik.com\nepsilon.kc.epik.com\ngamma.kc.epik.com\nrdapd.epik.com\naek-larnaca.epik.com\ndocs-userapi.epik.com\nregistrar.epik.com\nwhois.epik.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T00:51:15.343121"
+}

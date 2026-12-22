@@ -1,0 +1,22 @@
+{
+  "command": [
+    "nmap",
+    "-Pn",
+    "-sV",
+    "-oX",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/nmap/nmap-222b03beb40c7cdf.xml",
+    "-iL",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/inputs/nmap-222b03beb40c7cdf.txt"
+  ],
+  "exit_code": 0,
+  "stdout": "Starting Nmap 7.991 ( https://nmap.org ) at 2026-12-22 01:05 -0300\nNmap scan report for wyregisteredagent.onlineaccount.net (34.215.145.245)\nHost is up (0.17s latency).\nOther addresses for wyregisteredagent.onlineaccount.net (not scanned): 44.224.177.135\nrDNS record for 34.215.145.245: ec2-34-215-145-245.us-west-2.compute.amazonaws.com\nNot shown: 997 closed tcp ports (reset)\nPORT    STATE    SERVICE   VERSION\n25/tcp  filtered smtp\n80/tcp  open     http      AWS Elastic Load Balancing\n443/tcp open     ssl/https awselb/2.0\n\nService detection performed. Please report any incorrect results at https://nmap.org/submit/ .\nNmap done: 1 IP address (1 host up) scanned in 15.52 seconds\n",
+  "stderr": "Warning: Hostname wyregisteredagent.onlineaccount.net resolves to 2 IPs. Using 34.215.145.245.\n",
+  "status": "done",
+  "tool": "nmap",
+  "targets": [
+    "wyregisteredagent.onlineaccount.net"
+  ],
+  "target_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/inputs/nmap-222b03beb40c7cdf.txt",
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/nmap/nmap-222b03beb40c7cdf.xml",
+  "updated_at": "2026-12-22T01:06:08.261764"
+}

@@ -1,0 +1,9 @@
+accounts.unrealtournament.com
+data.unrealtournament.com
+downloads.unrealtournament.com
+forums.unrealtournament.com
+help.unrealtournament.com
+learn.unrealtournament.com
+onforums.unrealtournament.com
+servers.unrealtournament.com
+www.unrealtournament.com

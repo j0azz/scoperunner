@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "bcbits.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.bcbits.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-d787347ee519a7ed.txt",
+  "started_at": "2026-12-22T01:10:00.380434",
+  "exit_code": 0,
+  "stdout": "f4.bcbits.com\ns1.bcbits.com\ns4.bcbits.com\nt4.bcbits.com\np0.bcbits.com\np1.bcbits.com\np4.bcbits.com\ns0.bcbits.com\nvideo.bandcamp.bcbits.com\ns3.bcbits.com\nf3.bcbits.com\nf0.bcbits.com\nf1.bcbits.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:10:35.517118"
+}

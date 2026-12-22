@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "jit.si",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.jit.si"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-6850d985831e53c4.txt",
+  "started_at": "2026-12-22T01:03:54.877642",
+  "exit_code": 0,
+  "stdout": "www.meet.jit.si\nmeetups.jit.si\nmeet.jit.si\nbeta.meet.jit.si\nmert.jit.si\nmet.jit.si\nneet.jit.si\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:04:36.900233"
+}

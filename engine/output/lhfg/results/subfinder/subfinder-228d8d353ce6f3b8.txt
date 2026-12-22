@@ -1,0 +1,13 @@
+3cloud.8x8.idid.8x8.cloud
+3cloud.8x8.vcvc.8x8.cloud
+8x8.idid.8x8.cloud
+8x8.vcvc.8x8.cloud
+co.8x8.cloud
+com.8x8.cloud
+de.8x8.cloud
+dede.8x8.cloud
+idid.8x8.cloud
+maestro.8x8.cloud
+uk.8x8.cloud
+vcvc.8x8.cloud
+www.8x8.cloud

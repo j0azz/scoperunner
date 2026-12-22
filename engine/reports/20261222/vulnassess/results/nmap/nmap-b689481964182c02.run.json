@@ -1,0 +1,22 @@
+{
+  "command": [
+    "nmap",
+    "-Pn",
+    "-sV",
+    "-oX",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/nmap/nmap-b689481964182c02.xml",
+    "-iL",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/inputs/nmap-b689481964182c02.txt"
+  ],
+  "exit_code": 0,
+  "stdout": "Starting Nmap 7.991 ( https://nmap.org ) at 2026-12-22 01:06 -0300\nNmap scan report for acc-serv-deploy.testlab.corporatetools.com (199.184.128.242)\nHost is up (0.13s latency).\nNot shown: 998 filtered tcp ports (no-response)\nPORT    STATE SERVICE   VERSION\n80/tcp  open  http\n443/tcp open  ssl/https\n1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :\nSF-Port80-TCP:V=7.991%I=7%D=12/22%Time=6B29F757%P=x86_64-pc-linux-gnu%r(NU\nSF:LL,E9,\"HTTP/1\\.1\\x20408\\x20Request\\x20Time-out\\r\\nContent-length:\\x2011\nSF:0\\r\\nCache-Control:\\x20no-cache\\r\\nConnection:\\x20close\\r\\nContent-Type\nSF::\\x20text/html\\r\\n\\r\\n<html><body><h1>408\\x20Request\\x20Time-out</h1>\\n\nSF:Your\\x20browser\\x20didn't\\x20send\\x20a\\x20complete\\x20request\\x20in\\x20\nSF:time\\.\\n</body></html>\\n\");\n\nService detection performed. Please report any incorrect results at https://nmap.org/submit/ .\nNmap done: 1 IP address (1 host up) scanned in 22.69 seconds\n",
+  "stderr": "",
+  "status": "done",
+  "tool": "nmap",
+  "targets": [
+    "acc-serv-deploy.testlab.corporatetools.com"
+  ],
+  "target_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/inputs/nmap-b689481964182c02.txt",
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/nmap/nmap-b689481964182c02.xml",
+  "updated_at": "2026-12-22T01:06:50.475202"
+}

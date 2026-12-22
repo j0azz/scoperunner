@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "thinkingphones.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.thinkingphones.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-7b6ea093012476d7.txt",
+  "started_at": "2026-12-22T01:04:37.952240",
+  "exit_code": 0,
+  "stdout": "fw-vpn-bos1.thinkingphones.com\ncrm.thinkingphones.com\nwww.thinkingphones.com\n216.93.243.66.thinkingphones.com\nfw-vpn-cam1.thinkingphones.com\nportal.qa.thinkingphones.com\ncitadel-stage.thinkingphones.com\nhub-lab.thinkingphones.com\n216.93.243.76.thinkingphones.com\nfloppy-dev.thinkingphones.com\nmb.thinkingphones.com\ncitadel.thinkingphones.com\nportal.thinkingphones.com\n216.93.243.67.thinkingphones.com\n216.93.243.73.thinkingphones.com\nvap-jenkins.thinkingphones.com\npostbox-stage.thinkingphones.com\npostbox.thinkingphones.com\nsynapse.thinkingphones.com\n216.93.243.69.thinkingphones.com\nhealth.thinkingphones.com\nhub.thinkingphones.com\nhub-stage.thinkingphones.com\nsynapse2.thinkingphones.com\nbos-cpe1.thinkingphones.com\nhub-dev.thinkingphones.com\nauth-stage.thinkingphones.com\n208.118.239.132.thinkingphones.com\n208.118.239.133.thinkingphones.com\n216.93.243.68.thinkingphones.com\n216.93.243.70.thinkingphones.com\nhelpdesk.thinkingphones.com\nwarden-dev.thinkingphones.com\nfw-vpn-sfo1.thinkingphones.com\ninfo.thinkingphones.com\ngo-dir1.qa.thinkingphones.com\ngo-dir1.qtw.thinkingphones.com\nauth.thinkingphones.com\ncitadel-dev.thinkingphones.com\nqa.thinkingphones.com\nqtw.thinkingphones.com\n216.93.243.75.thinkingphones.com\ntotpcgi.thinkingphones.com\nauth-alpha.thinkingphones.com\nclip.thinkingphones.com\nsynapse.qa.thinkingphones.com\n216.93.243.71.thinkingphones.com\n216.93.243.74.thinkingphones.com\nhealth.qa.thinkingphones.com\nportal.qtw.thinkingphones.com\n208.118.239.130.thinkingphones.com\n208.118.239.131.thinkingphones.com\n216.93.243.78.thinkingphones.com\nfax.thinkingphones.com\ngo-dir.thinkingphones.com\nsfo-cpe1.thinkingphones.com\nfloppy.thinkingphones.com\nfloppy-stage.thinkingphones.com\nwarden-stage.thinkingphones.com\nx.qtw.thinkingphones.com\nbackup.clip-stage.thinkingphones.com\nsynapse2.qtw.thinkingphones.com\njenkins.thinkingphones.com\n216.93.243.72.thinkingphones.com\nsjo-cpe1.thinkingphones.com\nwarden.thinkingphones.com\ndocs.thinkingphones.com\nx.qa.thinkingphones.com\nclip-stage.thinkingphones.com\nsynapse2.qa.thinkingphones.com\n208.118.239.134.thinkingphones.com\n216.93.243.77.thinkingphones.com\nws.thinkingphones.com\nr.qa.thinkingphones.com\ngo-dir1.thinkingphones.com\nsynapse.qtw.thinkingphones.com\nauth-dev.thinkingphones.com\nchef-jenkins.thinkingphones.com\npostbox-dev.thinkingphones.com\nreports.thinkingphones.com\nash-cpe1.thinkingphones.com\nbos-cga-fc1.thinkingphones.com\njenkins-lab.thinkingphones.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:05:09.333631"
+}

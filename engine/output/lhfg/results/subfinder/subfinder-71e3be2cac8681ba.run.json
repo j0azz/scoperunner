@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "kangu.com.br",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.kangu.com.br"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-71e3be2cac8681ba.txt",
+  "started_at": "2026-12-22T00:56:16.050616",
+  "exit_code": 0,
+  "stdout": "cfirst.kangu.com.br\nlp.kangu.com.br\nsandbox.kangu.com.br\nvps.kangu.com.br\nrocketchat.kangu.com.br\nportal-01.kangu.com.br\nhomologacao.kangu.com.br\ndrive.kangu.com.br\ncron.kangu.com.br\npreportal.kangu.com.br\ngestaodeterceiros.kangu.com.br\njobs.kangu.com.br\nbotardomaster.kangu.com.br\nappn.kangu.com.br\nmariadb.kangu.com.br\ndeveloper.kangu.com.br\npages.kangu.com.br\nwebmail.kangu.com.br\nsquad-meli.kangu.com.br\nhom.kangu.com.br\napi.kangu.com.br\nmysql.kangu.com.br\napp.kangu.com.br\najuda.kangu.com.br\nns1.kangu.com.br\nmagento.kangu.com.br\ndocker.kangu.com.br\nproxysql.kangu.com.br\nsite.kangu.com.br\nsentry.kangu.com.br\nsecurity.kangu.com.br\nhooks.kangu.com.br\ndeploy.kangu.com.br\nbatch.kangu.com.br\nportaldotitular.kangu.com.br\nns2.kangu.com.br\nstaging.kangu.com.br\nchat.kangu.com.br\naws-105.kangu.com.br\napp-hom.kangu.com.br\nportal.kangu.com.br\nzabbix.kangu.com.br\nli.kangu.com.br\ndba.kangu.com.br\ncpanel.kangu.com.br\ntest.kangu.com.br\nwww2.kangu.com.br\nwww.kangu.com.br\ncolaborador.kangu.com.br\ngo.kangu.com.br\npreportal-aws.kangu.com.br\nmail.kangu.com.br\ndemo.kangu.com.br\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T00:56:58.547875"
+}

@@ -1,0 +1,19 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "playwsop.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "exit_code": 0,
+  "stdout": "227g.playwsop.com\nen.playwsop.com\n229.playwsop.com\nimages.playwsop.com\nwsop-stage-internal.playwsop.com\nstage13.playwsop.com\nstage20.playwsop.com\ndev.playwsop.com\nfilesk.playwsop.com\npoker-stage103.playwsop.com\n229g.playwsop.com\nautodiscover.playwsop.com\nfb-og-v2-prod.playwsop.com\npoker.playwsop.com\nstage38.playwsop.com\nstage28.playwsop.com\nstage35.playwsop.com\nswag-shopy.playwsop.com\nn.playwsop.com\nflsg.playwsop.com\n33.playwsop.com\ntracking.playwsop.com\nstage24.playwsop.com\nstage30.playwsop.com\nstage42.playwsop.com\nwww.preprod.playwsop.com\nwww.swag-shop.playwsop.com\ncomg.playwsop.com\nstage54.playwsop.com\nstage37.playwsop.com\ndslg.playwsop.com\ncorp.playwsop.com\ntrackingc.playwsop.com\npoker-stage20k.playwsop.com\nstage5y.playwsop.com\nwww.playwsop.com\nstage8.playwsop.com\npoker-stage51k.playwsop.com\nwww.powerholders.playwsop.com\n209.playwsop.com\npoker-stage32k.playwsop.com\ncdn.playwsop.com\nstage15.playwsop.com\nblobk.core.playwsop.com\ndevi.playwsop.com\npoker-stage37k.playwsop.com\n236.playwsop.com\ncdng.playwsop.com\nstage7.playwsop.com\nfls.playwsop.com\nn4.playwsop.com\n236g.playwsop.com\npreprod.playwsop.com\nstage10.playwsop.com\nstage36.playwsop.com\n118.playwsop.com\n222g.playwsop.com\ndial.playwsop.com\npowerholders.playwsop.com\nstage16.playwsop.com\nstage52.playwsop.com\nstage22.playwsop.com\nstage40.playwsop.com\nwww.fb-og-v2-prod.playwsop.com\npoker-stage31k.playwsop.com\nad.playwsop.com\nstage27.playwsop.com\npreproda.playwsop.com\npokeri.playwsop.com\nemail.playwsop.com\nemail7.playwsop.com\nswag-shop.playwsop.com\nstage12.playwsop.com\nstage11.playwsop.com\ncs.playwsop.com\npreprod-test.playwsop.com\n227.playwsop.com\ndsl.playwsop.com\nwww.poker.playwsop.com\nstage5.playwsop.com\nstage14.playwsop.com\npoker-stage25k.playwsop.com\ncore.playwsop.com\napi.playwsop.com\nwc.playwsop.com\nstage34.playwsop.com\nstage1.playwsop.com\n222.playwsop.com\ncom.playwsop.com\nwwwi.playwsop.com\napi5.playwsop.com\npay.playwsop.com\nstage17.playwsop.com\nstage43.playwsop.com\ntest.playwsop.com\ndemo.playwsop.com\npoker-stage16.playwsop.com\nstage48.playwsop.com\npoker-stage18k.playwsop.com\nstatic.playwsop.com\nblog.playwsop.com\nl.playwsop.com\nstage6.playwsop.com\nstage55.playwsop.com\nstage53.playwsop.com\nfiles.playwsop.com\n",
+  "stderr": "",
+  "tool": "subfinder",
+  "targets": [
+    "*.playwsop.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261221/vulnassess/results/subfinder/subfinder-4c77354664c4e928.txt",
+  "updated_at": "2026-12-22T00:40:46.676212"
+}

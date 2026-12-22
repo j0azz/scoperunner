@@ -1,0 +1,21 @@
+{
+  "command": [
+    "nuclei",
+    "-l",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/nuclei-9c833dd01f571ee0.txt",
+    "-silent",
+    "-severity",
+    "critical,high",
+    "-jsonl",
+    "-o",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/nuclei/nuclei-9c833dd01f571ee0.txt"
+  ],
+  "status": "running",
+  "tool": "nuclei",
+  "targets": [
+    "northwestregisteredagent.com"
+  ],
+  "target_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/nuclei-9c833dd01f571ee0.txt",
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/nuclei/nuclei-9c833dd01f571ee0.txt",
+  "started_at": "2026-12-22T01:26:02.924931"
+}

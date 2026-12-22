@@ -1,0 +1,65 @@
+{
+  "results": [
+    {
+      "canonical": {
+        "task": {
+          "url": "meet2.corporatetools.com"
+        },
+        "page": {
+          "url": "meet2.corporatetools.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "automatic",
+        "domain": "meet2.corporatetools.com",
+        "apexDomain": "corporatetools.com",
+        "time": "2026-11-24T17:04:13.786Z",
+        "source": "certstream-suspicious",
+        "uuid": "01a20e83-bf3a-74ca-b944-e68c4e841c95",
+        "url": "https://meet2.corporatetools.com/"
+      },
+      "stats": {
+        "uniqIPs": 2,
+        "uniqCountries": 1,
+        "dataLength": 7665826,
+        "encodedDataLength": 3453532,
+        "requests": 53
+      },
+      "page": {
+        "country": "US",
+        "server": "nginx",
+        "ip": "3.131.232.188",
+        "apexDomainAgeDays": 4065,
+        "language": "gl",
+        "mimeType": "text/html",
+        "title": "Jitsi Meet",
+        "url": "https://meet2.corporatetools.com/",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 0,
+        "ptr": "ec2-3-131-232-188.us-east-2.compute.amazonaws.com",
+        "domainAgeDays": 2015,
+        "tlsValidFrom": "2026-11-24T00:00:00.000Z",
+        "domain": "meet2.corporatetools.com",
+        "apexDomain": "corporatetools.com",
+        "asnname": "AMAZON-02 - Amazon.com, Inc., US",
+        "asn": "AS16509",
+        "tlsIssuer": "ZeroSSL ECC DV SSL CA 2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a20e83-bf3a-74ca-b944-e68c4e841c95",
+      "_score": null,
+      "sort": [
+        1795539853786,
+        "01a20e83-bf3a-74ca-b944-e68c4e841c95"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a20e83-bf3a-74ca-b944-e68c4e841c95/",
+      "screenshot": "https://urlscan.io/screenshots/01a20e83-bf3a-74ca-b944-e68c4e841c95.png"
+    }
+  ],
+  "total": 1,
+  "took": 45,
+  "has_more": false,
+  "search_date_limit_days": 30
+}

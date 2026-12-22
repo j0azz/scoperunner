@@ -1,0 +1,19 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "acx.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "exit_code": 0,
+  "stdout": "help.acx.com\ntp.7e1aa8deb-frontier.acx.com\nwww.origin-www.acx.com\nrampapi.acx.com\ncdn.acx.com\nwiki.acx.com\nww.acx.com\nramp-api.acx.com\ndashboard-tmp.acx.com\nstream.acx.com\nwww.blog.acx.com\ncelyx.acx.com\norigin-celyx.acx.com\nwww.acx.com\nmail.acx.com\nblog.acx.com\nramp-api-gamma.acx.com\nramp-api.integ.acx.com\napi.acx.com\ndata.acx.com\ndns.acx.com\nwww.cdn.acx.com\naccount.acx.com\ndashboard-tmpq.acx.com\nramp-api-alpha.integ.acx.com\ndns1.acx.com\nmail1.acx.com\nwww.help.acx.com\nwww.dashboard-tmp.acx.com\norigin-www.acx.com\naudible-acx-feature.acx.com\nazure.acx.com\ndev.acx.com\nhelpyv.acx.com\n",
+  "stderr": "",
+  "tool": "subfinder",
+  "targets": [
+    "*.acx.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261221/vulnassess/results/subfinder/subfinder-d2755989eb58fcdf.txt",
+  "updated_at": "2026-12-22T00:29:46.906753"
+}

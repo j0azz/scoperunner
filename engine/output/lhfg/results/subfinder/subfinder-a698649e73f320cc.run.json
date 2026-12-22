@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "iron.xyz",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.iron.xyz"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-a698649e73f320cc.txt",
+  "started_at": "2026-12-22T01:07:53.155880",
+  "exit_code": 0,
+  "stdout": "www.iron.xyz\nalertmanager.internal.sandbox.iron.xyz\nargocd.internal.snd.sandbox.iron.xyz\ngrafana.internal.dev.dev.iron.xyz\nprometheus.internal.dev.iron.xyz\nprometheus.internal.sandbox.iron.xyz\nargocd.internal.dev.dev.iron.xyz\ndocs.iron.xyz\nprometheus.internal.prod.iron.xyz\napi.sandbox.iron.xyz\napi.iron.xyz\ndev.iron.xyz\ninternaldocs.iron.xyz\npublic.iron.xyz\nsandbox.iron.xyz\nstatus.iron.xyz\nalertmanager.internal.dev.iron.xyz\napp.snd.sandbox.iron.xyz\nalertmanager.internal.prod.iron.xyz\napp.dev.iron.xyz\napp.iron.xyz\napp.sandbox.iron.xyz\ndocs2.iron.xyz\ngrafana.internal.dev.iron.xyz\ngrafana.internal.prod.iron.xyz\ngrafana.internal.prod.prod.iron.xyz\napp.dev.dev.iron.xyz\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:08:24.619392"
+}

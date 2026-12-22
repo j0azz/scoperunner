@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "vliegwinkel.nl",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.vliegwinkel.nl"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-53237b6c7c51b487.txt",
+  "started_at": "2026-12-22T01:00:10.379042",
+  "exit_code": 0,
+  "stdout": "boeking.vliegwinkel.nl\npakketreizen.vliegwinkel.nl\nupsellapi.development.vliegwinkel.nl\nsst-preview.vliegwinkel.nl\napi.staging.vliegwinkel.nl\nsecure.hotels.vliegwinkel.nl\nanalytics.development.vliegwinkel.nl\nspecialofferapi.staging.vliegwinkel.nl\nanalytics-gce.vliegwinkel.nl\nupsellapi-gce.vliegwinkel.nl\ne.vliegwinkel.nl\nstaging.vliegwinkel.nl\nssc.vliegwinkel.nl\nvoucherapi-old.development.vliegwinkel.nl\nupsellapi.staging.vliegwinkel.nl\nvoucherapi.staging.vliegwinkel.nl\nupsellapi.vliegwinkel.nl\nsst.vliegwinkel.nl\napi-test.development.vliegwinkel.nl\napi-test.staging.vliegwinkel.nl\napi.vliegwinkel.nl\nm.vliegwinkel.nl\nanalytics.staging.vliegwinkel.nl\ncfe-20672-acceptance.vliegwinkel.nl\nnieuw.vliegwinkel.nl\napi.development.vliegwinkel.nl\nblog.vliegwinkel.nl\nanalyticsapi.staging.vliegwinkel.nl\na.vliegwinkel.nl\nvoucherapi.development.vliegwinkel.nl\nunstable.vliegwinkel.nl\ncars.vliegwinkel.nl\ndevelopment.vliegwinkel.nl\nhotel.vliegwinkel.nl\nvoucherapi-old.staging.vliegwinkel.nl\nhotels.vliegwinkel.nl\ndevpakketreizen.vliegwinkel.nl\nwww.vliegwinkel.nl\nanalytics.vliegwinkel.nl\nspecialofferapi.development.vliegwinkel.nl\nuatpakketreizen.vliegwinkel.nl\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:01:01.914507"
+}

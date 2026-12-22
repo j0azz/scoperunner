@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "mavenlab.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.mavenlab.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-a01576a9baa5c705.txt",
+  "started_at": "2026-12-22T01:06:08.406257",
+  "exit_code": 0,
+  "stdout": "mamre.mavenlab.com\nindependance.mavenlab.com\nwww.aggregate.mavenlab.com\nv2.mavenlab.com\nwww.mavenlab.com\njericho.mavenlab.com\nsupport.mavenlab.com\nsmtp.mavenlab.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:07:09.157564"
+}

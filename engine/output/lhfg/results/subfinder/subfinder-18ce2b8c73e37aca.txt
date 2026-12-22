@@ -1,0 +1,6 @@
+tp-oci-cp-iad-01.prod.cloud.8x8.com
+tp-oci-cp-phx-01.prod.cloud.8x8.com
+unique.08c8b8a7.prod.cloud.8x8.com
+unique.2d90dcdd.prod.cloud.8x8.com
+unique.c9108532.prod.cloud.8x8.com
+us-west-2.prod.cloud.8x8.com

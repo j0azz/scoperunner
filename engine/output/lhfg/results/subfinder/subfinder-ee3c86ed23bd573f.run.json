@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "staging.cloud.8x8.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.staging.cloud.8x8.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-ee3c86ed23bd573f.txt",
+  "started_at": "2026-12-22T01:05:09.461415",
+  "exit_code": 0,
+  "stdout": "unique.96ca564f.staging.cloud.8x8.com\nglobal-chalet-ng.staging.cloud.8x8.com\ntp-aws-usw2-08.staging.cloud.8x8.com\ntp-oci-cp-iad-01.staging.cloud.8x8.com\nunique.6fe079fe.staging.cloud.8x8.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:05:41.867238"
+}

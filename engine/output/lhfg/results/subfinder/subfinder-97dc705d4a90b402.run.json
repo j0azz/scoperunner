@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "msteams.8x8.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.msteams.8x8.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-97dc705d4a90b402.txt",
+  "started_at": "2026-12-22T01:05:47.076187",
+  "exit_code": 0,
+  "stdout": "aeuwa03.msteams.8x8.com\naeuwa08.msteams.8x8.com\naueast101.msteams.8x8.com\nmail.ausea02.msteams.8x8.com\nbaueb01.msteams.8x8.com\nbeuwc02.msteams.8x8.com\naeuwa62.msteams.8x8.com\nmail.aauea02.msteams.8x8.com\naassa05.msteams.8x8.com\naused12.msteams.8x8.com\naused15.msteams.8x8.com\naused16.msteams.8x8.com\nauswa07.msteams.8x8.com\nwww.auswa03.msteams.8x8.com\nachxa01.msteams.8x8.com\nausea10.msteams.8x8.com\naused10.msteams.8x8.com\naeuwa14.msteams.8x8.com\naeuwf12.msteams.8x8.com\naeuwf16.msteams.8x8.com\naused07.msteams.8x8.com\naused11.msteams.8x8.com\nbeuwb01.msteams.8x8.com\naeuwf15.msteams.8x8.com\naeuwf64.msteams.8x8.com\nauswc09.msteams.8x8.com\nbuseb01.msteams.8x8.com\naeuwf19.msteams.8x8.com\nausea12.msteams.8x8.com\nausea17.msteams.8x8.com\nausea19.msteams.8x8.com\nauswa06.msteams.8x8.com\naeuwa13.msteams.8x8.com\naused04.msteams.8x8.com\nauswa12.msteams.8x8.com\nmail.aeuwa03.msteams.8x8.com\nmail.auswa03.msteams.8x8.com\naassa03.msteams.8x8.com\naeuwa01.msteams.8x8.com\naeuwa63.msteams.8x8.com\naeuwf03.msteams.8x8.com\naeuwf06.msteams.8x8.com\naused05.msteams.8x8.com\naused06.msteams.8x8.com\nauswc02.msteams.8x8.com\nbuswb01.msteams.8x8.com\naeuwf14.msteams.8x8.com\najpya02.msteams.8x8.com\nbuswb02.msteams.8x8.com\ntls.msteams.8x8.com\naeuwa15.msteams.8x8.com\naeuwf08.msteams.8x8.com\naeuwf09.msteams.8x8.com\naused17.msteams.8x8.com\nauswa09.msteams.8x8.com\nauswc01.msteams.8x8.com\naeuwa02.msteams.8x8.com\naeuwa06.msteams.8x8.com\naused02.msteams.8x8.com\nbeuwb02.msteams.8x8.com\naeuwa18.msteams.8x8.com\naeuwf18.msteams.8x8.com\nauswa10.msteams.8x8.com\npstnhub2.msteams.8x8.com\nauswc06.msteams.8x8.com\nauswa13.msteams.8x8.com\nbassb01.msteams.8x8.com\naeuwa51.msteams.8x8.com\naassa01.msteams.8x8.com\nausea13.msteams.8x8.com\nausea14.msteams.8x8.com\nausea16.msteams.8x8.com\nauswa03.msteams.8x8.com\nbuseb03.msteams.8x8.com\nbuswb04.msteams.8x8.com\naasea01.msteams.8x8.com\naauea02.msteams.8x8.com\naeuwa11.msteams.8x8.com\nausea02.msteams.8x8.com\naused14.msteams.8x8.com\naused19.msteams.8x8.com\nbuswb03.msteams.8x8.com\naeuwa05.msteams.8x8.com\naeuwf07.msteams.8x8.com\naused09.msteams.8x8.com\nauswa11.msteams.8x8.com\nauswc10.msteams.8x8.com\nbeuwc01.msteams.8x8.com\nausea51-4.msteams.8x8.com\naauea05.msteams.8x8.com\naeuwa12.msteams.8x8.com\nausea05.msteams.8x8.com\nausea61.msteams.8x8.com\nauswc07.msteams.8x8.com\naeuwf02.msteams.8x8.com\naeuwf05.msteams.8x8.com\nausea06.msteams.8x8.com\naused01.msteams.8x8.com\naused03.msteams.8x8.com\nwww.ausea02.msteams.8x8.com\nausea62.msteams.8x8.com\nausea11.msteams.8x8.com\nausea18.msteams.8x8.com\nbuseb02.msteams.8x8.com\nwww.aeuwa03.msteams.8x8.com\naeuwf10.msteams.8x8.com\naeuwf01.msteams.8x8.com\naeuwf11.msteams.8x8.com\naeuwf13.msteams.8x8.com\najpyb02.msteams.8x8.com\nauswc05.msteams.8x8.com\nbuseb04.msteams.8x8.com\nachxb01.msteams.8x8.com\naeuwa09.msteams.8x8.com\naeuwa16.msteams.8x8.com\naeuwf62.msteams.8x8.com\nausea07.msteams.8x8.com\nauswc04.msteams.8x8.com\naauec03.msteams.8x8.com\nausea03.msteams.8x8.com\nausea08.msteams.8x8.com\naused62.msteams.8x8.com\nwww.aauea02.msteams.8x8.com\naeuwa10.msteams.8x8.com\nausea60.msteams.8x8.com\nauswc03.msteams.8x8.com\nauswc08.msteams.8x8.com\naauec01.msteams.8x8.com\naeuwf63.msteams.8x8.com\nausea31.msteams.8x8.com\naused08.msteams.8x8.com\naauea03.msteams.8x8.com\naeuwa64.msteams.8x8.com\nausea09.msteams.8x8.com\naused18.msteams.8x8.com\npstnhub.msteams.8x8.com\nadmin.msteams.8x8.com\naeuwa07.msteams.8x8.com\naeuwa19.msteams.8x8.com\nausea01.msteams.8x8.com\nauswa01.msteams.8x8.com\nauswa05.msteams.8x8.com\nauswa08.msteams.8x8.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:06:18.499365"
+}

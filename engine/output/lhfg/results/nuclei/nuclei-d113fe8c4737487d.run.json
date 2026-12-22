@@ -1,0 +1,21 @@
+{
+  "command": [
+    "nuclei",
+    "-l",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/nuclei-d113fe8c4737487d.txt",
+    "-silent",
+    "-severity",
+    "critical,high",
+    "-jsonl",
+    "-o",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/nuclei/nuclei-d113fe8c4737487d.txt"
+  ],
+  "status": "running",
+  "tool": "nuclei",
+  "targets": [
+    "bitmitigate.epik.com"
+  ],
+  "target_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/nuclei-d113fe8c4737487d.txt",
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/nuclei/nuclei-d113fe8c4737487d.txt",
+  "started_at": "2026-12-22T01:26:03.659412"
+}

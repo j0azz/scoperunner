@@ -1,0 +1,896 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# bug_bounty_pipeline.yaml
+# Orchestrator-agnostic workflow definition.
+# Each flow is self-contained, receives typed assets, emits typed findings.
+# All tools are Kali-native unless noted.
+# ─────────────────────────────────────────────────────────────────────────────
+
+meta:
+  name: bug_bounty_pipeline
+  version: "2.0"
+  mode: responsible_disclosure
+  stealth:
+    base_delay: [3, 8]        # seconds, random jitter
+    phase_cooldown: 20        # seconds between phases
+    max_concurrency: 5
+    user_agents: rotate       # per-target rotation
+  output:
+    root: ./reports
+    format: [json, markdown, html]
+    disclosure_template: true
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# INPUTS
+# ═══════════════════════════════════════════════════════════════════════════════
+
+inputs:
+  manual_targets:
+    type: file
+    path: ./targets/manual.txt
+    format: "one target per line (domain, IP, URL, or scope wildcard)"
+    example: |
+      example.com
+      192.168.1.0/24
+      https://api.example.com
+      *.staging.example.com
+
+  bbp_sources:
+    description: "Auto-ingest open/public programs from top 15 platforms"
+    poll_interval: 3600       # seconds
+    platforms:
+      - name: hackerone
+        url: https://hackerone.com/opportunities/all
+        api: true
+        filter: { status: open, type: public }
+      - name: bugcrowd
+        url: https://bugcrowd.com/programs
+        api: true
+        filter: { status: active, scope: public }
+      - name: intigriti
+        url: https://www.intigriti.com/research/challenges
+        api: true
+        filter: { status: open }
+      - name: yeswehack
+        url: https://yeswehack.com/programs
+        api: true
+        filter: { status: open }
+      - name: synack
+        url: https://synack.com/red/programs
+        api: true
+        filter: { status: active }
+      - name: openbugbounty
+        url: https://openbugbounty.io/
+        api: false
+        filter: { status: open }
+      - name: federal_bug_bounty_us
+        url: https://us-cert.cisa.gov/bounty/
+        api: true
+        filter: { status: open }
+      - name: hackerone_federal
+        url: https://hackerone.com/government
+        api: true
+        filter: { status: open }
+      - name: bugbounty_hunt
+        url: https://bugbountyhunt.io/
+        api: false
+        filter: { status: open }
+      - name: intigriti_enterprise
+        url: https://www.intigriti.com/research/programs
+        api: true
+        filter: { status: open }
+      - name: yeswehack_enterprise
+        url: https://yeswehack.com/programs/enterprise
+        api: true
+        filter: { status: open }
+      - name: synack_safehouse
+        url: https://synack.com/safehouse
+        api: true
+        filter: { status: active }
+      - name: hackerone_private_public
+        url: https://hackerone.com/directory/programs
+        api: true
+        filter: { status: open, bounty: true }
+      - name: bugcrowd_private_public
+        url: https://bugcrowd.com/programs?filter=public
+        api: true
+        filter: { status: active }
+      - name: intigriti_ctf
+        url: https://www.intigriti.com/research/ctf
+        api: true
+        filter: { status: open }
+
+  scope_rules:
+    in_scope: []              # populated from platform API + manual
+    out_of_scope: []
+    asset_types: [domain, subdomain, ip, ip_range, url, wildcard, api, repo]
+    safe_harbor: respect_platform_rules   # never exceed stated scope
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# PHASE 0: SCOPE INGESTION & NORMALIZATION
+# ═══════════════════════════════════════════════════════════════════════════════
+
+phases:
+  scope_ingestion:
+    description: "Merge all inputs, normalize, deduplicate, classify asset types"
+    steps:
+      - action: fetch_bbp_programs
+        source: inputs.bbp_sources
+        output: ./reports/scope/bbp_programs.json
+        notes: "Extract scope, asset types, safe harbor, bounty info per program"
+
+      - action: load_manual_targets
+        source: inputs.manual_targets
+        output: ./reports/scope/manual_targets.json
+
+      - action: normalize_and_classify
+        input: [bbp_programs.json, manual_targets.json]
+        rules:
+          - pattern: "^[a-z0-9.-]+\\.[a-z]{2,}$"
+            type: domain
+          - pattern: "^\\*\\."
+            type: wildcard
+          - pattern: "^\\d+\\.\\d+\\.\\d+\\.\\d+(/\\d+)?$"
+            type: ip_or_range
+          - pattern: "^https?://"
+            type: url
+          - pattern: "github\\.com/|gitlab\\.com/|bitbucket\\.org/"
+            type: code_repo
+          - pattern: "/api/|/v[0-9]+/|/graphql"
+            type: api_endpoint
+        output: ./reports/scope/classified_assets.json
+        deduplicate: true
+
+      - action: build_asset_graph
+        input: classified_assets.json
+        output: ./reports/scope/asset_graph.json
+        notes: "Each node = asset, edges = relationships (subdomain-of, ip-of, url-on, etc.)"
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# PHASE 1: ASSET DISCOVERY (expand scope outward)
+# ═══════════════════════════════════════════════════════════════════════════════
+
+  asset_discovery:
+    description: "Expand initial scope into full asset inventory"
+    triggers:
+      - on: domain
+        action: domain_discovery
+      - on: ip_or_range
+        action: ip_discovery
+      - on: url
+        action: url_discovery
+      - on: code_repo
+        action: repo_discovery
+    steps:
+
+      # ── Domain → Subdomains (1st, 2nd, 3rd order) ──
+      domain_discovery:
+        description: "Passive + active subdomain enumeration, 3 levels deep"
+        flows:
+          passive:
+            tools:
+              - name: amass
+                args: ["enum", "-d", "{domain}", "-oA", "{out}/amass"]
+                output: subdomains
+              - name: subfinder
+                args: ["-d", "{domain}", "-all", "-silent", "-o", "{out}/subfinder.txt"]
+                output: subdomains
+              - name: theHarvester
+                args: ["-d", "{domain}", "-b", "all", "-f", "{out}/theharvester"]
+                output: subdomains
+              - name: crtsh
+                args: ["--domain", "{domain}", "--output", "{out}/crtsh.json"]
+                method: https://crt.sh/?q=%25.{domain}&output=json
+                output: subdomains, certificates
+              - name: dnsdumpster
+                args: ["--domain", "{domain}", "--output", "{out}/dnsdumpster.json"]
+                output: subdomains, ips
+            merge: union
+            output: ./reports/discovery/{domain}/subdomains_passive.txt
+
+          active:
+            tools:
+              - name: dnsx
+                args: ["-l", "{subdomains_passive}", "-silent", "-json",
+                       "-cname", "-resp", "-a", "-aaaa", "-mx", "-ns", "-txt", "-srv",
+                       "-o", "{out}/dnsx.jsonl"]
+                output: subdomains, ips, dns_records
+              - name: dnsrecon
+                args: ["-t", "std,brute,zone,txt,null,anames", "-d", "{domain}",
+                       "-w", "/usr/share/wordlists/dns-recon/easy.txt",
+                       "-o", "{out}/dnsrecon/"]
+                output: subdomains, dns_records
+              - name: fierce
+                args: ["--dns_servers", "8.8.8.8,1.1.1.1", "-domain", "{domain}",
+                       "-output_file", "{out}/fierce.txt"]
+                output: subdomains
+            merge: union
+            output: ./reports/discovery/{domain}/subdomains_active.txt
+
+          classify_order:
+            description: "Classify subdomains by depth (1st, 2nd, 3rd order)"
+            rules:
+              - pattern: "^[a-z0-9-]+\\.{domain}$"
+                order: 1
+              - pattern: "^[a-z0-9-]+\\.[a-z0-9-]+\\.{domain}$"
+                order: 2
+              - pattern: "^[a-z0-9-]+\\.[a-z0-9-]+\\.[a-z0-9-]+\\.{domain}$"
+                order: 3
+            output:
+              - ./reports/discovery/{domain}/subdomains_1st.txt
+              - ./reports/discovery/{domain}/subdomains_2nd.txt
+              - ./reports/discovery/{domain}/subdomains_3rd.txt
+
+          cert_expansion:
+            description: "Extract SANs from certs → new subdomains"
+            tools:
+              - name: testssl.sh
+                args: ["--jsonfile", "{out}/testssl/{sub}.json", "{sub}"]
+                extract: subject_alt_name
+              - name: nmap
+                args: ["-p", "443", "--script", "ssl-cert", "-oJ", "{out}/sslcert_{sub}.json", "{sub}"]
+                extract: subject_alt_name
+            feed_forward: true   # new subs re-enter domain_discovery
+
+          dns_expansion:
+            description: "Extract new subdomains from CNAME/MX/SRV/NS targets"
+            tools:
+              - name: dnsx
+                args: ["-l", "{subdomains_all}", "-cname", "-resp", "-json", "-o", "{out}/dnsx_expand.jsonl"]
+            extract: [cname_target, mx_exchange, srv_target, ns_target]
+            filter: "must end with {domain}"
+            feed_forward: true
+
+        output:
+          subdomains: ./reports/discovery/{domain}/subdomains_all.txt
+          ips: ./reports/discovery/{domain}/ips.txt
+          dns_records: ./reports/discovery/{domain}/dns_records.json
+          certificates: ./reports/discovery/{domain}/certificates.json
+
+      # ── IP → Reverse DNS, ASN, open ports ──
+      ip_discovery:
+        description: "Reverse lookup, ASN, adjacent IPs"
+        tools:
+          - name: dnsx
+            args: ["-l", "{ips}", "-reverse", "-silent", "-json", "-o", "{out}/reverse.jsonl"]
+            output: domains
+          - name: masscan
+            args: ["-p", "80,443,8080,8443,22,3389,8081,8090,9200",
+                   "--rate", "1000", "-oJ", "{out}/masscan.json", "{ip_range}"]
+            output: open_ports
+          - name: nmap
+            args: ["-sV", "--script", "vuln,default", "-p", "{open_ports}",
+                   "-oJ", "{out}/nmap_{ip}.json", "{ip}"]
+            output: services, versions, vulns
+          - name: shodan
+            args: ["host", "{ip}", "--json"]
+            method: api
+            output: banners, vulns, history
+          - name: censys
+            args: ["search", "ip", "{ip}", "--json"]
+            method: api
+            output: banners, vulns
+        output:
+          reverse_dns: ./reports/discovery/{ip}/reverse_dns.txt
+          services: ./reports/discovery/{ip}/services.json
+          open_ports: ./reports/discovery/{ip}/ports.json
+
+      # ── URL → Full crawl, params, endpoints ──
+      url_discovery:
+        description: "Crawl, extract links, forms, JS endpoints"
+        tools:
+          - name: httpx
+            args: ["-l", "{urls}", "-silent", "-sc", "-title", "-server",
+                   "-td", "-ip", "-cdn", "-tech", "-json",
+                   "-rl", "{rate}", "-t", "{threads}", "-o", "{out}/httpx.jsonl"]
+            output: live_urls, tech
+          - name: katana
+            args: ["-u", "{url}", "-d", "3", "-jc", "-ff",
+                   "-rl", "{rate}", "-t", "{threads}", "-o", "{out}/katana.txt"]
+            output: urls, params, forms
+          - name: gau
+            args: ["{domain}", "-o", "{out}/gau.txt"]
+            output: urls
+          - name: waybackurls
+            args: ["{domain}", "-o", "{out}/wayback.txt"]
+            output: urls
+          - name: linkfinder
+            args: ["-i", "{url}", "-o", "{out}/linkfinder.txt"]
+            output: js_endpoints
+          - name: nuclei
+            args: ["-u", "{url}", "-t", "http/technologies/", "-json", "-o", "{out}/tech.jsonl"]
+            output: technologies
+        output:
+          urls: ./reports/discovery/{url}/urls_all.txt
+          parameters: ./reports/discovery/{url}/params.txt
+          forms: ./reports/discovery/{url}/forms.json
+          js_endpoints: ./reports/discovery/{url}/js_endpoints.txt
+          technologies: ./reports/discovery/{url}/tech.json
+
+      # ── Code Repo → SAST, secrets, dependencies ──
+      repo_discovery:
+        description: "Clone, analyze, scan for vulns and secrets"
+        tools:
+          - name: git
+            args: ["clone", "--depth", "1", "{repo_url}", "{out}/repo/"]
+            output: source_code
+          - name: semgrep
+            args: ["scan", "--config", "auto", "--json",
+                   "-o", "{out}/semgrep.json", "{out}/repo/"]
+            output: sast_findings
+          - name: bandit
+            args: ["-r", "{out}/repo/", "-f", "json", "-o", "{out}/bandit.json"]
+            output: sast_findings
+          - name: codeql
+            args: ["database", "create", "{out}/codeql_db", "--language", "auto",
+                   "--", "git", "clone", "{repo_url}"]
+            args2: ["codeql", "database", "analyze", "{out}/codeql_db",
+                    "{out}/codeql_db/qlpack.yml", "--format", "sarif",
+                    "-o", "{out}/codeql.sarif"]
+            output: sast_findings
+          - name: trufflehog
+            args: ["filesystem", "{out}/repo/", "--json", "--results", "verified,unknown",
+                   "-o", "{out}/trufflehog.json"]
+            output: secrets
+          - name: gitleaks
+            args: ["detect", "--source", "{out}/repo/", "--report-format", "json",
+                   "--report-path", "{out}/gitleaks.json"]
+            output: secrets
+          - name: dependabot
+            args: ["analyze", "{out}/repo/"]
+            output: vulnerable_dependencies
+          - name: npm_audit
+            args: ["audit", "--json"]
+            condition: "package.json exists"
+            output: vulnerable_dependencies
+          - name: pip_audit
+            args: ["-r", "requirements.txt", "-f", "json"]
+            condition: "requirements.txt exists"
+            output: vulnerable_dependencies
+          - name: go_vuln
+            args: ["scan"]
+            condition: "go.mod exists"
+            output: vulnerable_dependencies
+          - name: repo_inspect
+            args: ["{repo_url}", "--json"]
+            output: metadata, languages, size, last_commit
+        output:
+          sast: ./reports/discovery/{repo}/sast_findings.json
+          secrets: ./reports/discovery/{repo}/secrets.json
+          dependencies: ./reports/discovery/{repo}/vuln_deps.json
+          metadata: ./reports/discovery/{repo}/metadata.json
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# PHASE 2: PER-ASSET-TYPE VULN FLOWS
+# ═══════════════════════════════════════════════════════════════════════════════
+
+  vuln_flows:
+    description: "Each asset type triggers its own assessment flow"
+
+    # ─────────────────────────────────────────────────────────────────────────
+    domain_flow:
+      trigger: asset_type == domain
+      description: "Domain-level checks (DNS, email, infra)"
+      steps:
+        - name: dns_security
+          tools:
+            - name: dnsrecon
+              args: ["-t", "zone", "-d", "{domain}"]
+              check: zone_transfer
+            - name: dnsrecon
+              args: ["-t", "null", "-d", "{domain}"]
+              check: null_records
+            - name: dnsrecon
+              args: ["-t", "txt", "-d", "{domain}"]
+              check: spf_dkim_dmarc
+            - name: amass
+              args: ["enum", "-d", "{domain}", "-passive"]
+              check: dns_rebinding
+          findings: [zone_transfer, dns_rebinding, spf_misconfig, dmarc_missing]
+
+        - name: email_security
+          tools:
+            - name: swaks
+              args: ["--to", "test@{domain}", "--server", "{mx}", "--headers", "From:attacker@evil.com"]
+              check: open_relay
+            - name: nmap
+              args: ["-p", "25,465,587", "--script", "smtp-enum,smtp-open-relay,smtp-users",
+                     "-oJ", "{out}/smtp.json", "{mx}"]
+              check: [open_relay, user_enum, weak_tls]
+          findings: [open_relay, smtp_user_enum, smtp_weak_auth]
+
+        - name: infra_fingerprint
+          tools:
+            - name: nmap
+              args: ["-sV", "-sC", "--script", "vuln", "-p-",
+                     "-oJ", "{out}/nmap_full.json", "{domain}"]
+              check: [open_ports, service_vulns, version_disclosure]
+            - name: masscan
+              args: ["-p", "1-65535", "--rate", "5000", "-oJ", "{out}/masscan.json", "{domain}"]
+              check: open_ports
+          findings: [open_ports, service_vuln, version_disclosure]
+
+    # ─────────────────────────────────────────────────────────────────────────
+    subdomain_flow:
+      trigger: asset_type == subdomain
+      description: "Subdomain-level checks (takeover, HTTP, service)"
+      steps:
+        - name: subdomain_takeover
+          tools:
+            - name: subjack
+              args: ["-c", "{subdomain}", "-t", "10", "-o", "{out}/subjack.txt"]
+              check: dangling_cname
+            - name: nuclei
+              args: ["-u", "https://{subdomain}", "-t", "http/takeovers/",
+                     "-json", "-o", "{out}/takeover.jsonl"]
+              check: takeover
+          findings: [subdomain_takeover]
+
+        - name: http_service_check
+          tools:
+            - name: httpx
+              args: ["-u", "https://{subdomain}", "-silent", "-sc", "-title",
+                     "-server", "-td", "-cdn", "-tech", "-json", "-o", "{out}/httpx.jsonl"]
+              check: [live, tech, cdn, status]
+            - name: whatweb
+              args: ["https://{subdomain}", "--no-color"]
+              check: technology
+            - name: testssl.sh
+              args: ["--jsonfile", "{out}/testssl.json", "{subdomain}"]
+              check: [weak_cipher, rc4, no_forward_secrecy, expired_cert, cert_mismatch]
+          findings: [weak_tls, expired_cert, tech_exposure, cdn_misconfig]
+
+        - name: service_version_vuln
+          tools:
+            - name: nmap
+              args: ["-sV", "--script", "vuln", "-p", "{open_ports}",
+                     "-oJ", "{out}/nmap.json", "{subdomain}"]
+              check: [service_vuln, version_mismatch]
+          findings: [service_vuln, known_cve]
+
+    # ─────────────────────────────────────────────────────────────────────────
+    url_flow:
+      trigger: asset_type == url
+      description: "URL-level checks (params, injection, misconfig, business logic)"
+      steps:
+        - name: parameter_discovery
+          tools:
+            - name: ffuf
+              args: ["-u", "{url}/FUZZ", "-X", "POST", "-d", "FUZZ=1",
+                     "-w", "/usr/share/seclists/Discovery/Web-Content/burp-parameter-names.txt",
+                     "-fs", "3", "-mc", "200,301,302,401,403,500",
+                     "-rl", "{rate}", "-t", "5", "-o", "{out}/ffuf_params.json", "-of", "json"]
+              check: hidden_params
+            - name: arjun
+              args: ["-u", "{url}", "-i", "0", "-w",
+                     "/usr/share/seclists/Discovery/Web-Content/burp-parameter-names.txt",
+                     "-t", "3", "-d", "2"]
+              check: hidden_params
+            - name: paramspider
+              args: ["-q", "{domain}", "-o", "{out}/paramspider.txt"]
+              check: known_params
+          findings: [hidden_params, param_enum]
+
+        - name: injection_testing
+          tools:
+            - name: sqlmap
+              args: ["-u", "{url}", "--batch", "--level", "2", "--risk", "1",
+                     "--random-agent", "--rate", "{rate}", "--threads", "4",
+                     "--forms", "--os-check", "--output-dir", "{out}/sqlmap/"]
+              condition: "params discovered"
+              check: sqli
+            - name: nuclei
+              args: ["-u", "{url}", "-t", "http/injection/",
+                     "-json", "-rl", "{rate}", "-c", "{threads}", "-o", "{out}/injection.jsonl"]
+              check: [xss, sqli, ssrf, rce, lfi, rfi, command_injection, xxe, deserialization]
+            - name: nikto
+              args: ["-h", "{url}", "-Format", "csv", "-output", "{out}/nikto.csv",
+                     "-maxtime", "60s", "-Tuning", "123456789"]
+              check: [xss, sqli, misconfig, outdated]
+          findings: [sqli, xss, ssrf, rce, lfi, command_injection, xxe, deserialization]
+
+        - name: misconfiguration
+          tools:
+            - name: nuclei
+              args: ["-u", "{url}", "-t", "http/misconfiguration/",
+                     "-json", "-rl", "{rate}", "-c", "{threads}", "-o", "{out}/misconfig.jsonl"]
+              check: [cors, open_redirect, host_header, cache_poisoning, clickjacking,
+                      info_disclosure, default_credentials, debug_mode]
+            - name: nuclei
+              args: ["-u", "{url}", "-t", "http/headers/",
+                     "-json", "-rl", "{rate}", "-o", "{out}/headers.jsonl"]
+              check: [missing_security_headers, weak_hsts, xss_protection]
+          findings: [cors_misconfig, open_redirect, host_header_injection,
+                     cache_poisoning, clickjacking, info_disclosure,
+                     missing_headers, weak_hsts]
+
+        - name: sensitive_endpoints
+          tools:
+            - name: nuclei
+              args: ["-u", "{url}", "-t", "http/exposures/",
+                     "-json", "-rl", "{rate}", "-o", "{out}/exposures.jsonl"]
+              check: [actuator, swagger, graphql_introspection, debug_console,
+                      api_docs, admin_panel, backup_files, source_map]
+            - name: gobuster
+              args: ["dir", "-u", "{url}", "-w",
+                     "/usr/share/wordlists/dirb/common.txt",
+                     "-x", "php,asp,aspx,html,txt,json,xml,yml,env,bak,zip,sql,log",
+                     "-t", "10", "-rl", "{rate}", "-b", "403,404,500,501,503",
+                     "-o", "{out}/gobuster.txt"]
+              check: hidden_paths
+            - name: dirsearch
+              args: ["-u", "{url}", "-w",
+                     "/usr/share/seclists/Discovery/Web-Content/raft-medium-words.txt",
+                     "-e", "php,asp,aspx,html,txt,json,xml,yml,env,bak,zip,sql,log",
+                     "--random-agent", "--timeout", "10", "-o", "{out}/dirsearch.txt", "-f", "txt"]
+              check: hidden_paths
+          findings: [exposed_api, debug_endpoint, backup_file, source_map,
+                     actuator_exposed, graphql_introspection, admin_panel]
+
+        - name: auth_and_session
+          tools:
+            - name: nuclei
+              args: ["-u", "{url}", "-t", "http/auth/",
+                     "-json", "-rl", "{rate}", "-o", "{out}/auth.jsonl"]
+              check: [default_creds, weak_auth, session_fixation, jwt_weak,
+                      idor, privilege_escalation]
+            - name: jwt_tool
+              args: ["--secret", "/usr/share/jwt-secrets/common.txt", "{token}"]
+              condition: "JWT found in response"
+              check: [weak_jwt, alg_none, alg_confusion]
+          findings: [default_credentials, jwt_weak, idor, privilege_escalation,
+                     session_fixation]
+
+        - name: business_logic
+          tools:
+            - name: nuclei
+              args: ["-u", "{url}", "-t", "http/logic/",
+                     "-json", "-rl", "{rate}", "-o", "{out}/logic.jsonl"]
+              check: [race_condition, price_tampering, rate_limit_bypass,
+                      workflow_bypass, mass_assignment]
+          findings: [race_condition, price_tampering, rate_limit_bypass,
+                     workflow_bypass, mass_assignment]
+
+        - name: client_side
+          tools:
+            - name: nuclei
+              args: ["-u", "{url}", "-t", "http/client-side/",
+                     "-json", "-rl", "{rate}", "-o", "{out}/client.jsonl"]
+              check: [xss_stored, xss_reflected, prototype_pollution,
+                      open_redirect_client, sensitive_data_in_js]
+            - name: linkfinder
+              args: ["-i", "{url}", "-o", "{out}/linkfinder.txt"]
+              check: hidden_js_endpoints
+          findings: [xss, prototype_pollution, sensitive_js_data, hidden_endpoints]
+
+    # ─────────────────────────────────────────────────────────────────────────
+    api_flow:
+      trigger: asset_type == api_endpoint
+      description: "API-specific checks (auth, rate limiting, schema, injection)"
+      steps:
+        - name: api_schema_discovery
+          tools:
+            - name: ffuf
+              args: ["-u", "{api_url}/FUZZ", "-w",
+                     "/usr/share/seclists/Discovery/Web-Content/api-verbs.txt",
+                     "-mc", "200,401,403,405", "-o", "{out}/verbs.txt"]
+              check: available_methods
+            - name: nuclei
+              args: ["-u", "{api_url}", "-t", "http/apis/",
+                     "-json", "-o", "{out}/api_schema.jsonl"]
+              check: [swagger, openapi, graphql, grpc]
+          findings: [api_schema_exposed, unauthorized_methods]
+
+        - name: api_auth_bypass
+          tools:
+            - name: nuclei
+              args: ["-u", "{api_url}", "-t", "http/auth/",
+                     "-json", "-rl", "{rate}", "-o", "{out}/api_auth.jsonl"]
+              check: [no_auth, weak_auth, token_leak, key_exposure]
+            - name: arjun
+              args: ["-u", "{api_url}", "-H", "Authorization: Bearer FUZZ",
+                     "-w", "/usr/share/seclists/Discovery/Web-Content/api-keys.txt"]
+              check: hardcoded_keys
+          findings: [api_no_auth, weak_api_key, token_leak]
+
+        - name: api_injection
+          tools:
+            - name: sqlmap
+              args: ["-u", "{api_url}", "--batch", "--level", "3", "--risk", "2",
+                     "--random-agent", "--rate", "{rate}", "--forms",
+                     "--output-dir", "{out}/sqlmap/"]
+              condition: "params discovered"
+              check: sqli
+            - name: nuclei
+              args: ["-u", "{api_url}", "-t", "http/injection/",
+                     "-json", "-rl", "{rate}", "-o", "{out}/api_injection.jsonl"]
+              check: [sqli, xss, ssrf, rce, injection]
+          findings: [api_sqli, api_ssrf, api_rce]
+
+        - name: api_rate_limiting
+          tools:
+            - name: nuclei
+              args: ["-u", "{api_url}", "-t", "http/rate-limit/",
+                     "-json", "-o", "{out}/rate_limit.jsonl"]
+              check: no_rate_limit
+          findings: [no_rate_limit, brute_force_possible]
+
+        - name: graphql_specific
+          condition: "content-type == application/graphql or path contains /graphql"
+          tools:
+            - name: graphql_scanner
+              args: ["-u", "{api_url}", "--introspection", "--batch",
+                     "-o", "{out}/graphql.json"]
+              check: [introspection, batch_query, alias_exhaustion,
+                      depth_limit, persistent_queries]
+          findings: [graphql_introspection, graphql_batch, graphql_depth,
+                     graphql_alias_exhaustion]
+
+    # ─────────────────────────────────────────────────────────────────────────
+    code_repo_flow:
+      trigger: asset_type == code_repo
+      description: "SAST + secrets + dependency vulns (already in asset_discovery,
+                    this is the vuln assessment layer)"
+      steps:
+        - name: sast_analysis
+          tools:
+            - name: semgrep
+              args: ["scan", "--config", "auto", "--severity", "ERROR",
+                     "--json", "-o", "{out}/semgrep_errors.json", "{repo}"]
+              check: [injection, auth, crypto, race, deserialization]
+            - name: semgrep
+              args: ["scan", "--config", "p/python", "--config", "p/javascript",
+                     "--config", "p/java", "--config", "p/go", "--json",
+                     "-o", "{out}/semgrep_lang.json", "{repo}"]
+              check: [language_specific_vulns]
+            - name: bandit
+              args: ["-r", "{repo}", "-f", "json", "-o", "{out}/bandit.json",
+                     "--severity-level", "medium"]
+              check: [python_vulns]
+              condition: "python project"
+            - name: codeql
+              args: ["database", "analyze", "{db}", "{qlpack}",
+                     "--format", "sarif", "-o", "{out}/codeql.sarif"]
+              check: [injection, taint_flow, data_race, xss, path_traversal]
+            - name: brakeman
+              args: ["-f", "json", "-o", "{out}/brakeman.json", "{repo}"]
+              check: [rails_vulns]
+              condition: "ruby/rails project"
+            - name: eslint
+              args: ["--rule", "security/detect-object-injection: error",
+                     "--rule", "security/detect-possible-timing-attacks: error",
+                     "{repo}"]
+              check: [js_security]
+              condition: "js/ts project"
+          findings: [sast_injection, sast_auth, sast_crypto, sast_race,
+                     sast_deserialization, sast_path_traversal]
+
+        - name: secret_detection
+          tools:
+            - name: trufflehog
+              args: ["filesystem", "{repo}", "--json", "--results", "verified,unknown",
+                     "-o", "{out}/trufflehog.json"]
+              check: [aws_keys, github_tokens, private_keys, api_keys, passwords]
+            - name: gitleaks
+              args: ["detect", "--source", "{repo}", "--report-format", "json",
+                     "--report-path", "{out}/gitleaks.json", "--verbose"]
+              check: [secrets_in_history]
+            - name: detect_secrets
+              args: ["scan", "--baseline", "{out}/.secrets.baseline", "{repo}"]
+              check: [high_entropy_strings]
+          findings: [exposed_secret, exposed_key, exposed_token, exposed_password]
+
+        - name: dependency_vulns
+          tools:
+            - name: dependabot
+              args: ["analyze", "{repo}", "--output", "{out}/dependabot.json"]
+              check: [known_vuln_deps]
+            - name: npm_audit
+              args: ["audit", "--json"]
+              condition: "node project"
+              check: [npm_vulns]
+            - name: pip_audit
+              args: ["-r", "requirements.txt", "-f", "json"]
+              condition: "python project"
+              check: [pip_vulns]
+            - name: go_vuln
+              args: ["scan"]
+              condition: "go project"
+              check: [go_vulns]
+            - name: cargo_audit
+              args: ["--json"]
+              condition: "rust project"
+              check: [rust_vulns]
+            - name: bundle_audit
+              args: ["check", "--update", "--format", "json"]
+              condition: "ruby project"
+              check: [gem_vulns]
+          findings: [vulnerable_dependency, known_cve_dep]
+
+        - name: ci_cd_analysis
+          tools:
+            - name: trivy
+              args: ["config", "{repo}", "--format", "json", "-o", "{out}/trivy_ci.json"]
+              check: [ci_secrets, insecure_ci_config]
+            - name: checkov
+              args: ["-d", "{repo}", "--output", "{out}/checkov.json",
+                     "--framework", "all"]
+              check: [infra_misconfig, ci_misconfig]
+          findings: [ci_secret_exposure, infra_misconfig]
+
+    # ─────────────────────────────────────────────────────────────────────────
+    cert_flow:
+      trigger: asset_type == certificate
+      description: "Certificate-specific vulns"
+      steps:
+        - name: cert_analysis
+          tools:
+            - name: testssl.sh
+              args: ["--jsonfile", "{out}/testssl.json", "{host}"]
+              check: [weak_sig, weak_key, expired, self_signed,
+                      no_forward_secrecy, rc4, weak_cipher]
+            - name: openssl
+              args: ["s_client", "-connect", "{host}:443", "-servername", "{host}",
+                     "-cert_status"]
+              check: [ocsp_stapling, cert_chain]
+          findings: [weak_signature, weak_key, expired_cert, self_signed,
+                     no_forward_secrecy, rc4_enabled, weak_cipher]
+
+    # ─────────────────────────────────────────────────────────────────────────
+    dns_flow:
+      trigger: asset_type == dns_record
+      description: "DNS-specific vulns"
+      steps:
+        - name: dns_vuln_check
+          tools:
+            - name: dnsrecon
+              args: ["-t", "zone", "-d", "{domain}"]
+              check: zone_transfer
+            - name: dnsrecon
+              args: ["-t", "null", "-d", "{domain}"]
+              check: null_record
+            - name: dnsrecon
+              args: ["-t", "txt", "-d", "{domain}"]
+              check: [spf_misconfig, dmarc_missing, dkim_missing]
+            - name: nmap
+              args: ["-p", "53", "--script", "dns-service-discovery,dns-recursion",
+                     "-oJ", "{out}/dns_nmap.json", "{dns_server}"]
+              check: [dns_rebinding, open_resolver]
+          findings: [zone_transfer, dns_rebinding, open_resolver,
+                     spf_misconfig, dmarc_missing, dkim_missing]
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# PHASE 3: CROSS-VALIDATION & CORRELATION
+# ═══════════════════════════════════════════════════════════════════════════════
+
+  correlation:
+    description: "Merge all findings, deduplicate, cross-validate, score"
+    steps:
+      - name: collect_all_findings
+        sources:
+          - ./reports/discovery/*/
+          - ./reports/vuln/*/
+        format: jsonl
+        output: ./reports/correlation/raw_findings.jsonl
+
+      - name: deduplicate
+        rules:
+          - key: [host, vuln_type, endpoint]
+            action: merge_sources
+            confidence_boost: true
+        output: ./reports/correlation/deduped.jsonl
+
+      - name: cross_validate
+        rules:
+          - if: "same host + same vuln_type from 2+ different tools"
+            confidence: high
+          - if: "same host + same vuln_type from 1 tool, severity >= high"
+            confidence: medium
+          - if: "same host + same vuln_type from 1 tool, severity < high"
+            confidence: low
+          - if: "contradictory results (e.g. tool A says vulnerable, tool B says not)"
+            confidence: disputed
+            action: flag_for_manual_review
+        output: ./reports/correlation/validated.jsonl
+
+      - name: severity_scoring
+        model: cvss_v3_1
+        inputs: [cvss_base, cwe, cve, exploitability, impact]
+        override:
+          - if: "multiple sources confirm"
+            boost: +0.5
+          - if: "in safe harbor / out of scope"
+            action: suppress
+          - if: "duplicate of existing report"
+            action: suppress
+        output: ./reports/correlation/scored.jsonl
+
+      - name: chain_analysis
+        description: "Identify vuln chains (e.g. info_disclosure → auth_bypass → rce)"
+        rules:
+          - chain: [info_disclosure, weak_auth, sqli]
+            impact: critical
+          - chain: [open_redirect, oauth_token_leak, account_takeover]
+            impact: critical
+          - chain: [cors_misconfig, session_hijack, privilege_escalation]
+            impact: high
+          - chain: [subdomain_takeover, xss, session_hijack]
+            impact: high
+        output: ./reports/correlation/chains.jsonl
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# PHASE 4: REPORTING
+# ═══════════════════════════════════════════════════════════════════════════════
+
+  reporting:
+    description: "Generate disclosure-ready reports per finding and per program"
+    steps:
+      - name: generate_finding_reports
+        template: |
+          ---
+          id: {finding_id}
+          title: {title}
+          severity: {severity}
+          cvss: {cvss_score}
+          cwe: {cwe}
+          cve: {cve}
+          affected: {host}
+          endpoint: {endpoint}
+          confidence: {confidence}
+          detected_by: {sources}
+          program: {bbp_program}
+          ---
+
+          ## Summary
+          {summary}
+
+          ## Reproduction Steps
+          {repro}
+
+          ## Impact
+          {impact}
+
+          ## Evidence
+          {evidence}
+
+          ## Remediation
+          {remediation}
+        output:
+          - ./reports/final/{finding_id}.md
+          - ./reports/final/{finding_id}.json
+
+      - name: generate_program_summary
+        per_program: true
+        contents:
+          - total_findings
+          - by_severity
+          - by_cwe
+          - by_host
+          - top_10_critical
+          - chains
+          - timeline
+        output:
+          - ./reports/final/{program}_summary.md
+          - ./reports/final/{program}_summary.json
+
+      - name: generate_master_report
+        contents:
+          - all_programs
+          - all_findings
+          - statistics
+          - tool_execution_log
+          - scope_coverage
+          - gaps_and_limitations
+        output:
+          - ./reports/final/master_report.md
+          - ./reports/final/master_report.json
+          - ./reports/final/master_report.html
+
+      - name: export_for_submission
+        formats:
+          - markdown    # for HackerOne, Bugcrowd
+          - json        # for API submission
+          - pdf         # for formal disclosure
+        output:
+          - ./reports/submission/
+
+# ═════════════════════════════════════════   

@@ -1,0 +1,89 @@
+keyboard module unavailable; stop discovery with the orchestrator
+DISCOVERY
+syncing scopes for all bounty platforms...
+
+Listing programs in:   hackerone.com/opportunities/all/search?bbp=true&asset_types=CIDR%2CURL%2CWILDCARD%2CAPI&ordering=Newest+programs
+Loaded HackerOne listing; 196 program links detected.
+Listing assets for 196 programs...
+
+Listing programs in:   bugcrowd.com/engagements?category=bug_bounty&target_categories=api%2Cip_address%2Cwebsite&sort_by=starts&sort_direction=desc&page=1
+Traceback (most recent call last):
+  File "/home/kali/.local/share/bountyflow/venv/lib/python3.14/site-packages/urllib3/connection.py", line 252, in _new_conn
+    sock = connection.create_connection(
+        (self._dns_host, self.port),
+    ...<2 lines>...
+        socket_options=self.socket_options,
+    )
+  File "/home/kali/.local/share/bountyflow/venv/lib/python3.14/site-packages/urllib3/util/connection.py", line 60, in create_connection
+    for res in socket.getaddrinfo(host, port, family, socket.SOCK_STREAM):
+               ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/socket.py", line 989, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno -3] Temporary failure in name resolution
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/kali/.local/share/bountyflow/venv/lib/python3.14/site-packages/urllib3/connectionpool.py", line 783, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "/home/kali/.local/share/bountyflow/venv/lib/python3.14/site-packages/urllib3/connectionpool.py", line 494, in _make_request
+    raise new_e
+  File "/home/kali/.local/share/bountyflow/venv/lib/python3.14/site-packages/urllib3/connectionpool.py", line 470, in _make_request
+    self._validate_conn(conn)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/home/kali/.local/share/bountyflow/venv/lib/python3.14/site-packages/urllib3/connectionpool.py", line 1115, in _validate_conn
+    conn.connect()
+    ~~~~~~~~~~~~^^
+  File "/home/kali/.local/share/bountyflow/venv/lib/python3.14/site-packages/urllib3/connection.py", line 853, in connect
+    self.sock = sock = self._new_conn()
+                       ~~~~~~~~~~~~~~^^
+  File "/home/kali/.local/share/bountyflow/venv/lib/python3.14/site-packages/urllib3/connection.py", line 259, in _new_conn
+    raise NameResolutionError(self.host, self, e) from e
+urllib3.exceptions.NameResolutionError: HTTPSConnection(host='bugcrowd.com', port=443): Failed to resolve 'bugcrowd.com' ([Errno -3] Temporary failure in name resolution)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/kali/.local/share/bountyflow/venv/lib/python3.14/site-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "/home/kali/.local/share/bountyflow/venv/lib/python3.14/site-packages/urllib3/connectionpool.py", line 837, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "/home/kali/.local/share/bountyflow/venv/lib/python3.14/site-packages/urllib3/util/retry.py", line 564, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='bugcrowd.com', port=443): Max retries exceeded with url: /engagements.json?page=10&sort_by=promoted&sort_direction=desc (Caused by NameResolutionError("HTTPSConnection(host='bugcrowd.com', port=443): Failed to resolve 'bugcrowd.com' ([Errno -3] Temporary failure in name resolution)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/radar.py", line 521, in <module>
+    programs = get_all_open_programs_bugcrowd()
+  File "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/utils.py", line 43, in get_all_open_programs_bugcrowd
+    response = requests.get(
+        "https://bugcrowd.com/engagements.json",
+    ...<2 lines>...
+        timeout=30,
+    )
+  File "/home/kali/.local/share/bountyflow/venv/lib/python3.14/site-packages/requests/api.py", line 87, in get
+    return request("get", url, params=params, **kwargs)
+  File "/home/kali/.local/share/bountyflow/venv/lib/python3.14/site-packages/requests/api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kali/.local/share/bountyflow/venv/lib/python3.14/site-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/home/kali/.local/share/bountyflow/venv/lib/python3.14/site-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+  File "/home/kali/.local/share/bountyflow/venv/lib/python3.14/site-packages/requests/adapters.py", line 729, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='bugcrowd.com', port=443): Max retries exceeded with url: /engagements.json?page=10&sort_by=promoted&sort_direction=desc (Caused by NameResolutionError("HTTPSConnection(host='bugcrowd.com', port=443): Failed to resolve 'bugcrowd.com' ([Errno -3] Temporary failure in name resolution)"))

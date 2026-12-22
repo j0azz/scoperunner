@@ -1,0 +1,64 @@
+{
+  "results": [
+    {
+      "canonical": {
+        "task": {
+          "url": "nameliquidate.com"
+        },
+        "page": {
+          "url": "nameliquidate.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "nameliquidate.com",
+        "apexDomain": "nameliquidate.com",
+        "time": "2026-12-16T16:34:36.263Z",
+        "uuid": "01a27fb4-78d7-7629-98ac-4b93d81360ec",
+        "url": "http://nameliquidate.com/"
+      },
+      "stats": {
+        "uniqIPs": 5,
+        "uniqCountries": 1,
+        "dataLength": 1218995,
+        "encodedDataLength": 707702,
+        "requests": 31
+      },
+      "page": {
+        "server": "cloudflare",
+        "redirected": "https-only",
+        "ip": "172.67.221.251",
+        "apexDomainAgeDays": 2569,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Name Liquidate is an Epik.com Labs Project - Liquidate Your Domains",
+        "url": "https://nameliquidate.com/",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 42,
+        "domainAgeDays": 2569,
+        "tlsValidFrom": "2026-11-04T07:22:58.000Z",
+        "domain": "nameliquidate.com",
+        "umbrellaRank": 532381,
+        "apexDomain": "nameliquidate.com",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a27fb4-78d7-7629-98ac-4b93d81360ec",
+      "_score": null,
+      "sort": [
+        1797438876263,
+        "01a27fb4-78d7-7629-98ac-4b93d81360ec"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a27fb4-78d7-7629-98ac-4b93d81360ec/",
+      "screenshot": "https://urlscan.io/screenshots/01a27fb4-78d7-7629-98ac-4b93d81360ec.png"
+    }
+  ],
+  "total": 1,
+  "took": 2686,
+  "has_more": false,
+  "search_date_limit_days": 30
+}

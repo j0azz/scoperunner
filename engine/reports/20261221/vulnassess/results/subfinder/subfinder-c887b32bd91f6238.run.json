@@ -1,0 +1,19 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "platacard.mx",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "exit_code": 0,
+  "stdout": "www.difiere-bancong.platacard.mx\nwww.mock-beta.platacard.mx\nwww.pay.platacard.mx\nwww.bosso.platacard.mx\ncerts.platacard.mx\ndifiere-banco.platacard.mx\nuat-3ds-acs.platacard.mx\nwww.career-beta.platacard.mx\nwww.auth-prime.platacard.mx\nwww.sso.platacard.mx\nbossoo.platacard.mx\nwww.www-bancong.platacard.mx\nbancong.platacard.mx\nevent.platacard.mx\nplataforma.platacard.mx\nprime.platacard.mx\ntrackings.notify-dev.platacard.mx\nwww.www-banco.platacard.mx\nwww.pay-beta.platacard.mx\nnotify-dev.platacard.mx\nauth-prime-cf.platacard.mx\nbeta-3ds.platacard.mx\nwww.platacard.mx\nwww.tracking.notify-dev.platacard.mx\nwww.career.platacard.mx\nwww.3ds.platacard.mx\nauth.platacard.mx\nbeta.platacard.mx\npay.platacard.mx\ntracking.notify-dev.platacard.mx\ntracking.platacard.mx\nwww-banco.platacard.mx\nwww-beta.platacard.mx\nwww-pyme-beta.platacard.mx\nwww.3ds-acs.platacard.mx\nbosso.platacard.mx\ncareer-test.platacard.mx\nwww.uat-3ds-acs.platacard.mx\nwww.www-sandbox.platacard.mx\nwww.difiere-sandbox.platacard.mx\nwww.jira.platacard.mx\nwww.sandbox.platacard.mx\njira.platacard.mx\nuat-callback-sms-acs.platacard.mx\nwww.certs-beta.platacard.mx\nwww.certs.platacard.mx\nwww.plataforma.platacard.mx\nwhiteboard.platacard.mx\nwww-empresa-beta.platacard.mx\nwww.uat-callback-sms-acs.platacard.mx\nwww.difiere.platacard.mx\nssok.platacard.mx\npay9.platacard.mx\ncareerm.platacard.mx\nnotify-stable.platacard.mx\n3ds.platacard.mx\nauth-beta-cf.platacard.mx\ndifiere.platacard.mx\nempresa.platacard.mx\ncallback-sms-acs.platacard.mx\ncdnmobile-primes.platacard.mx\nwww.auth-beta-cf.platacard.mx\nwww.tracking.platacard.mx\ndifiere-sandbox.platacard.mx\nwww-bancong.platacard.mx\nwww.difiere-banco.platacard.mx\nwww.banco.platacard.mx\ndifiere-bancong.platacard.mx\n3ds-acs.platacard.mx\nwww.www-beta.platacard.mx\npay-beta.platacard.mx\nwwwm.platacard.mx\nwww.bancong.platacard.mx\ncdnmobile-betau.platacard.mx\nqa-interview.platacard.mx\nwww-auth-beta.platacard.mx\nwww.beta-3ds.platacard.mx\n3ds-acsc.platacard.mx\nwww.difiere-beta.platacard.mx\nwww.auth-beta.platacard.mx\nacquisition.platacard.mx\nwww.callback-sms-acs.platacard.mx\nbanco.platacard.mx\ncdnmobile-beta.platacard.mx\ncerts-beta.platacard.mx\nmock-beta.platacard.mx\nsandbox.platacard.mx\nsso.platacard.mx\ndesign.platacard.mx\ndifiere-beta.platacard.mx\npyme-beta.platacard.mx\ntracking.ib26502.bancong.platacard.mx\ntracking.ib77680.banco.platacard.mx\ntracking.notify-stable.platacard.mx\nwww-sandbox.platacard.mx\ncallback-sms-acsq.platacard.mx\ncareer.platacard.mx\ncdnmobile-prime.platacard.mx\nwww.acquisition.platacard.mx\nwww.tracking.notify-stable.platacard.mx\nwww.prime.platacard.mx\nwww.beta-3ds-app.platacard.mx\nwww.beta.platacard.mx\nauth-beta.platacard.mx\nauth-prime.platacard.mx\nbeta-3ds-app.platacard.mx\ncareer-beta.platacard.mx\n",
+  "stderr": "",
+  "tool": "subfinder",
+  "targets": [
+    "*.platacard.mx"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261221/vulnassess/results/subfinder/subfinder-c887b32bd91f6238.txt",
+  "updated_at": "2026-12-22T00:17:29.724658"
+}

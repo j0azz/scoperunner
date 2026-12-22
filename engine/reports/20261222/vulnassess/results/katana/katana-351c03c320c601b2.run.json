@@ -1,0 +1,19 @@
+{
+  "command": [
+    "katana",
+    "-list",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/inputs/katana-351c03c320c601b2.txt",
+    "-silent",
+    "-jsonl",
+    "-o",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/katana/katana-351c03c320c601b2.jsonl"
+  ],
+  "status": "running",
+  "tool": "katana",
+  "targets": [
+    "northwestregisteredagent.com"
+  ],
+  "target_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/inputs/katana-351c03c320c601b2.txt",
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/katana/katana-351c03c320c601b2.jsonl",
+  "started_at": "2026-12-22T01:26:07.843943"
+}

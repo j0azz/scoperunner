@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "stripchat.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.stripchat.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-894614e40460cdf4.txt",
+  "started_at": "2026-12-22T00:51:58.179986",
+  "exit_code": 0,
+  "stdout": "control.stripchat.com\nmta37.stripchat.com\nc-us3.stripchat.com\nko.stripchat.com\nsk.stripchat.com\nth.stripchat.com\nemt.stripchat.com\nvr.stripchat.com\nmta45-143.email.stripchat.com\nja.stripchat.com\nmaxxcams.com.stripchat.com\nmta38.stripchat.com\neu.stripchat.com\ntrk.account.stripchat.com\nipv6.stripchat.com\nbn.stripchat.com\npt.stripchat.com\nmta33.stripchat.com\nmta41.stripchat.com\nns4.stripchat.com\ntr.stripchat.com\nslovari.stripchat.com\ntrk.sender.stripchat.com\nsentry-public.stripchat.com\nweb4420.stripchat.com\nsymposium.stripchat.com\nmta194-80.notice.stripchat.com\nwww.stripchat.com\nedge-hls.stripchat.com\nstatic.stripchat.com\ntrk.e.stripchat.com\nbeta.stripchat.com\nnl.stripchat.com\npl.stripchat.com\nwebpagetest.stripchat.com\nsupport.stripchat.com\nbg.stripchat.com\next.stripchat.com\ncs.stripchat.com\njp.stripchat.com\nns2.stripchat.com\nro.stripchat.com\nclass.stripchat.com\nbalancing.stripchat.com\nmta194-2.stripchat.com\nes.stripchat.com\nen.stripchat.com\nwhite-label.stripchat.com\nunauthorized.stripchat.com\nk4.stripchat.com\nc-eu2.stripchat.com\nbugaria.stripchat.com\ntrk.notify.stripchat.com\nhu.stripchat.com\nns1.stripchat.com\nsuggestions.stripchat.com\nemt-test.stripchat.com\nuk.stripchat.com\nid.stripchat.com\ned-tool.stripchat.com\npxl.stripchat.com\nwww.es.stripchat.com\nde.stripchat.com\nemt-old.stripchat.com\nru.stripchat.com\nstaging.stripchat.com\nbr.stripchat.com\nzh.stripchat.com\nemail.stripchat.com\nfraud.stripchat.com\nc-eu3.stripchat.com\nweb6680.stripchat.com\nmail.stripchat.com\nemt-proxy.stripchat.com\nmta194-1.stripchat.com\nfi.stripchat.com\nkayako.stripchat.com\nmta221.stripchat.com\nmta234.stripchat.com\nsentry.stripchat.com\nspeedtest.stripchat.com\nnews.stripchat.com\nsites.stripchat.com\nlink.inbox.stripchat.com\nmta194-71.auth.stripchat.com\nhr.stripchat.com\ncloud.stripchat.com\npinkflamelive.com.stripchat.com\ncdn.stripchat.com\nramdas.stripchat.com\nvi.stripchat.com\nsv.stripchat.com\npreview-cdn.stripchat.com\nms.stripchat.com\npol.stripchat.com\nit.stripchat.com\nns3.stripchat.com\ncreator.stripchat.com\nda.stripchat.com\nita.stripchat.com\nfr.stripchat.com\ncz.stripchat.com\ngo.stripchat.com\nmy.stripchat.com\nwebsocket-sp-v6.stripchat.com\nextensions.stripchat.com\nzt.stripchat.com\nalicefuxxx.stripchat.com\ndeploy.stripchat.com\nel.stripchat.com\ncdnl.stripchat.com\ncreative.stripchat.com\ngr.stripchat.com\nno.stripchat.com\ntrk.emt.stripchat.com\nwww7a.stripchat.com\nmta194-11.auth.stripchat.com\nmta194-19.notice.stripchat.com\nar.stripchat.com\ncdne.stripchat.com\nmta34.stripchat.com\nmusic.stripchat.com\nhomepage1.stripchat.com\npop3.stripchat.com\naire.stripchat.com\ncse.stripchat.com\nblog.stripchat.com\ninfo.stripchat.com\nmta194-72.auth.stripchat.com\nstage.stripchat.com\ngizmovr.stripchat.com\nmta194-20.notice.stripchat.com\nua.stripchat.com\nmta194-62.stripchat.com\nmx.stripchat.com\nru.wiki.stripchat.com\nanal.stripchat.com\nmta244.stripchat.com\nsw.stripchat.com\nweb3829.stripchat.com\nprovincia.stripchat.com\nwebsocket-acf-v6.stripchat.com\nhe.stripchat.com\nzabbix.stripchat.com\ntrk.email.stripchat.com\nmonitor.stripchat.com\nmta42.stripchat.com\nwiki.stripchat.com\nwin8.stripchat.com\nresume.stripchat.com\nm.stripchat.com\nwebsocket-v6-public-origin.stripchat.com\nhelp.stripchat.com\nregione.stripchat.com\nd.stripchat.com\nemt-fallback.stripchat.com\nmta194-79.notice.stripchat.com\nmta235.stripchat.com\npreview-stat.stripchat.com\na.stripchat.com\nmta194-12.auth.stripchat.com\nmta194-61.stripchat.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T00:52:31.053527"
+}

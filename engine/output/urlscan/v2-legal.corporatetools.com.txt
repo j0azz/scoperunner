@@ -1,0 +1,64 @@
+{
+  "results": [
+    {
+      "canonical": {
+        "task": {
+          "url": "v2-legal.corporatetools.com"
+        },
+        "page": {
+          "url": "v2-legal.corporatetools.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "v2-legal.corporatetools.com",
+        "apexDomain": "corporatetools.com",
+        "time": "2026-12-16T12:19:08.168Z",
+        "uuid": "01a27eca-24ee-729e-9fec-12c3281b654f",
+        "url": "http://v2-legal.corporatetools.com/"
+      },
+      "stats": {
+        "uniqIPs": 4,
+        "uniqCountries": 2,
+        "dataLength": 9414389,
+        "encodedDataLength": 4740743,
+        "requests": 6
+      },
+      "page": {
+        "country": "US",
+        "server": "nginx",
+        "redirected": "https-only",
+        "ip": "77.114.55.130",
+        "apexDomainAgeDays": 4087,
+        "mimeType": "text/html",
+        "title": "Corporate Tools — Legal",
+        "url": "https://v2-legal.corporatetools.com/",
+        "tlsValidDays": 197,
+        "tlsAgeDays": 98,
+        "ptr": "ec2-77-114-55-130.us-east-2.compute.amazonaws.com",
+        "domainAgeDays": 0,
+        "tlsValidFrom": "2026-09-09T00:00:00.000Z",
+        "domain": "v2-legal.corporatetools.com",
+        "apexDomain": "corporatetools.com",
+        "asnname": "AMAZON-02 - Amazon.com, Inc., US",
+        "asn": "AS16509",
+        "tlsIssuer": "Amazon RSA 2048 M01",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a27eca-24ee-729e-9fec-12c3281b654f",
+      "_score": null,
+      "sort": [
+        1797423548168,
+        "01a27eca-24ee-729e-9fec-12c3281b654f"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a27eca-24ee-729e-9fec-12c3281b654f/",
+      "screenshot": "https://urlscan.io/screenshots/01a27eca-24ee-729e-9fec-12c3281b654f.png"
+    }
+  ],
+  "total": 1,
+  "took": 35,
+  "has_more": false,
+  "search_date_limit_days": 30
+}

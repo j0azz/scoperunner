@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "eero.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.eero.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-cfb33f96f4c28e45.txt",
+  "started_at": "2026-12-22T01:02:06.963695",
+  "exit_code": 0,
+  "stdout": "blog.eero.com\ndistributorasn.staging.eero.com\ninternal-api-gateway.dsar.eero.com\npause.eero.com\nassets.marketing-beta.eero.com\nap.account.eero.com\ndev.eero.com\nnetsuite.bizops.staging.eero.com\nshopify.bizops.staging.eero.com\nwebhooks.bizops.staging.eero.com\npro.eero.com\nassets.prod.eero.com\nlegacy.insight.eero.com\nui-kit-beta.marketing.eero.com\nap.test-accounts.eero.com\nnetsuite.arvato.bizops.staging.eero.com\nblocked.eero.com\ntour.eero.com\nassets.gamma.marketing.eero.com\ncelta.marketing.eero.com\ncontentful.marketing-test.eero.com\neta.marketing.eero.com\ninternal-api-gateway.dsar-stage.eero.com\nzapier.bizops.staging.eero.com\nmarketing-test.eero.com\nwww.eero.com\nimage.email.eero.com\nzeta.marketing.eero.com\nnetsuite.dhl.3pl.bizops.eero.com\ncdn.marketing-test.eero.com\nbeta.insight.eero.com\nbeta.test.insight.eero.com\ncommunity.eero.com\nmarketing-beta.eero.com\nnetsuite.cm.bizops.eero.com\npr.marketing-test.eero.com\ntest3-sws-29.marketing.eero.com\ndhl.3pl.bizops.staging.eero.com\ncontentful.prod.eero.com\nnetsuite.bizops.eero.com\nnetsuite.cm.bizops.staging.eero.com\npreprod.insight.eero.com\ntest.insight.eero.com\nassets.sws-29445-de.marketing.eero.com\narvato.bizops.staging.eero.com\n3pl.bizops.eero.com\nassets.marketing-alfa.eero.com\ndelta.marketing.eero.com\ndocparser.bizops.eero.com\nnetsuite.dhl.bizops.staging.eero.com\ntest-accounts.eero.com\nassets.beta.insight.eero.com\nassets.zeta.marketing.eero.com\ndistributorasn.eero.com\ndocparser.bizops.staging.eero.com\nprod.eero.com\nview.email.eero.com\napplinks.eero.com\ncontentful.marketing.eero.com\ncontentful.marketing-beta.eero.com\ndashboard.eero.com\nmy.eero.com\napps.bizops.eero.com\nassets.ui-kit.marketing.eero.com\nnetsuite.arvato.bizops.eero.com\nnetsuite.dhl.bizops.eero.com\naccount.eero.com\naccounts.eero.com\nsso.applinks.eero.com\nassets.celta.marketing.eero.com\nmarketing.eero.com\nassets.ui-kit-beta.marketing.eero.com\ncontentful.delta.marketing.eero.com\ncontentful.gamma.marketing.eero.com\nnetsuite.3pl.bizops.staging.eero.com\nclick.email.eero.com\nnetsuite.shopify.bizops.staging.eero.com\nstage.eero.com\nsupport.eero.com\ngamma.marketing.eero.com\nnetsuite.3pl.bizops.eero.com\ncdn.marketing-alpha.eero.com\napi.insight.eero.com\nassets.marketing-test.eero.com\nbizops.eero.com\ncontentful.celta.marketing.eero.com\nassets.test3-sws-29.marketing.eero.com\ncontentful.marketing-alpha.eero.com\nui-kit.marketing.eero.com\ndhl.3pl.bizops.eero.com\nassets.beta.test.insight.eero.com\ndhl.bizops.eero.com\ndsar.eero.com\nstore.eero.com\nwww.support.eero.com\nassets.delta.marketing.eero.com\ndhl.bizops.staging.eero.com\nwebhooks.bizops.eero.com\nedge-check.eero.com\nsws-29445-br.marketing.eero.com\ncontentful.eta.marketing.eero.com\nstatus.eero.com\nap.insight.eero.com\napi.preprod.insight.eero.com\ncm.bizops.staging.eero.com\ncontentful.zeta.marketing.eero.com\nmarketing-alpha.eero.com\ntraining-stage.eero.com\nassets.eero.com\ncertemitter.3pl.bizops.staging.eero.com\nassets.sws-29445-br.marketing.eero.com\nassets.test2-sws-29.marketing.eero.com\ntraining.eero.com\ncm.bizops.eero.com\ninsight.eero.com\nmarketing-alfa.eero.com\nzapier.bizops.eero.com\nmta.email.eero.com\napps.bizops.staging.eero.com\ncloud.email.eero.com\nsws-29445-de.marketing.eero.com\ntest2-sws-29.marketing.eero.com\n3pl.bizops.staging.eero.com\ndsar-stage.eero.com\narvato.bizops.eero.com\nbizops.staging.eero.com\nnetsuite.shopify.bizops.eero.com\nsso.stage.applinks.eero.com\nassets.api.insight.eero.com\nassets.eta.marketing.eero.com\nassets.marketing.eero.com\noss.eero.com\nshopify.bizops.eero.com\nassets.marketing-alpha.eero.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:03:08.056311"
+}

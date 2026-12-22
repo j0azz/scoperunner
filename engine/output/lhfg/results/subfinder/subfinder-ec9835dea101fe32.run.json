@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "vayama.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.vayama.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-ec9835dea101fe32.txt",
+  "started_at": "2026-12-22T01:00:10.552681",
+  "exit_code": 0,
+  "stdout": "api-test.staging.co.vayama.com\napi.cl.vayama.com\napi.co.vayama.com\napi-test.development.ar.vayama.com\napi-test.staging.us.vayama.com\nco.vayama.com\ndevelopment.cl.vayama.com\napi-test.development.us.vayama.com\ncl.vayama.com\nmx.vayama.com\nstaging.ar.vayama.com\nmyaccount.vayama.com\napi-test.development.cl.vayama.com\napi-test.development.pa.vayama.com\napi.development.mx.vayama.com\ndevelopment.ar.vayama.com\nhotel.vayama.com\nsst-preview.vayama.com\napi-test.staging.ar.vayama.com\napi.development.co.vayama.com\napi.mx.vayama.com\napi.staging.us.vayama.com\nstaging.co.vayama.com\nanalytics-gce.cl.vayama.com\napi.staging.co.vayama.com\nus.vayama.com\napi.development.cl.vayama.com\napi.staging.mx.vayama.com\ndevelopment.us.vayama.com\nupsellapi.development.ar.vayama.com\ncars.vayama.com\napi.development.us.vayama.com\napi.staging.pa.vayama.com\nar.vayama.com\nstaging.mx.vayama.com\nvoucherapi-old.development.vayama.com\nanalytics-gce.pa.vayama.com\napi-test.staging.cl.vayama.com\napi.ar.vayama.com\napi.pa.vayama.com\nflex.vayama.com\nfe-server-staging.vayama.com\nupsellapi.staging.vayama.com\napi-test.development.mx.vayama.com\ndevelopment.co.vayama.com\nstatic.vayama.com\napi.development.vayama.com\napi.staging.vayama.com\napi.development.pa.vayama.com\napi.staging.cl.vayama.com\nstaging.vayama.com\nwww.vayama.com\ncdn-uk.vayama.com\ncdn.vayama.com\nupsellapi.development.vayama.com\ncdn-us.vayama.com\napi.development.ar.vayama.com\npa.vayama.com\nstaging.pa.vayama.com\nstaging.us.vayama.com\nvoucherapi.development.vayama.com\nanalytics.mx.vayama.com\nanalytics.staging.us.vayama.com\nanalytics.staging.vayama.com\napi-test.development.co.vayama.com\napi.staging.ar.vayama.com\napi.vayama.com\ncdn-sg.vayama.com\nanalytics-gce.mx.vayama.com\nanalytics.co.vayama.com\nanalytics-gce.co.vayama.com\napi-test.staging.mx.vayama.com\napi-test.staging.pa.vayama.com\ndevelopment.pa.vayama.com\ncdn-th.vayama.com\nanalytics.pa.vayama.com\nupsellapi.development.mx.vayama.com\nes-mx-www.vayama.com\ne.vayama.com\napi.us.vayama.com\ndevelopment.mx.vayama.com\ndevelopment.vayama.com\nstaging.cl.vayama.com\nuatflex.vayama.com\nsst.vayama.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:00:44.406965"
+}

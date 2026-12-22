@@ -1,0 +1,120 @@
+{
+  "results": [
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "northwestregisteredagent.com"
+        },
+        "page": {
+          "url": "northwestregisteredagent.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "northwestregisteredagent.com",
+        "apexDomain": "northwestregisteredagent.com",
+        "time": "2026-12-05T17:53:45.991Z",
+        "uuid": "01a24756-fdbf-759e-a123-eeb91fecc6f6",
+        "url": "https://northwestregisteredagent.com/"
+      },
+      "stats": {
+        "uniqIPs": 2,
+        "uniqCountries": 1,
+        "dataLength": 116090,
+        "encodedDataLength": 42651,
+        "requests": 9
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "104.18.15.190",
+        "apexDomainAgeDays": 4988,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Attention Required! | Cloudflare",
+        "url": "https://northwestregisteredagent.com/",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 58,
+        "domainAgeDays": 4988,
+        "tlsValidFrom": "2026-10-08T02:49:38.000Z",
+        "domain": "northwestregisteredagent.com",
+        "umbrellaRank": 378489,
+        "apexDomain": "northwestregisteredagent.com",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "403"
+      },
+      "labels": [],
+      "_id": "01a24756-fdbf-759e-a123-eeb91fecc6f6",
+      "_score": null,
+      "sort": [
+        1796493225991,
+        "01a24756-fdbf-759e-a123-eeb91fecc6f6"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a24756-fdbf-759e-a123-eeb91fecc6f6/",
+      "screenshot": "https://urlscan.io/screenshots/01a24756-fdbf-759e-a123-eeb91fecc6f6.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "northwestregisteredagent.com"
+        },
+        "page": {
+          "url": "northwestregisteredagent.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "northwestregisteredagent.com",
+        "apexDomain": "northwestregisteredagent.com",
+        "time": "2026-11-23T10:45:13.278Z",
+        "uuid": "01a20802-61cc-70af-9b62-f9bb471fd549",
+        "url": "https://northwestregisteredagent.com/"
+      },
+      "stats": {
+        "uniqIPs": 2,
+        "uniqCountries": 1,
+        "dataLength": 113952,
+        "encodedDataLength": 41458,
+        "requests": 9
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "104.18.15.190",
+        "apexDomainAgeDays": 4976,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Attention Required! | Cloudflare",
+        "url": "https://northwestregisteredagent.com/",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 46,
+        "domainAgeDays": 4976,
+        "tlsValidFrom": "2026-10-08T02:49:38.000Z",
+        "domain": "northwestregisteredagent.com",
+        "umbrellaRank": 347094,
+        "apexDomain": "northwestregisteredagent.com",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "403"
+      },
+      "labels": [],
+      "_id": "01a20802-61cc-70af-9b62-f9bb471fd549",
+      "_score": null,
+      "sort": [
+        1795430713278,
+        "01a20802-61cc-70af-9b62-f9bb471fd549"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a20802-61cc-70af-9b62-f9bb471fd549/",
+      "screenshot": "https://urlscan.io/screenshots/01a20802-61cc-70af-9b62-f9bb471fd549.png"
+    }
+  ],
+  "total": 2,
+  "took": 544,
+  "has_more": false,
+  "search_date_limit_days": 30
+}

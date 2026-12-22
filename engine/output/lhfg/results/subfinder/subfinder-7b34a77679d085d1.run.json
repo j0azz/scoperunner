@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "call-control.ie",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.call-control.ie"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-7b34a77679d085d1.txt",
+  "started_at": "2026-12-22T01:05:44.141667",
+  "exit_code": 0,
+  "stdout": "testing.call-control.ie\nhaproxy-bt.call-control.ie\nrippleportal.call-control.ie\nin2tel.call-control.ie\nhaproxy-telecity.call-control.ie\npaddyweb.call-control.ie\norl.call-control.ie\njagweb.call-control.ie\nphonepulse.call-control.ie\nwebservices.call-control.ie\nwww.call-control.ie\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:06:20.571060"
+}

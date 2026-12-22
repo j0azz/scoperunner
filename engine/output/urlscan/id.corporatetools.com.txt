@@ -1,0 +1,122 @@
+{
+  "results": [
+    {
+      "canonical": {
+        "task": {
+          "url": "id.corporatetools.com"
+        },
+        "page": {
+          "url": "id.corporatetools.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "id.corporatetools.com",
+        "apexDomain": "corporatetools.com",
+        "time": "2026-12-21T11:21:09.966Z",
+        "uuid": "01a29855-5ee8-7228-b333-0b190988962e",
+        "url": "http://id.corporatetools.com/"
+      },
+      "stats": {
+        "uniqIPs": 2,
+        "uniqCountries": 1,
+        "dataLength": 192141,
+        "encodedDataLength": 184226,
+        "requests": 1
+      },
+      "page": {
+        "country": "US",
+        "server": "awselb/2.0",
+        "redirected": "https-only",
+        "ip": "3.146.250.91",
+        "apexDomainAgeDays": 4092,
+        "language": "en",
+        "mimeType": "text/plain",
+        "title": "id.corporatetools.com",
+        "url": "https://id.corporatetools.com/",
+        "tlsValidDays": 394,
+        "tlsAgeDays": 313,
+        "ptr": "ec2-3-146-250-91.us-east-2.compute.amazonaws.com",
+        "domainAgeDays": 998,
+        "tlsValidFrom": "2026-02-11T00:00:00.000Z",
+        "domain": "id.corporatetools.com",
+        "apexDomain": "corporatetools.com",
+        "asnname": "AMAZON-02 - Amazon.com, Inc., US",
+        "asn": "AS16509",
+        "tlsIssuer": "Amazon RSA 2048 M04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29855-5ee8-7228-b333-0b190988962e",
+      "_score": null,
+      "sort": [
+        1797852069966,
+        "01a29855-5ee8-7228-b333-0b190988962e"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29855-5ee8-7228-b333-0b190988962e/",
+      "screenshot": "https://urlscan.io/screenshots/01a29855-5ee8-7228-b333-0b190988962e.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "id.corporatetools.com"
+        },
+        "page": {
+          "url": "id.corporatetools.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "id.corporatetools.com",
+        "apexDomain": "corporatetools.com",
+        "time": "2026-12-16T15:56:50.637Z",
+        "uuid": "01a27f91-fd87-7718-b911-448f14cbc334",
+        "url": "http://id.corporatetools.com/"
+      },
+      "stats": {
+        "uniqIPs": 2,
+        "uniqCountries": 1,
+        "dataLength": 192141,
+        "encodedDataLength": 184226,
+        "requests": 1
+      },
+      "page": {
+        "country": "US",
+        "server": "awselb/2.0",
+        "redirected": "https-only",
+        "ip": "3.139.225.151",
+        "apexDomainAgeDays": 4087,
+        "language": "en",
+        "mimeType": "text/plain",
+        "title": "id.corporatetools.com",
+        "url": "https://id.corporatetools.com/",
+        "tlsValidDays": 394,
+        "tlsAgeDays": 308,
+        "ptr": "ec2-3-139-225-151.us-east-2.compute.amazonaws.com",
+        "domainAgeDays": 993,
+        "tlsValidFrom": "2026-02-11T00:00:00.000Z",
+        "domain": "id.corporatetools.com",
+        "apexDomain": "corporatetools.com",
+        "asnname": "AMAZON-02 - Amazon.com, Inc., US",
+        "asn": "AS16509",
+        "tlsIssuer": "Amazon RSA 2048 M04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a27f91-fd87-7718-b911-448f14cbc334",
+      "_score": null,
+      "sort": [
+        1797436610637,
+        "01a27f91-fd87-7718-b911-448f14cbc334"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a27f91-fd87-7718-b911-448f14cbc334/",
+      "screenshot": "https://urlscan.io/screenshots/01a27f91-fd87-7718-b911-448f14cbc334.png"
+    }
+  ],
+  "total": 2,
+  "took": 293,
+  "has_more": false,
+  "search_date_limit_days": 30
+}

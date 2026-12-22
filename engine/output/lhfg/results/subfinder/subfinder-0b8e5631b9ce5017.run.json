@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "meeshoaiservices.ai",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.meeshoaiservices.ai"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-0b8e5631b9ce5017.txt",
+  "started_at": "2026-12-22T00:51:13.285698",
+  "exit_code": 0,
+  "stdout": "bfsi.stg.meeshoaiservices.ai\njanus-bfsi.int.meeshoaiservices.ai\nstg.meeshoaiservices.ai\nadmin.prd.meeshoaiservices.ai\nagent-assist.meeshoaiservices.ai\nchat-internal.meeshoaiservices.ai\ndoota-ext-bfsi.int.meeshoaiservices.ai\ndoota-ext-bfsi.stg.meeshoaiservices.ai\njanus-bfsi.stg.meeshoaiservices.ai\nprd.meeshoaiservices.ai\npre-prod-agent-assist.meeshoaiservices.ai\nadmin.int.meeshoaiservices.ai\nai-agent-assist-bfsi.stg.meeshoaiservices.ai\nbfsi.int.meeshoaiservices.ai\nint-agent-assist.meeshoaiservices.ai\nint.meeshoaiservices.ai\nmas-studio.meeshoaiservices.ai\nai-agent-assist-bfsi.int.meeshoaiservices.ai\nbfsi.prd.meeshoaiservices.ai\nwww.meeshoaiservices.ai\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T00:51:49.261846"
+}

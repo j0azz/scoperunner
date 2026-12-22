@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "yugalabs.io",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.yugalabs.io"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-3361d47875be26db.txt",
+  "started_at": "2026-12-22T01:08:22.188265",
+  "exit_code": 0,
+  "stdout": "device2560330-6f40a517.yugalabs.io\ndevice2558992-7c1581a2-local.yugalabs.io\ndevice2566761-9b7c435f-local.yugalabs.io\nscim.yugalabs.io\nbounces.yugalabs.io\ndevice2552990-80ffa3f5-local.yugalabs.io\ndevice2549356-80b83374-local.yugalabs.io\ndnsap001.yugalabs.io\ndevice3560650-68dfee88-local567810359cb5385547b87655.yugalabs.io\nwange.yugalabs.io\ndevice2558779-f93d1778-local.yugalabs.io\ndevice2577155-0b61104e-local.yugalabs.io\ndevice1776433-eeffcd1f-local.yugalabs.io\ndevice3128655-863f5d19-local.yugalabs.io\nliuhecailiaotianshi.yugalabs.io\ndevice2393770-e75d1d1e.yugalabs.io\nseberkassinardharma.yugalabs.io\ndevice2564775-3c208e65-local.yugalabs.io\ndevice2575042-698ee36d.yugalabs.io\nseguro-viaje.yugalabs.io\ndevice2573371-c3ae12b4.yugalabs.io\ndevice2569299-e445a62b-local.yugalabs.io\npigskinprep.yugalabs.io\nvideostory.yugalabs.io\nwww.yugalabs.io\ntresemme.yugalabs.io\npaisanyucebocailaotouyuce.yugalabs.io\ndevice1656052-f4d39918.yugalabs.io\nwaw50.yugalabs.io\nroompad-assets-cdn.yugalabs.io\nvvshk4aasrtlhzgk.yugalabs.io\nhuangguanguojixianyulechengkaihu.yugalabs.io\ndevice2552328-8a422e67-local.yugalabs.io\nthanks.yugalabs.io\nw.yugalabs.io\nthisshouldneverresolve.apis-corp.aerobion.yugalabs.io\ndevice2573148-7ee06c1cstage.yugalabs.io\nstargarden.yugalabs.io\ndevice2577574-e5dbcc02.yugalabs.io\ndevice2572294-15c101aa-local.yugalabs.io\nyouzuqiuwangyouma.yugalabs.io\ngoulds-email1.gdmnet.www.yugalabs.io\npress.yugalabs.io\ndevice2562977-d970b6a4-local.yugalabs.io\ndevice2563184-dcbf2659-us.yugalabs.io\nsciencelife.yugalabs.io\ndevice2567896-a3a21c48-local.yugalabs.io\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:08:53.654402"
+}

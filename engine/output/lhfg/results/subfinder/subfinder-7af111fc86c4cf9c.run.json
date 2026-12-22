@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "valmo.in",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.valmo.in"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-7af111fc86c4cf9c.txt",
+  "started_at": "2026-12-22T00:51:39.116904",
+  "exit_code": 0,
+  "stdout": "mqui.valmo.in\nvalmo-logistics-prd.valmo.in\nvalmo-platform-web-int.valmo.in\nvalmo-web.int.valmo.in\natlas-int.valmo.in\natlas.valmo.in\nauth.valmo.in\nconsole.valmo.in\ngateway-staging.valmo.in\nlog10-web-staging.valmo.in\nlog10-web.int.valmo.in\nlog10.valmo.in\ncntr-prd.valmo.in\np2-api-prod.valmo.in\nstatic-prd.payment-data.valmo.in\nvalmo-gatekeeper-discovery-service-int.valmo.in\nvalmo-platform-web-prd.valmo.in\nvalmo-web-prd.valmo.in\nwww-int.valmo.in\nprod-app.valmo.in\nvalmo-logistics-int.valmo.in\nvalmo-logistics.int.valmo.in\nvalmo-partner-webview-prd.valmo.in\nvlmo-h1.valmo.in\ngateway-prod.valmo.in\nint.valmo.in\npartner-app-stg.valmo.in\npartner-app.valmo.in\npartner-native-app.valmo.in\nstaging.valmo.in\nvalmo-gatekeeper-discovery-service-prd.valmo.in\nmt-origin.valmo.in\nprd.valmo.in\nvalmo-partner-webview-int.valmo.in\nstg.valmo.in\nvalmo-partner-webview.int.valmo.in\nvalmo-web-int.valmo.in\nvalmo-web-stg.valmo.in\nwww.valmo.in\np2-api-staging.valmo.in\npartner-app-int.valmo.in\nprod.valmo.in\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T00:52:40.734093"
+}

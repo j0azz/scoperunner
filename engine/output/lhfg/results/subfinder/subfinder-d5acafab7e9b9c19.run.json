@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "okx.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.okx.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-d5acafab7e9b9c19.txt",
+  "started_at": "2026-12-22T01:02:44.484104",
+  "exit_code": 0,
+  "stdout": "cdn.okx.com\nsupport.okx.com\nventures.okx.com\nwww.okx.com\nlearn.okx.com\nmoney.okx.com\nwww.travelrule.okx.com\nstatic.okx.com\nmy.okx.com\npayauth.okx.com\nus.okx.com\nwssfppap.okx.com\nblog.okx.com\nddex.okx.com\njpush.okx.com\nwspap.okx.com\nmywspripap.okx.com\noktcsafe.okx.com\nws.okx.com\nwsweb3eea.okx.com\nwww.eeatravelrule.okx.com\nappwsweb3pri.okx.com\nwsuspap.okx.com\nwswebpap.okx.com\nstatus.okx.com\nmywspri.okx.com\nwsdexpri.okx.com\nxlayertestws.okx.com\napp.okx.com\nweb3link.okx.com\nwspripap.okx.com\nwsweb3us.okx.com\ndocs.okx.com\npay.okx.com\ntr.okx.com\nwww.tr.okx.com\nhelp.okx.com\nhk.okx.com\nustravelrule.okx.com\nwww.mysignicat.okx.com\nappwspri.okx.com\nchainrpc.okx.com\neea.okx.com\njpushws.okx.com\nwsdexpre.okx.com\nwssfp.okx.com\nwww.ustravelrule.okx.com\nxlayerrpc.okx.com\neeatravelrule.okx.com\nmysignicat.okx.com\nmywsweb3pri.okx.com\nokbws.okx.com\nweb3.okx.com\nwsweb.okx.com\nxlayerws.okx.com\nacademy.okx.com\nokctools.okx.com\ntravelrule.okx.com\nwspri.okx.com\nxlayertestrpc.okx.com\naws.okx.com\ngo.okx.com\nmirror.okx.com\nappwspripap.okx.com\nwsus.okx.com\nsupdljgzdhc.okx.com\nwww.app.okx.com\nwww.my.okx.com\nwsdex.okx.com\nfile.okx.com\nlink.okx.com\nwseea.okx.com\nwseeapap.okx.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:03:25.465270"
+}

@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "wf.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.wf.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-3ede4851b38f7ee7.txt",
+  "started_at": "2026-12-22T00:53:15.010177",
+  "exit_code": 0,
+  "stdout": "cardbenefits.wf.com\ngbxreport-test.wf.com\npreview-integratedreceivables.wf.com\nwww.wf.com\ntmgiving.wf.com\ninfo.wf.com\npickpros.wf.com\nlms.wf.com\nstatic.staging.wf.com\nyourmortgageapp.wf.com\ndownload.wellsoneexpensemanager.wf.com\nimage.mail21.wf.com\nnewsroom.wf.com\nbonusoffer.wf.com\nwellsoneexpensemanager.wf.com\nmy401kplan.wf.com\nceomedia.wf.com\nglobal.wf.com\npersonal-loan.wf.com\nprivatebank.wf.com\nsmallbusinessresources.wf.com\ngbxreport-prod.wf.com\ncollegesteps.wf.com\nwww.collective.wf.com\nentertainment.wf.com\nequipmentseller.wf.com\nmerchant.wf.com\nsponsorships.wf.com\nview.mail22.wf.com\nemea.wf.com\nassetseller.wf.com\ntreasuryinsights.wf.com\naemcloud-stage.wf.com\nconnect.secure.wf.com\nilwheval.wf.com\nmstruat.wf.com\nnow-dev.wf.com\nalumni.wf.com\nintegratedreceivables.wf.com\nmortgageoptions.wf.com\nlearnmore.wf.com\nmyfirsthome.wf.com\nwholesale.wf.com\nwimhub.wf.com\nautodealer.wf.com\naem-author-dev.wf.com\ngofarrewards.wf.com\nhistory.wf.com\naem-author-stage.wf.com\nverify.wf.com\nsecuremail.wf.com\nconnect.secure.evetest.wf.com\nverify.staging.wf.com\nhop.wf.com\nwww.stories.wf.com\nilwkeval.wf.com\nsupplierpayments-sso.wf.com\nacceleratorapply.wf.com\naem-prod.wf.com\nclick.mail22.wf.com\ngetmoneyreadydev.wf.com\nlifesyncapp-uat.wf.com\nnow-uat.wf.com\norigin.download.wellsoneexpensemanager.wf.com\nincis.wf.com\nconversations-uat.wf.com\naemcloud-qa.wf.com\nat.wf.com\nentertainment-admin.wf.com\nsites.wf.com\nwww.emea.wf.com\nhmc-ecard.wf.com\nstoriesemail.wf.com\nbooking5.gofarrewardstravel.wf.com\nupdate.wf.com\nentertainment-preview.wf.com\ncreditcards.wf.com\nmortgagecalculators.wf.com\nstart.yourmortgageapp.wf.com\ndigital.wf.com\ninvestmentinstitute.wf.com\ncommercialbanking.wf.com\ncustomerfeedback.wf.com\napac.wf.com\nsupplierpaymentdemo.wf.com\nconversations.wf.com\naem-stage-preview.wf.com\ncloud.mail22.wf.com\nengage.wf.com\ngetmoneyready.wf.com\nblogs.wf.com\ncontent.wf.com\nimage.mail22.wf.com\ngofarrewardsemm.wf.com\nmoneystrategies.wf.com\napi.wellsoneexpensemanager.wf.com\nmortgage.wf.com\nceomediafix.wf.com\nceomediauat.wf.com\nsurveyanytime.wf.com\ndemo.wellsoneexpensemanager.wf.com\nimage.mail1.wf.com\nstories.wf.com\nclick.mail21.wf.com\nnow-test.wf.com\nreviews.wf.com\nstm-static.evetest.wf.com\naem-dev.wf.com\nwww.entertainment.wf.com\non.wf.com\nwww.digital.wf.com\napi-insights.wellsoneexpensemanager.wf.com\naem-author.wf.com\nnow.wf.com\naccelerator.wf.com\naemcloud-prod.wf.com\nidentity.demo.wellsoneexpensemanager.wf.com\ncardsetup.wf.com\ndemo-integratedreceivables.wf.com\ngbxreport-uat.wf.com\nmarketing.wf.com\nfeaturedemos.wf.com\nwholesalebanking.wf.com\nwhyiwork.wf.com\ndealerrepurchase.wf.com\npages.mail1.wf.com\n360feedback.wf.com\naemcloud-dev.wf.com\napi-useraccess.wellsoneexpensemanager.wf.com\nconversationsapp.wf.com\ngetmoneyreadytest.wf.com\nlifesyncapp.wf.com\nwww.welcome.wf.com\neventplatform.wf.com\nwelcome.wf.com\ncloudpages.wf.com\nview.mail1.wf.com\nclick.mail1.wf.com\nwfod.wf.com\nconnect.secure.staging.wf.com\nemployeefeedback.wf.com\nlending.wf.com\nokra.wf.com\nprocess360.wf.com\nprocess360staging.wf.com\nwfodeval.wf.com\ngofarrewardscatalog.wf.com\nin2.wf.com\nabout.wf.com\naem-author-qa.wf.com\naem-stage.wf.com\ncollegeconnection.wf.com\nmyfuture.wf.com\ncdf.wf.com\naem-qa.wf.com\nevents.wf.com\ntest-integratedreceivables.wf.com\nview.mail21.wf.com\nevents2.wf.com\ngofarrewardstravel.wf.com\nidentity.wellsoneexpensemanager.wf.com\nconversationsapp-uat.wf.com\nyourhomematters.wf.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T00:53:52.150091"
+}

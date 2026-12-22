@@ -1,0 +1,22 @@
+{
+  "command": [
+    "nmap",
+    "-Pn",
+    "-sV",
+    "-oX",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/nmap/nmap-4c8af4cbec7d4202.xml",
+    "-iL",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/inputs/nmap-4c8af4cbec7d4202.txt"
+  ],
+  "exit_code": 0,
+  "stdout": "Starting Nmap 7.991 ( https://nmap.org ) at 2026-12-22 01:04 -0300\nNmap scan report for registeredagentsinc.onlineaccount.net (44.224.177.135)\nHost is up (0.17s latency).\nOther addresses for registeredagentsinc.onlineaccount.net (not scanned): 34.215.145.245\nrDNS record for 44.224.177.135: ec2-44-224-177-135.us-west-2.compute.amazonaws.com\nNot shown: 997 closed tcp ports (reset)\nPORT    STATE    SERVICE   VERSION\n25/tcp  filtered smtp\n80/tcp  open     http      AWS Elastic Load Balancing\n443/tcp open     ssl/https awselb/2.0\n1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :\nSF-Port443-TCP:V=7.991%T=SSL%I=7%D=12/22%Time=6B29F6EE%P=x86_64-pc-linux-g\nSF:nu%r(GetRequest,AB,\"HTTP/1\\.1\\x20404\\x20Not\\x20Found\\r\\nServer:\\x20awse\nSF:lb/2\\.0\\r\\nDate:\\x20Tue,\\x2022\\x20Dec\\x202026\\x2004:05:02\\x20GMT\\r\\nCon\nSF:tent-Type:\\x20text/plain;\\x20charset=utf-8\\r\\nContent-Length:\\x209\\r\\nC\nSF:onnection:\\x20close\\r\\n\\r\\nNot\\x20Found\")%r(HTTPOptions,AB,\"HTTP/1\\.1\\x\nSF:20404\\x20Not\\x20Found\\r\\nServer:\\x20awselb/2\\.0\\r\\nDate:\\x20Tue,\\x2022\\\nSF:x20Dec\\x202026\\x2004:05:03\\x20GMT\\r\\nContent-Type:\\x20text/plain;\\x20ch\nSF:arset=utf-8\\r\\nContent-Length:\\x209\\r\\nConnection:\\x20close\\r\\n\\r\\nNot\\\nSF:x20Found\")%r(FourOhFourRequest,AB,\"HTTP/1\\.1\\x20404\\x20Not\\x20Found\\r\\n\nSF:Server:\\x20awselb/2\\.0\\r\\nDate:\\x20Tue,\\x2022\\x20Dec\\x202026\\x2004:05:0\nSF:4\\x20GMT\\r\\nContent-Type:\\x20text/plain;\\x20charset=utf-8\\r\\nContent-Le\nSF:ngth:\\x209\\r\\nConnection:\\x20close\\r\\n\\r\\nNot\\x20Found\");\n\nService detection performed. Please report any incorrect results at https://nmap.org/submit/ .\nNmap done: 1 IP address (1 host up) scanned in 45.46 seconds\n",
+  "stderr": "Warning: Hostname registeredagentsinc.onlineaccount.net resolves to 2 IPs. Using 44.224.177.135.\n",
+  "status": "done",
+  "tool": "nmap",
+  "targets": [
+    "registeredagentsinc.onlineaccount.net"
+  ],
+  "target_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/inputs/nmap-4c8af4cbec7d4202.txt",
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/nmap/nmap-4c8af4cbec7d4202.xml",
+  "updated_at": "2026-12-22T01:05:31.005874"
+}

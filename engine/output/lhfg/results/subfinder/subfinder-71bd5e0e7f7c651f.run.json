@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "caesarsgames.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.caesarsgames.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-71bd5e0e7f7c651f.txt",
+  "started_at": "2026-12-22T00:53:54.295519",
+  "exit_code": 0,
+  "stdout": "flags.caesarsgames.com\nnew.caesarsgames.com\npay.caesarsgames.com\nwww.caesarsgames.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T00:54:27.605131"
+}

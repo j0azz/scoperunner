@@ -1,0 +1,8 @@
+admin.tellocast.com
+agent-staging.tellocast.com
+agent-testing.tellocast.com
+agent.tellocast.com
+octagon.tellocast.com
+wildcard.tellocast.com
+www.octagon.tellocast.com
+www.tellocast.com

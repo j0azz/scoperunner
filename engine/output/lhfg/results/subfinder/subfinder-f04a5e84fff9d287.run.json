@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "grindrads.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.grindrads.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-f04a5e84fff9d287.txt",
+  "started_at": "2026-12-22T01:03:36.675698",
+  "exit_code": 0,
+  "stdout": "selfservice.grindrads.com\nwww.selfservice.grindrads.com\nwww.grindrads.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:04:09.256073"
+}

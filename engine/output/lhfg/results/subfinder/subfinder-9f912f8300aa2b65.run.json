@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "8x8testa.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.8x8testa.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-9f912f8300aa2b65.txt",
+  "started_at": "2026-12-22T01:05:19.726859",
+  "exit_code": 0,
+  "stdout": "www.awesome.8x8testa.com\nwww.8x8testa.com\nc45-2-ap1.awesome.8x8testa.com\nc45-2-ap2.awesome.8x8testa.com\nha45.awesome.8x8testa.com\ntest15.awesome.8x8testa.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:06:01.015679"
+}

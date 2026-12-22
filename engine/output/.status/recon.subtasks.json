@@ -1,0 +1,27 @@
+{
+  "amass_passive": {
+    "status": "running",
+    "task": "*.arc.io",
+    "updated_at": "2026-12-22T01:31:26.904774"
+  },
+  "subfinder": {
+    "status": "running",
+    "task": "*.vercel.com",
+    "updated_at": "2026-12-22T01:31:25.023896"
+  },
+  "certspotter": {
+    "status": "running",
+    "task": "*.robinhood.com",
+    "updated_at": "2026-12-22T01:31:43.729269"
+  },
+  "crtsh": {
+    "status": "running",
+    "task": "*.whatnot.com",
+    "updated_at": "2026-12-22T01:31:42.807789"
+  },
+  "urlscan": {
+    "status": "running",
+    "task": "esign.corporatetools.com",
+    "updated_at": "2026-12-22T01:31:39.749519"
+  }
+}

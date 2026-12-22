@@ -1,0 +1,64 @@
+{
+  "results": [
+    {
+      "canonical": {
+        "task": {
+          "url": "stageline-api.corporatetools.com"
+        },
+        "page": {
+          "url": "stageline-api.corporatetools.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "stageline-api.corporatetools.com",
+        "apexDomain": "corporatetools.com",
+        "time": "2026-12-16T14:57:40.630Z",
+        "uuid": "01a27f5b-d519-7554-bb0a-a443789ad246",
+        "url": "http://stageline-api.corporatetools.com/"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 1722,
+        "encodedDataLength": 1969,
+        "requests": 2
+      },
+      "page": {
+        "country": "US",
+        "redirected": "https-only",
+        "ip": "13.59.64.5",
+        "apexDomainAgeDays": 4087,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "The page you were looking for doesn't exist (404)",
+        "url": "https://stageline-api.corporatetools.com/",
+        "tlsValidDays": 394,
+        "tlsAgeDays": 308,
+        "ptr": "ec2-13-59-64-5.us-east-2.compute.amazonaws.com",
+        "domainAgeDays": 499,
+        "tlsValidFrom": "2026-02-11T00:00:00.000Z",
+        "domain": "stageline-api.corporatetools.com",
+        "apexDomain": "corporatetools.com",
+        "asnname": "AMAZON-02 - Amazon.com, Inc., US",
+        "asn": "AS16509",
+        "tlsIssuer": "Amazon RSA 2048 M04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a27f5b-d519-7554-bb0a-a443789ad246",
+      "_score": null,
+      "sort": [
+        1797433060630,
+        "01a27f5b-d519-7554-bb0a-a443789ad246"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a27f5b-d519-7554-bb0a-a443789ad246/",
+      "screenshot": "https://urlscan.io/screenshots/01a27f5b-d519-7554-bb0a-a443789ad246.png"
+    }
+  ],
+  "total": 1,
+  "took": 963,
+  "has_more": false,
+  "search_date_limit_days": 30
+}

@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "super.xyz",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.super.xyz"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-0de4fd29faaab8c8.txt",
+  "started_at": "2026-12-22T01:07:21.737653",
+  "exit_code": 0,
+  "stdout": "prototypes.super.xyz\nstan.super.xyz\nstg-hub.super.xyz\ntableau.super.xyz\ntableauhr.super.xyz\nwww.super.xyz\napi.super.xyz\nhub.super.xyz\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:08:22.530446"
+}

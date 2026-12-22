@@ -1,0 +1,4 @@
+{
+  "status": 429,
+  "message": "Rate limit for 'search' exceeded. Limit is 100 per hour. Reset in 566 seconds. Note that you are currently using the API as an anonymous user. To use the API with your user or team quotas, please set the Api-Key HTTP header."
+}

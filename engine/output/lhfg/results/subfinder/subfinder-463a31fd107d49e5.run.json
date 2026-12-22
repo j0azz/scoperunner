@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "swaps.xyz",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.swaps.xyz"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-463a31fd107d49e5.txt",
+  "started_at": "2026-12-22T01:07:54.121809",
+  "exit_code": 0,
+  "stdout": "docs.swaps.xyz\nrebalance.swaps.xyz\nscan.swaps.xyz\nwww.swaps.xyz\napi-v2.swaps.xyz\nghost.swaps.xyz\nconsole.swaps.xyz\ndev.swaps.xyz\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T01:08:25.514859"
+}

@@ -1,0 +1,20 @@
+{
+  "command": [
+    "subfinder",
+    "-d",
+    "worldcoin-distributors.com",
+    "-silent",
+    "-all"
+  ],
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.worldcoin-distributors.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-39f01568b83f805c.txt",
+  "started_at": "2026-12-22T00:56:06.648919",
+  "exit_code": 0,
+  "stdout": "staging.api.worldcoin-distributors.com\napi.worldcoin-distributors.com\nauth.worldcoin-distributors.com\nbe.worldcoin-distributors.com\ndmitry.ota.api.worldcoin-distributors.com\nnew.worldcoin-distributors.com\nota-dmitry.api.worldcoin-distributors.com\npre-production.api.worldcoin-distributors.com\nproduction.hubble.worldcoin-distributors.com\nanalytics.worldcoin-distributors.com\nbackoffice-hasura.worldcoin-distributors.com\nnew.qr.worldcoin-distributors.com\nproduction.api.worldcoin-distributors.com\nrt.worldcoin-distributors.com\nstaging.ota.api.worldcoin-distributors.com\ntestproductiontest.api.worldcoin-distributors.com\nnew.api.worldcoin-distributors.com\nnew.backend-api.worldcoin-distributors.com\nnew.test-nlb.worldcoin-distributors.com\nproduction.airdrops-web-view.worldcoin-distributors.com\nstaging.airdrops.api.worldcoin-distributors.com\nstaging1.ota.api.worldcoin-distributors.com\nvpn.backoffice-hasura.worldcoin-distributors.com\nbackend-api.worldcoin-distributors.com\ngm.worldcoin-distributors.com\nhubble.worldcoin-distributors.com\nota-yaroslav.api.worldcoin-distributors.com\nstaging.airdrops-backend.api.worldcoin-distributors.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T00:57:10.253553"
+}

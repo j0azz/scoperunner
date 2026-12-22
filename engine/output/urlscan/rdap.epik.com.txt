@@ -1,0 +1,63 @@
+{
+  "results": [
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "rdap.epik.com"
+        },
+        "page": {
+          "url": "rdap.epik.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "rdap.epik.com",
+        "apexDomain": "epik.com",
+        "time": "2026-12-15T06:47:18.244Z",
+        "uuid": "01a27874-83db-705a-abd5-48d649176358",
+        "url": "https://rdap.epik.com/"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 12249,
+        "encodedDataLength": 13378,
+        "requests": 3
+      },
+      "page": {
+        "country": "US",
+        "ip": "66.223.100.88",
+        "apexDomainAgeDays": 5011,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Epik RDAP Server",
+        "url": "https://rdap.epik.com/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 8,
+        "domainAgeDays": 431,
+        "tlsValidFrom": "2026-12-06T09:22:56.000Z",
+        "domain": "rdap.epik.com",
+        "apexDomain": "epik.com",
+        "asnname": "COWBOY-HOSTING - Cowboy Hosting LLC, US",
+        "asn": "AS46572",
+        "tlsIssuer": "YE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a27874-83db-705a-abd5-48d649176358",
+      "_score": null,
+      "sort": [
+        1797317238244,
+        "01a27874-83db-705a-abd5-48d649176358"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a27874-83db-705a-abd5-48d649176358/",
+      "screenshot": "https://urlscan.io/screenshots/01a27874-83db-705a-abd5-48d649176358.png"
+    }
+  ],
+  "total": 1,
+  "took": 23,
+  "has_more": false,
+  "search_date_limit_days": 30
+}
