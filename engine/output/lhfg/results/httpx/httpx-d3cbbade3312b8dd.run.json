@@ -8,12 +8,15 @@
     "-o",
     "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/httpx/httpx-d3cbbade3312b8dd.txt"
   ],
-  "status": "running",
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "",
+  "status": "done",
   "tool": "httpx",
   "targets": [
     "bitmitigate.epik.com"
   ],
   "target_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/httpx-d3cbbade3312b8dd.txt",
   "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/httpx/httpx-d3cbbade3312b8dd.txt",
-  "started_at": "2026-12-22T01:26:05.932405"
+  "updated_at": "2026-12-22T02:15:42.097879"
 }

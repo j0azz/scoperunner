@@ -6,5 +6,15 @@
     "-silent",
     "-all"
   ],
-  "error": "[Errno 2] No such file or directory: 'subfinder'"
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.superbeatsports.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-b0d8b0266ab54d9b.txt",
+  "started_at": "2026-12-22T02:01:48.414922",
+  "exit_code": 0,
+  "stdout": "www.superbeatsports.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T02:02:42.590797"
 }

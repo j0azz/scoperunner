@@ -1,0 +1,19 @@
+{
+  "command": [
+    "nmap",
+    "-Pn",
+    "-sV",
+    "-oX",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/nmap/nmap-38a0f6aa1b29f14f.xml",
+    "-iL",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/inputs/nmap-38a0f6aa1b29f14f.txt"
+  ],
+  "status": "running",
+  "tool": "nmap",
+  "targets": [
+    "agent-api.sam-hotfix-junk.testlab.corporatetools.com"
+  ],
+  "target_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/inputs/nmap-38a0f6aa1b29f14f.txt",
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/nmap/nmap-38a0f6aa1b29f14f.xml",
+  "started_at": "2026-12-22T02:26:19.500982"
+}

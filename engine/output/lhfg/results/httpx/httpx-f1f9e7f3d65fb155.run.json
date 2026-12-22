@@ -1,0 +1,23 @@
+{
+  "command": [
+    "httpx",
+    "-l",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/httpx-f1f9e7f3d65fb155.txt",
+    "-silent",
+    "-json",
+    "-o",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/httpx/httpx-f1f9e7f3d65fb155.txt"
+  ],
+  "exit_code": 0,
+  "stdout": "{\"timestamp\":\"2026-12-22T02:16:35.080297185-03:00\",\"cdn_name\":\"aws\",\"cdn_type\":\"cloud\",\"port\":\"443\",\"url\":\"https://tokenizertest.corporatetools.com/\",\"input\":\"https://tokenizertest.corporatetools.com/\",\"title\":\"503 Service Temporarily Unavailable\",\"scheme\":\"https\",\"webserver\":\"awselb/2.0\",\"content_type\":\"text/html\",\"method\":\"GET\",\"host\":\"tokenizertest.corporatetools.com\",\"host_ip\":\"32.191.18.206\",\"path\":\"/\",\"time\":\"793.445158ms\",\"a\":[\"44.254.136.203\",\"32.191.18.206\"],\"cname\":[\"dualstack.tokenizer-tests-1716959339.us-west-2.elb.amazonaws.com\"],\"tech\":[\"Amazon ELB\",\"Amazon Web Services\"],\"words\":73,\"lines\":12,\"status_code\":503,\"content_length\":564,\"failed\":false,\"knowledgebase\":{\"pHash\":0},\"resolvers\":[\"1.1.1.1:53\",\"1.0.0.1:53\"]}\n",
+  "stderr": "",
+  "status": "done",
+  "tool": "httpx",
+  "targets": [
+    "tokenizertest.corporatetools.com",
+    "tokenizertest.corporatetools.com"
+  ],
+  "target_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/httpx-f1f9e7f3d65fb155.txt",
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/httpx/httpx-f1f9e7f3d65fb155.txt",
+  "updated_at": "2026-12-22T02:16:35.408874"
+}

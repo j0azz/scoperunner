@@ -1,0 +1,23 @@
+{
+  "command": [
+    "httpx",
+    "-l",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/httpx-9ba401c521490fd0.txt",
+    "-silent",
+    "-json",
+    "-o",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/httpx/httpx-9ba401c521490fd0.txt"
+  ],
+  "exit_code": 0,
+  "stdout": "{\"timestamp\":\"2026-12-22T02:17:49.470731037-03:00\",\"cdn_name\":\"aws\",\"cdn_type\":\"cloud\",\"port\":\"443\",\"url\":\"https://iam.corporatetools.com/\",\"input\":\"https://iam.corporatetools.com/\",\"scheme\":\"https\",\"content_type\":\"text/html\",\"method\":\"GET\",\"host\":\"iam.corporatetools.com\",\"host_ip\":\"44.226.35.194\",\"path\":\"/\",\"time\":\"706.192661ms\",\"a\":[\"44.226.35.194\"],\"cname\":[\"production-west-2-b-external-f97c5edcac7e9ff1.elb.us-west-2.amazonaws.com\"],\"tech\":[\"HSTS\"],\"words\":0,\"lines\":0,\"status_code\":404,\"content_length\":0,\"failed\":false,\"knowledgebase\":{\"pHash\":0},\"resolvers\":[\"1.1.1.1:53\",\"1.0.0.1:53\"]}\n",
+  "stderr": "",
+  "status": "done",
+  "tool": "httpx",
+  "targets": [
+    "iam.corporatetools.com",
+    "iam.corporatetools.com"
+  ],
+  "target_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/httpx-9ba401c521490fd0.txt",
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/httpx/httpx-9ba401c521490fd0.txt",
+  "updated_at": "2026-12-22T02:17:49.732150"
+}

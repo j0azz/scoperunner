@@ -1,1 +1,1 @@
-{"procedure": "amass_passive", "status": "running", "targets": ["*.arc.io"], "command": ["amass", "enum", "-passive", "-d", "arc.io"], "started_at": "2026-12-22T01:31:29.754602", "timestamp": "2026-12-22T01:31:29.754602"}
+{"procedure": "amass_passive", "status": "running", "targets": ["*.arc.io"], "command": ["amass", "enum", "-passive", "-d", "arc.io"], "started_at": "2026-12-22T02:31:51.088657", "timestamp": "2026-12-22T02:31:51.088657"}

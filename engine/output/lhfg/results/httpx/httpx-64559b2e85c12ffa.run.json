@@ -1,0 +1,23 @@
+{
+  "command": [
+    "httpx",
+    "-l",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/httpx-64559b2e85c12ffa.txt",
+    "-silent",
+    "-json",
+    "-o",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/httpx/httpx-64559b2e85c12ffa.txt"
+  ],
+  "exit_code": 0,
+  "stdout": "{\"timestamp\":\"2026-12-22T02:19:04.499160035-03:00\",\"cdn_name\":\"cloudflare\",\"cdn_type\":\"waf\",\"port\":\"443\",\"url\":\"https://quickpay.corporatetools.com/\",\"input\":\"https://quickpay.corporatetools.com/\",\"scheme\":\"https\",\"webserver\":\"cloudflare\",\"content_type\":\"text/html\",\"method\":\"GET\",\"host\":\"quickpay.corporatetools.com\",\"host_ip\":\"104.18.13.91\",\"path\":\"/\",\"time\":\"1.134337746s\",\"a\":[\"104.18.12.91\",\"104.18.13.91\"],\"aaaa\":[\"2606:4700::6812:d5b\",\"2606:4700::6812:c5b\"],\"tech\":[\"Cloudflare\",\"Font Awesome\",\"HSTS\"],\"words\":1676,\"lines\":183,\"status_code\":200,\"content_length\":7295,\"failed\":false,\"cdn\":true,\"knowledgebase\":{\"pHash\":0},\"resolvers\":[\"1.1.1.1:53\",\"1.0.0.1:53\"],\"cpe\":[{\"product\":\"keycloak\",\"vendor\":\"redhat\",\"cpe\":\"cpe:2.3:a:redhat:keycloak:*:*:*:*:*:*:*:*\"}]}\n",
+  "stderr": "",
+  "status": "done",
+  "tool": "httpx",
+  "targets": [
+    "quickpay.corporatetools.com",
+    "quickpay.corporatetools.com"
+  ],
+  "target_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/httpx-64559b2e85c12ffa.txt",
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/httpx/httpx-64559b2e85c12ffa.txt",
+  "updated_at": "2026-12-22T02:19:04.658822"
+}

@@ -6,5 +6,15 @@
     "-silent",
     "-all"
   ],
-  "error": "[Errno 2] No such file or directory: 'subfinder'"
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.3lateral.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-9e9b38492b492123.txt",
+  "started_at": "2026-12-22T02:02:25.242148",
+  "exit_code": 0,
+  "stdout": "www.3lateral.com\nenterpriseregistration.3lateral.com\nstatic.3lateral.com\ndev.3lateral.com\nftp.3lateral.com\nlegacy.3lateral.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T02:04:55.619971"
 }

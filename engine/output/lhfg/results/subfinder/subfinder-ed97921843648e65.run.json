@@ -6,5 +6,11 @@
     "-silent",
     "-all"
   ],
-  "error": "[Errno 2] No such file or directory: 'subfinder'"
+  "status": "running",
+  "tool": "subfinder",
+  "targets": [
+    "*.swiftype.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-ed97921843648e65.txt",
+  "started_at": "2026-12-22T02:10:53.538122"
 }

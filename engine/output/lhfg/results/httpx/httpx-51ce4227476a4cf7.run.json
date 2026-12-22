@@ -1,0 +1,23 @@
+{
+  "command": [
+    "httpx",
+    "-l",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/httpx-51ce4227476a4cf7.txt",
+    "-silent",
+    "-json",
+    "-o",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/httpx/httpx-51ce4227476a4cf7.txt"
+  ],
+  "exit_code": 0,
+  "stdout": "{\"timestamp\":\"2026-12-22T02:16:48.614764133-03:00\",\"cdn_name\":\"cloudfront\",\"cdn_type\":\"cdn\",\"port\":\"443\",\"url\":\"https://2fa-enroll.corporatetools.com/\",\"input\":\"https://2fa-enroll.corporatetools.com/\",\"title\":\"ERROR: The request could not be satisfied\",\"scheme\":\"https\",\"webserver\":\"CloudFront\",\"content_type\":\"text/html\",\"method\":\"GET\",\"host\":\"2fa-enroll.corporatetools.com\",\"host_ip\":\"108.139.113.31\",\"path\":\"/\",\"time\":\"442.146502ms\",\"a\":[\"108.139.113.35\",\"108.139.113.77\",\"108.139.113.108\",\"108.139.113.31\"],\"cname\":[\"d2ri8yeftl1qm.cloudfront.net\"],\"tech\":[\"Amazon CloudFront\",\"Amazon Web Services\"],\"words\":91,\"lines\":20,\"status_code\":403,\"content_length\":919,\"failed\":false,\"cdn\":true,\"knowledgebase\":{\"pHash\":0},\"resolvers\":[\"1.1.1.1:53\",\"1.0.0.1:53\"]}\n",
+  "stderr": "",
+  "status": "done",
+  "tool": "httpx",
+  "targets": [
+    "2fa-enroll.corporatetools.com",
+    "2fa-enroll.corporatetools.com"
+  ],
+  "target_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/httpx-51ce4227476a4cf7.txt",
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/httpx/httpx-51ce4227476a4cf7.txt",
+  "updated_at": "2026-12-22T02:16:48.960681"
+}

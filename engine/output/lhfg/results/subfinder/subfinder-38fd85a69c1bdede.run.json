@@ -6,5 +6,15 @@
     "-silent",
     "-all"
   ],
-  "error": "[Errno 2] No such file or directory: 'subfinder'"
+  "status": "done",
+  "tool": "subfinder",
+  "targets": [
+    "*.quixel.com"
+  ],
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-38fd85a69c1bdede.txt",
+  "started_at": "2026-12-22T02:01:49.188606",
+  "exit_code": 0,
+  "stdout": "pop.quixel.com\nwebmail.quixel.com\nstaging.quixel.com\nadminstaging2-9am217.quixel.com\nmegaflix-ae84jb3q.quixel.com\nstatus.quixel.com\nzendesk1.quixel.com\ncfci.quixel.com\ndownloadp.quixel.com\nimage-resize-staging.quixel.com\nstaging1.quixel.com\ntm.quixel.com\ncloudflareorigin.quixel.com\nwww3.quixel.com\ndashboard-staging2.quixel.com\nrp-staging.quixel.com\nsupport.quixel.com\ndashboard-staging.quixel.com\ndeploy.quixel.com\nimage-resize-prod.quixel.com\nsmtp.quixel.com\nstagingquixelrefactoring.quixel.com\nzendesk3.quixel.com\ncommunity.quixel.com\nat.quixel.com\ncontent-staging-dashboard.quixel.com\ndev-staging.quixel.com\nwww.quixel.com\ncloudflarestaging-prod.quixel.com\naccounts.quixel.com\nadminstaging1-9am217.quixel.com\nadminstaging2.quixel.com\ndownloadf.quixel.com\ncdn-assets.quixel.com\ncontent-staging.quixel.com\ndocs.quixel.com\nfe-staging.quixel.com\ncfci-staging.quixel.com\naccounts-staging.quixel.com\nadminstaging1.quixel.com\nhelp.quixel.com\nmhc-api.quixel.com\nrps.quixel.com\nworkdayresults.quixel.com\ncdn.quixel.com\nemails-staging.quixel.com\nzendesk2.quixel.com\nwww2.quixel.com\ndm.quixel.com\nrps-stage.quixel.com\nstats.quixel.com\nanalytics.quixel.com\nassetdownloads.quixel.com\ndashboard.quixel.com\ndev-staging-9am217.quixel.com\nimap.quixel.com\nzendesk4.quixel.com\ncloudflarestaging.quixel.com\naccounts-epicgamedev.quixel.com\nforum.quixel.com\nmeta.quixel.com\nstaging-9am217.quixel.com\ndev-staging-fb.quixel.com\nmhc-api-staging.quixel.com\nsftp.quixel.com\nsso-stage.quixel.com\ne-unsubscribe-staging.quixel.com\nrp.quixel.com\nadmin.quixel.com\ncontent-staging-dashboard-v2.quixel.com\ne-unsubscribe.quixel.com\nadmin-9am217.quixel.com\nblog.quixel.com\ndm-staging.quixel.com\ndmonitor.quixel.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T02:02:52.853475"
 }

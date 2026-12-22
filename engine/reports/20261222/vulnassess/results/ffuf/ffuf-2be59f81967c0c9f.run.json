@@ -1,0 +1,22 @@
+{
+  "command": [
+    "ffuf",
+    "-u",
+    "https://ats.corporatetools.com/FUZZ",
+    "-w",
+    "/usr/share/dirb/wordlists/common.txt",
+    "-noninteractive",
+    "-of",
+    "json",
+    "-o",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/ffuf/ffuf-2be59f81967c0c9f.json"
+  ],
+  "status": "running",
+  "tool": "ffuf",
+  "targets": [
+    "ats.corporatetools.com"
+  ],
+  "target_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/inputs/ffuf-2be59f81967c0c9f.txt",
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/ffuf/ffuf-2be59f81967c0c9f.json",
+  "started_at": "2026-12-22T02:28:54.924690"
+}

@@ -1,0 +1,22 @@
+{
+  "command": [
+    "httpx",
+    "-l",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/httpx-9f9ab8337e155a54.txt",
+    "-silent",
+    "-json",
+    "-o",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/httpx/httpx-9f9ab8337e155a54.txt"
+  ],
+  "exit_code": 0,
+  "stdout": "{\"timestamp\":\"2026-12-22T02:24:07.393557544-03:00\",\"cdn_name\":\"cloudflare\",\"cdn_type\":\"waf\",\"port\":\"443\",\"url\":\"https://accounts.epik.com/\",\"input\":\"https://accounts.epik.com/\",\"scheme\":\"https\",\"webserver\":\"cloudflare\",\"content_type\":\"text/html\",\"method\":\"GET\",\"host\":\"accounts.epik.com\",\"host_ip\":\"104.18.3.159\",\"path\":\"/\",\"time\":\"1.088724838s\",\"a\":[\"104.18.2.159\",\"104.18.3.159\"],\"aaaa\":[\"2606:4700::6812:39f\",\"2606:4700::6812:29f\"],\"tech\":[\"Cloudflare\",\"Font Awesome\",\"HSTS\",\"HTTP/3\"],\"words\":1688,\"lines\":183,\"status_code\":200,\"content_length\":8409,\"failed\":false,\"cdn\":true,\"knowledgebase\":{\"pHash\":0},\"resolvers\":[\"1.1.1.1:53\",\"1.0.0.1:53\"],\"cpe\":[{\"product\":\"keycloak\",\"vendor\":\"redhat\",\"cpe\":\"cpe:2.3:a:redhat:keycloak:*:*:*:*:*:*:*:*\"}]}\n",
+  "stderr": "",
+  "status": "done",
+  "tool": "httpx",
+  "targets": [
+    "accounts.epik.com"
+  ],
+  "target_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/httpx-9f9ab8337e155a54.txt",
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/httpx/httpx-9f9ab8337e155a54.txt",
+  "updated_at": "2026-12-22T02:24:07.416526"
+}

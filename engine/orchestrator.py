@@ -33,8 +33,16 @@ from pathlib import Path
 from typing import Iterable
 
 from worker_pool import (
+    JOB_DELAY_SECONDS,
+    STAGE_TARGET_COUNTS,
+    TOOL_QUEUE_COUNTS,
     WORKER_COUNTS,
+    set_stage_limit,
+    set_tool_job_delay,
     set_worker_limit,
+    stage_target_limit,
+    stage_tool_limit,
+    tool_job_delay,
     worker_limit,
     worker_status as load_worker_status,
 )
@@ -116,6 +124,8 @@ results_view_horizontal = 0
 waiting_prompts: dict[str, str] = {}
 asset_readiness_cache: tuple[tuple, bool, str] | None = None
 worker_view_index: dict[str, int] = {}
+panel_stage = "recon"
+panel_tool_offset = 0
 
 SUBTASKS = {
     "discovery": [],
@@ -349,6 +359,37 @@ def restore_workflow(resume: bool) -> bool:
         _terminate_session(session)
     save_workflow()
     return True
+
+
+def has_resumable_workflow(scope: str) -> bool:
+    saved = load_json(WORKFLOW_FILE, {})
+    if (not isinstance(saved, dict) or saved.get("scope") != scope
+            or not isinstance(saved.get("stages"), dict)):
+        return False
+    return any(
+        isinstance(state, dict) and state.get("status") != "done"
+        for state in saved["stages"].values()
+    )
+
+
+def confirm_resume(args: argparse.Namespace) -> bool | None:
+    available = has_resumable_workflow(scope_file)
+    if args.resume:
+        if available:
+            return True
+        print("[!] No resumable workflow matches this scope.")
+        return None
+    if not available:
+        return False
+    if not sys.stdin.isatty():
+        print("[!] A resumable workflow exists; use --resume to confirm recovery.")
+        return None
+    try:
+        answer = input("[?] Resume the interrupted workflow from checkpoints? [y/N]: ")
+    except EOFError:
+        print("[!] Resume confirmation was not received; saved checkpoints were kept.")
+        return None
+    return answer.strip().lower() in ("y", "yes")
 
 
 def read_status(stage: str) -> str:
@@ -1596,7 +1637,8 @@ def collect_tab_result_levels(tab: int) -> list[list[str]]:
 
 
 def handle_command(command: str) -> tuple[str, int] | None:
-    global current_tab, recon_mode, detail_subtask
+    global current_tab, recon_mode, detail_subtask, panel_stage
+    global panel_tool_offset
     global results_view, results_view_lines, results_view_levels
     global results_view_level, results_view_scroll, results_view_horizontal
     parts = shlex.split(command)
@@ -1896,6 +1938,8 @@ def handle_command(command: str) -> tuple[str, int] | None:
         return "Usage: clear insights | clear approvals", curses.color_pair(5)
 
     if action in ("workers", ".workers", "it.workers"):
+        if current_tab != len(STAGES) + 2:
+            return "Configure worker limits in tab 8 (panel)", curses.color_pair(5)
         if len(parts) in (1, 2):
             if len(parts) == 2:
                 stage = parts[1].lower()
@@ -1937,6 +1981,115 @@ def handle_command(command: str) -> tuple[str, int] | None:
             curses.color_pair(2),
         )
 
+    if action == "panel":
+        if current_tab != len(STAGES) + 2:
+            return "Select the panel stage in tab 8", curses.color_pair(5)
+        if len(parts) != 2:
+            return "Usage: panel <stage>", curses.color_pair(5)
+        stage = parts[1].lower()
+        if stage not in {item["name"] for item in STAGES}:
+            return f"Unknown stage: {stage}", curses.color_pair(4)
+        panel_stage = stage
+        panel_tool_offset = 0
+        if stage not in WORKER_STAGES:
+            return (
+                f"{stage} runs serially and has no target-worker controls",
+                curses.color_pair(5),
+            )
+        return f"Panel stage set to {stage}", curses.color_pair(3)
+
+    if action == "limit":
+        if current_tab != len(STAGES) + 2:
+            return "Configure resource limits in tab 8 (panel)", curses.color_pair(5)
+        if len(parts) == 1:
+            target_limit = stage_target_limit(panel_stage)
+            tool_limit = stage_tool_limit(panel_stage)
+            return (
+                f"{panel_stage}: targets="
+                f"{target_limit if target_limit is not None else 'uncapped'}, "
+                f"tools={tool_limit if tool_limit is not None else 'all queues'}",
+                curses.color_pair(3),
+            )
+        if len(parts) not in (4, 5):
+            return (
+                "Usage: limit <stage> targets <1|2|5|10> | "
+                "<stage> tools <1|2|3|5|10|20> | "
+                "<stage> <tool> workers <10|20|50> | "
+                "<stage> <tool> delay <0|0.25|0.5|1|2|5>",
+                curses.color_pair(5),
+            )
+        stage = parts[1].lower()
+        if stage not in WORKER_STAGES:
+            return (
+                "Limits are adjustable for recon, lhfg and vulnassess; "
+                "other stages run serially",
+                curses.color_pair(4),
+            )
+        if len(parts) == 4 and parts[2].lower() in ("targets", "tools"):
+            setting = (
+                "max_targets" if parts[2].lower() == "targets"
+                else "max_tools"
+            )
+            try:
+                count = int(parts[3])
+                set_stage_limit(stage, setting, count)
+            except ValueError:
+                choices = (
+                    STAGE_TARGET_COUNTS if setting == "max_targets"
+                    else TOOL_QUEUE_COUNTS
+                )
+                return (
+                    f"{parts[2]} limit must be one of {choices}",
+                    curses.color_pair(4),
+                )
+            panel_stage = stage
+            panel_tool_offset = 0
+            return (
+                f"{stage} {parts[2]} limit set to {count}",
+                curses.color_pair(2),
+            )
+        if len(parts) == 5:
+            tool = parts[2].lower()
+            setting = parts[3].lower()
+            if tool not in SUBTASKS.get(stage, []):
+                return f"Unknown tool: {stage}/{tool}", curses.color_pair(4)
+            if setting == "workers":
+                try:
+                    count = int(parts[4])
+                    set_worker_limit(stage, tool, count)
+                except ValueError:
+                    return (
+                        f"workers must be one of {WORKER_COUNTS}",
+                        curses.color_pair(4),
+                    )
+                panel_stage = stage
+                panel_tool_offset = 0
+                return (
+                    f"{stage}/{tool} workers set to {count}",
+                    curses.color_pair(2),
+                )
+            if setting == "delay":
+                try:
+                    delay = float(parts[4])
+                    set_tool_job_delay(stage, tool, delay)
+                except ValueError:
+                    return (
+                        f"delay must be one of {JOB_DELAY_SECONDS} seconds",
+                        curses.color_pair(4),
+                    )
+                panel_stage = stage
+                panel_tool_offset = 0
+                return (
+                    f"{stage}/{tool} target-job delay set to {delay:g}s",
+                    curses.color_pair(2),
+                )
+        panel_tool_offset = 0
+        return (
+            "Usage: limit <stage> targets|tools <count> | "
+            "<stage> <tool> workers|delay <value>",
+            curses.color_pair(5),
+        )
+
     if action == "mode":
         if len(parts) < 2:
             return "Usage: mode passive|chaos", curses.color_pair(5)
@@ -1948,13 +2101,15 @@ def handle_command(command: str) -> tuple[str, int] | None:
 
     if action in ("help", "?"):
         return (
-            "0-6 switch | start [stage...] | start <stage> <subtask> "
+            "0-8 switch | start [stage...] | start <stage> <subtask> "
             "| stop <stage> [subtask] | detail <stage> [subtask] "
             "| send <stage> <command> | attach <stage> "
             "| view <stage> | status [stage] | logs <stage> [n] | flags "
             "| confirm/unconfirm <finding-id> "
             "| approve/reject <id> | approve-all/reject-all "
             "| .workers <stage> <tool> <10|20|50> "
+            "| panel <stage> | limit <stage> targets|tools <count> "
+            "| limit <stage> <tool> workers|delay <value> "
             "| .<command> while a stage waits for input "
             "| mode passive|chaos | quit",
             curses.color_pair(7),
@@ -1968,7 +2123,103 @@ def tab_labels() -> list[str]:
     labels.extend(f"{index} {stage['name']}"
                   for index, stage in enumerate(STAGES, 1))
     labels.append(f"{len(STAGES) + 1} autonomous")
+    labels.append(f"{len(STAGES) + 2} panel")
     return labels
+
+
+def render_panel_view(stdscr, height: int, width: int) -> None:
+    header_row = render_tab_bar(stdscr, 0, width)
+    safe_addstr(stdscr, header_row, 2, "RESOURCE LIMITS PANEL",
+                curses.color_pair(6) | curses.A_BOLD)
+    safe_addstr(stdscr, header_row + 1, 2,
+                "-" * min(width - 4, 72), curses.color_pair(6))
+
+    row = header_row + 3
+    stage = panel_stage
+    if stage in WORKER_STAGES:
+        target_limit = stage_target_limit(stage)
+        tool_limit = stage_tool_limit(stage)
+        safe_addstr(
+            stdscr, row, 2,
+            f"Stage: {stage} | simultaneous targets: "
+            f"{target_limit if target_limit is not None else 'uncapped'} | "
+            f"simultaneous tools: "
+            f"{tool_limit if tool_limit is not None else 'all queues'}",
+            curses.A_BOLD,
+        )
+        row += 1
+        safe_addstr(stdscr, row, 2,
+                    f"{'TOOL':<20}{'THREADS / TARGETS':<22}"
+                    "MIN GAP BETWEEN TARGET-JOB STARTS (s)",
+                    curses.A_BOLD)
+        row += 1
+        safe_addstr(stdscr, row, 2, "-" * min(width - 4, 76),
+                    curses.color_pair(6))
+        row += 1
+        tools = SUBTASKS[stage]
+        visible_count = max(1, min(len(tools), height - header_row - 18))
+        max_offset = max(0, len(tools) - visible_count)
+        offset = min(panel_tool_offset, max_offset)
+        for tool in tools[offset:offset + visible_count]:
+            safe_addstr(
+                stdscr, row, 2,
+                f"{tool:<20}{worker_limit(stage, tool):<22}"
+                f"{tool_job_delay(stage, tool):g}",
+            )
+            row += 1
+        if len(tools) > visible_count:
+            safe_addstr(
+                stdscr, row, 2,
+                f"Tools {offset + 1}-{offset + visible_count} of {len(tools)} "
+                "(up/down to scroll)",
+                curses.color_pair(7),
+            )
+            row += 1
+    else:
+        safe_addstr(
+            stdscr, row, 2,
+            f"Stage: {stage} | this stage currently runs serially "
+            "(1 target/tool at a time).",
+            curses.A_BOLD,
+        )
+        row += 1
+        safe_addstr(stdscr, row, 2,
+                    "No worker-pool tools are configured for this stage.")
+        row += 1
+
+    row += 1
+    safe_addstr(stdscr, row, 2,
+                "Controls cap orchestrator jobs/threads, not a tool's internal request rate or threads.",
+                curses.color_pair(5))
+    row += 1
+    safe_addstr(stdscr, row, 2,
+                "The delay spaces target-job starts; it is not an HTTP requests/second throttle.",
+                curses.color_pair(5))
+    row += 1
+    safe_addstr(stdscr, row, 2,
+                "Proxy routing is not configurable here; honor program scope and target rate limits.",
+                curses.color_pair(5))
+    row += 1
+    safe_addstr(stdscr, row, 2,
+                "Set: limit <stage> targets <1|2|5|10> | "
+                "tools <1|2|3|5|10|20>")
+    row += 1
+    safe_addstr(stdscr, row, 2,
+                "Per tool: limit <stage> <tool> workers <10|20|50> | "
+                "delay <0|0.25|0.5|1|2|5>")
+    row += 1
+    safe_addstr(stdscr, row, 2,
+                "Select stage: panel <stage> | left/right changes stage")
+    row += 1
+    safe_addstr(stdscr, row, 2,
+                "Discovery, codesec, and report currently run serially.")
+    row += 1
+    safe_addstr(stdscr, height - 2, 2,
+                "Enter a command | up/down: tool list | q: dashboard",
+                curses.color_pair(7))
+    prompt = "> " + current_input_display()
+    safe_addstr(stdscr, height - 1, 0, prompt, curses.A_BOLD)
+    stdscr.move(height - 1, min(len(prompt), width - 1))
 
 
 def render_tab_bar(stdscr, row: int, width: int) -> int:
@@ -2254,8 +2505,14 @@ def render_autonomous_view(stdscr, height: int, width: int) -> None:
 
 def render_results_view(stdscr, height: int, width: int, tab: int) -> None:
     header_row = render_tab_bar(stdscr, 0, width)
-    name = ("dashboard" if tab == 0 else "autonomous"
-            if tab == len(STAGES) + 1 else STAGES[tab - 1]["name"])
+    if tab == 0:
+        name = "dashboard"
+    elif tab == len(STAGES) + 1:
+        name = "autonomous"
+    elif tab == len(STAGES) + 2:
+        name = "panel"
+    else:
+        name = STAGES[tab - 1]["name"]
     levels = ("summary", "procedures", "executions", "exact commands")
     level_name = levels[min(results_view_level, len(levels) - 1)]
     safe_addstr(stdscr, header_row, 2, f"RESULTS: {name} / {level_name}",
@@ -2286,6 +2543,8 @@ def run_tui(stdscr) -> None:
     global current_tab, input_buf, msg, msg_color, results_view, results_view_lines
     global results_view_levels, results_view_level, results_view_scroll
     global results_view_horizontal
+    global panel_stage
+    global panel_tool_offset
     curses.curs_set(0)
     curses.noecho()
     curses.cbreak()
@@ -2302,7 +2561,7 @@ def run_tui(stdscr) -> None:
         curses.init_pair(pair, color, -1)
 
     last_poll = 0.0
-    max_tab = len(STAGES) + 1
+    max_tab = len(STAGES) + 2
     while True:
         now = time.time()
         if now - last_poll >= POLL_INTERVAL:
@@ -2433,6 +2692,28 @@ def run_tui(stdscr) -> None:
                 else:
                     results_view_horizontal += 20
             elif (not results_view and not input_buf
+                  and current_tab == len(STAGES) + 2
+                  and panel_stage in WORKER_STAGES
+                  and key in (curses.KEY_UP, curses.KEY_DOWN)):
+                tools = SUBTASKS[panel_stage]
+                if key == curses.KEY_UP:
+                    panel_tool_offset = max(0, panel_tool_offset - 1)
+                else:
+                    panel_tool_offset = min(
+                        max(0, len(tools) - 1), panel_tool_offset + 1)
+            elif (not results_view and not input_buf
+                  and current_tab == len(STAGES) + 2
+                  and key in (curses.KEY_LEFT, curses.KEY_RIGHT)):
+                stage_names = [stage["name"] for stage in STAGES]
+                selected = stage_names.index(panel_stage)
+                direction = -1 if key == curses.KEY_LEFT else 1
+                panel_stage = stage_names[
+                    (selected + direction) % len(stage_names)
+                ]
+                panel_tool_offset = 0
+                msg = f"Panel stage: {panel_stage}"
+                msg_color = curses.color_pair(3)
+            elif (not results_view and not input_buf
                   and key in (curses.KEY_LEFT, curses.KEY_RIGHT)
                   and 1 <= current_tab <= len(STAGES)):
                 stage_name = STAGES[current_tab - 1]["name"]
@@ -2463,6 +2744,8 @@ def run_tui(stdscr) -> None:
             render_stage_view(stdscr, height, width, current_tab)
         elif current_tab == len(STAGES) + 1:
             render_autonomous_view(stdscr, height, width)
+        elif current_tab == len(STAGES) + 2:
+            render_panel_view(stdscr, height, width)
         stdscr.refresh()
         time.sleep(0.05)
 
@@ -2481,7 +2764,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--no-prompt", action="store_true",
                         help="Start requested stages without prompts")
     parser.add_argument("--resume", action="store_true",
-                        help="Resume unfinished stages from their last checkpoints")
+                        help="Confirm recovery of unfinished stages without prompting")
     return parser.parse_args()
 
 
@@ -2506,7 +2789,11 @@ def main() -> int:
 
     cleanup_done = False
     init_state()
-    resumed = restore_workflow(args.resume)
+    resume_requested = confirm_resume(args)
+    if resume_requested is None:
+        cleanup_done = True
+        return 1
+    resumed = restore_workflow(resume_requested)
     print(f"[*] Scope: {scope_file}")
     print(f"[*] Recon mode: {recon_mode}")
 

@@ -1,7 +1,7 @@
 {
   "schema": "bountyflow.bbp-programs.v1",
   "platform": "bugcrowd",
-  "updated_at": "2026-12-22T03:41:40.122763+00:00",
+  "updated_at": "2026-12-22T05:30:17.177460+00:00",
   "programs": [
     {
       "slug": "Optus_Managed_Bug_Bounty",
@@ -3093,42 +3093,6 @@
       }
     },
     {
-      "slug": "BitGo_Managed_Public_Bug_Bounty_Engagement",
-      "name": "BitGo Managed Public Bug Bounty Engagement ",
-      "url": "https://bugcrowd.com/engagements/bitgo-mbb-og-public",
-      "source": {
-        "name": "BitGo Managed Public Bug Bounty Engagement ",
-        "tagline": "BitGo offers secure, scalable solutions for the digital asset economy, including regulated custody, borrowing, lending, and core infrastructure for investors and builders.",
-        "briefUrl": "/engagements/bitgo-mbb-og-public",
-        "backgroundColor": "#2a2d40",
-        "logoUrl": "https://logos.bugcrowdusercontent.com/logos/3247/aa28/654fcb53/1652b0cca1522011e5bd40ae0023656c_Shield_Logo_Blue-Dark.png",
-        "rewardSummary": {
-          "summary": "$100 - $4,500",
-          "hint": null,
-          "minReward": "$100",
-          "maxReward": "$4,500",
-          "compensationSummary": null,
-          "compensationHint": null
-        },
-        "isDemo": false,
-        "scopeRank": 1,
-        "isBanned": false,
-        "isFollowing": false,
-        "industryName": "Computer Software",
-        "accessStatus": "open",
-        "paymentAllocationUrl": null,
-        "badgeVariant": null,
-        "endsAt": null,
-        "productEngagementType": {
-          "label": "Bug Bounty",
-          "iconVariant": "bug-bounty"
-        },
-        "subscriptionUrl": "/bitgo-mbb-og-public/engagement_subscribers",
-        "isPrivate": false,
-        "serviceLevel": "Platform"
-      }
-    },
-    {
       "slug": "Jaanga_Marketplace_Bug_Bounty",
       "name": "Jaanga Marketplace Bug Bounty",
       "url": "https://bugcrowd.com/engagements/JaangaInc-mbb-market",
@@ -3196,42 +3160,6 @@
           "iconVariant": "bug-bounty"
         },
         "subscriptionUrl": "/binance/engagement_subscribers",
-        "isPrivate": false,
-        "serviceLevel": "Platform"
-      }
-    },
-    {
-      "slug": "CoinDesk_Data_-_Data_API",
-      "name": "CoinDesk Data - Data API ",
-      "url": "https://bugcrowd.com/engagements/CCData-mbb-og",
-      "source": {
-        "name": "CoinDesk Data - Data API ",
-        "tagline": "CoinDesk Data is a central authority for clear and concise information, offering unrivalled breadth, scope and depth of data, bridging the gap between the crypto asset and traditional financial markets.",
-        "briefUrl": "/engagements/CCData-mbb-og",
-        "backgroundColor": "#ffffff",
-        "logoUrl": "https://logos.bugcrowdusercontent.com/logos/5df6/0999/bb477b9e/be7864877487e1a2f51c0b94f5324194_a6fc936fd1997f3d47d9e86a00982f28_Coindesk.jpg",
-        "rewardSummary": {
-          "summary": "$250 - $7,500",
-          "hint": null,
-          "minReward": "$250",
-          "maxReward": "$7,500",
-          "compensationSummary": null,
-          "compensationHint": null
-        },
-        "isDemo": false,
-        "scopeRank": 1,
-        "isBanned": false,
-        "isFollowing": false,
-        "industryName": "Technology",
-        "accessStatus": "open",
-        "paymentAllocationUrl": null,
-        "badgeVariant": null,
-        "endsAt": null,
-        "productEngagementType": {
-          "label": "Bug Bounty",
-          "iconVariant": "bug-bounty"
-        },
-        "subscriptionUrl": "/CCData-mbb-og/engagement_subscribers",
         "isPrivate": false,
         "serviceLevel": "Platform"
       }
@@ -3525,42 +3453,6 @@
       }
     },
     {
-      "slug": "The_Hut_Group_Public_Managed_Bug_Bounty_Engagement",
-      "name": "The Hut Group: Public Managed Bug Bounty Engagement",
-      "url": "https://bugcrowd.com/engagements/hutgroup-public",
-      "source": {
-        "name": "The Hut Group: Public Managed Bug Bounty Engagement",
-        "tagline": "The Hut Group Bug Bounty Program",
-        "briefUrl": "/engagements/hutgroup-public",
-        "backgroundColor": "#ffffff",
-        "logoUrl": "https://logos.bugcrowdusercontent.com/logos/4101/fb5d/666c82db/e5c325738941bdaf9cf74a6ba90761b7_THG.png",
-        "rewardSummary": {
-          "summary": "$100 - $2,500",
-          "hint": null,
-          "minReward": "$100",
-          "maxReward": "$2,500",
-          "compensationSummary": null,
-          "compensationHint": null
-        },
-        "isDemo": false,
-        "scopeRank": 3,
-        "isBanned": false,
-        "isFollowing": false,
-        "industryName": "Retail",
-        "accessStatus": "open",
-        "paymentAllocationUrl": null,
-        "badgeVariant": null,
-        "endsAt": null,
-        "productEngagementType": {
-          "label": "Bug Bounty",
-          "iconVariant": "bug-bounty"
-        },
-        "subscriptionUrl": "/hutgroup-public/engagement_subscribers",
-        "isPrivate": false,
-        "serviceLevel": "Platform"
-      }
-    },
-    {
       "slug": "Hypixel_Studios_Managed_Bug_Bounty_Engagement",
       "name": "Hypixel Studios Managed Bug Bounty Engagement",
       "url": "https://bugcrowd.com/engagements/hypixel-studios-mbb-og",
@@ -3705,42 +3597,6 @@
       }
     },
     {
-      "slug": "OpenAI",
-      "name": "OpenAI",
-      "url": "https://bugcrowd.com/engagements/openai",
-      "source": {
-        "name": "OpenAI",
-        "tagline": "OpenAI is an AI research and deployment company. Our mission is to ensure that artificial general intelligence benefits all of humanity.",
-        "briefUrl": "/engagements/openai",
-        "backgroundColor": "#fff",
-        "logoUrl": "https://logos.bugcrowdusercontent.com/logos/eee6/48ca/31319ece/3b82dca429ba76bf224abbec781356a8_OpenAI-black-monoblossom.png",
-        "rewardSummary": {
-          "summary": "Points - $30,000",
-          "hint": "Up to $100,000",
-          "minReward": "Points",
-          "maxReward": "$30,000",
-          "compensationSummary": "Up to $100,000",
-          "compensationHint": "max reward"
-        },
-        "isDemo": false,
-        "scopeRank": 3,
-        "isBanned": false,
-        "isFollowing": false,
-        "industryName": "Technology",
-        "accessStatus": "open",
-        "paymentAllocationUrl": null,
-        "badgeVariant": null,
-        "endsAt": null,
-        "productEngagementType": {
-          "label": "Bug Bounty",
-          "iconVariant": "bug-bounty"
-        },
-        "subscriptionUrl": "/openai/engagement_subscribers",
-        "isPrivate": false,
-        "serviceLevel": "Priority Triage"
-      }
-    },
-    {
       "slug": "Aiven_Managed_Bug_Bounty",
       "name": "Aiven Managed Bug Bounty",
       "url": "https://bugcrowd.com/engagements/aiven-mbb-og",
@@ -3772,6 +3628,150 @@
           "iconVariant": "bug-bounty"
         },
         "subscriptionUrl": "/aiven-mbb-og/engagement_subscribers",
+        "isPrivate": false,
+        "serviceLevel": "Priority Triage"
+      }
+    },
+    {
+      "slug": "BitGo_Managed_Public_Bug_Bounty_Engagement",
+      "name": "BitGo Managed Public Bug Bounty Engagement ",
+      "url": "https://bugcrowd.com/engagements/bitgo-mbb-og-public",
+      "source": {
+        "name": "BitGo Managed Public Bug Bounty Engagement ",
+        "tagline": "BitGo offers secure, scalable solutions for the digital asset economy, including regulated custody, borrowing, lending, and core infrastructure for investors and builders.",
+        "briefUrl": "/engagements/bitgo-mbb-og-public",
+        "backgroundColor": "#2a2d40",
+        "logoUrl": "https://logos.bugcrowdusercontent.com/logos/3247/aa28/654fcb53/1652b0cca1522011e5bd40ae0023656c_Shield_Logo_Blue-Dark.png",
+        "rewardSummary": {
+          "summary": "$100 - $4,500",
+          "hint": null,
+          "minReward": "$100",
+          "maxReward": "$4,500",
+          "compensationSummary": null,
+          "compensationHint": null
+        },
+        "isDemo": false,
+        "scopeRank": 1,
+        "isBanned": false,
+        "isFollowing": false,
+        "industryName": "Computer Software",
+        "accessStatus": "open",
+        "paymentAllocationUrl": null,
+        "badgeVariant": null,
+        "endsAt": null,
+        "productEngagementType": {
+          "label": "Bug Bounty",
+          "iconVariant": "bug-bounty"
+        },
+        "subscriptionUrl": "/bitgo-mbb-og-public/engagement_subscribers",
+        "isPrivate": false,
+        "serviceLevel": "Platform"
+      }
+    },
+    {
+      "slug": "CoinDesk_Data_-_Data_API",
+      "name": "CoinDesk Data - Data API ",
+      "url": "https://bugcrowd.com/engagements/CCData-mbb-og",
+      "source": {
+        "name": "CoinDesk Data - Data API ",
+        "tagline": "CoinDesk Data is a central authority for clear and concise information, offering unrivalled breadth, scope and depth of data, bridging the gap between the crypto asset and traditional financial markets.",
+        "briefUrl": "/engagements/CCData-mbb-og",
+        "backgroundColor": "#ffffff",
+        "logoUrl": "https://logos.bugcrowdusercontent.com/logos/5df6/0999/bb477b9e/be7864877487e1a2f51c0b94f5324194_a6fc936fd1997f3d47d9e86a00982f28_Coindesk.jpg",
+        "rewardSummary": {
+          "summary": "$250 - $7,500",
+          "hint": null,
+          "minReward": "$250",
+          "maxReward": "$7,500",
+          "compensationSummary": null,
+          "compensationHint": null
+        },
+        "isDemo": false,
+        "scopeRank": 1,
+        "isBanned": false,
+        "isFollowing": false,
+        "industryName": "Technology",
+        "accessStatus": "open",
+        "paymentAllocationUrl": null,
+        "badgeVariant": null,
+        "endsAt": null,
+        "productEngagementType": {
+          "label": "Bug Bounty",
+          "iconVariant": "bug-bounty"
+        },
+        "subscriptionUrl": "/CCData-mbb-og/engagement_subscribers",
+        "isPrivate": false,
+        "serviceLevel": "Platform"
+      }
+    },
+    {
+      "slug": "The_Hut_Group_Public_Managed_Bug_Bounty_Engagement",
+      "name": "The Hut Group: Public Managed Bug Bounty Engagement",
+      "url": "https://bugcrowd.com/engagements/hutgroup-public",
+      "source": {
+        "name": "The Hut Group: Public Managed Bug Bounty Engagement",
+        "tagline": "The Hut Group Bug Bounty Program",
+        "briefUrl": "/engagements/hutgroup-public",
+        "backgroundColor": "#ffffff",
+        "logoUrl": "https://logos.bugcrowdusercontent.com/logos/4101/fb5d/666c82db/e5c325738941bdaf9cf74a6ba90761b7_THG.png",
+        "rewardSummary": {
+          "summary": "$100 - $2,500",
+          "hint": null,
+          "minReward": "$100",
+          "maxReward": "$2,500",
+          "compensationSummary": null,
+          "compensationHint": null
+        },
+        "isDemo": false,
+        "scopeRank": 3,
+        "isBanned": false,
+        "isFollowing": false,
+        "industryName": "Retail",
+        "accessStatus": "open",
+        "paymentAllocationUrl": null,
+        "badgeVariant": null,
+        "endsAt": null,
+        "productEngagementType": {
+          "label": "Bug Bounty",
+          "iconVariant": "bug-bounty"
+        },
+        "subscriptionUrl": "/hutgroup-public/engagement_subscribers",
+        "isPrivate": false,
+        "serviceLevel": "Platform"
+      }
+    },
+    {
+      "slug": "OpenAI",
+      "name": "OpenAI",
+      "url": "https://bugcrowd.com/engagements/openai",
+      "source": {
+        "name": "OpenAI",
+        "tagline": "OpenAI is an AI research and deployment company. Our mission is to ensure that artificial general intelligence benefits all of humanity.",
+        "briefUrl": "/engagements/openai",
+        "backgroundColor": "#fff",
+        "logoUrl": "https://logos.bugcrowdusercontent.com/logos/eee6/48ca/31319ece/3b82dca429ba76bf224abbec781356a8_OpenAI-black-monoblossom.png",
+        "rewardSummary": {
+          "summary": "Points - $30,000",
+          "hint": "Up to $100,000",
+          "minReward": "Points",
+          "maxReward": "$30,000",
+          "compensationSummary": "Up to $100,000",
+          "compensationHint": "max reward"
+        },
+        "isDemo": false,
+        "scopeRank": 3,
+        "isBanned": false,
+        "isFollowing": false,
+        "industryName": "Technology",
+        "accessStatus": "open",
+        "paymentAllocationUrl": null,
+        "badgeVariant": null,
+        "endsAt": null,
+        "productEngagementType": {
+          "label": "Bug Bounty",
+          "iconVariant": "bug-bounty"
+        },
+        "subscriptionUrl": "/openai/engagement_subscribers",
         "isPrivate": false,
         "serviceLevel": "Priority Triage"
       }
@@ -5858,42 +5858,6 @@
       }
     },
     {
-      "slug": "Moneytree_KK",
-      "name": "Moneytree KK",
-      "url": "https://bugcrowd.com/engagements/moneytreekkog",
-      "source": {
-        "name": "Moneytree KK",
-        "tagline": "Your Lifetime Financial Record",
-        "briefUrl": "/engagements/moneytreekkog",
-        "backgroundColor": "#11C048",
-        "logoUrl": "https://logos.bugcrowdusercontent.com/logos/c891/9763/1f705e53/210983b0044133f8fc9f72107033767a_moneytree-logo.png",
-        "rewardSummary": {
-          "summary": "$300 - $5,000",
-          "hint": null,
-          "minReward": "$300",
-          "maxReward": "$5,000",
-          "compensationSummary": null,
-          "compensationHint": null
-        },
-        "isDemo": false,
-        "scopeRank": 4,
-        "isBanned": false,
-        "isFollowing": false,
-        "industryName": "Computer Software",
-        "accessStatus": "open",
-        "paymentAllocationUrl": null,
-        "badgeVariant": null,
-        "endsAt": null,
-        "productEngagementType": {
-          "label": "Bug Bounty",
-          "iconVariant": "bug-bounty"
-        },
-        "subscriptionUrl": "/moneytreekkog/engagement_subscribers",
-        "isPrivate": false,
-        "serviceLevel": "Platform"
-      }
-    },
-    {
       "slug": "Dell_Technologies_Application_Bug_Bounty",
       "name": "Dell Technologies Application Bug Bounty",
       "url": "https://bugcrowd.com/engagements/dell-com",
@@ -6494,6 +6458,42 @@
           "iconVariant": "bug-bounty"
         },
         "subscriptionUrl": "/amoeboids/engagement_subscribers",
+        "isPrivate": false,
+        "serviceLevel": "Platform"
+      }
+    },
+    {
+      "slug": "Moneytree_KK",
+      "name": "Moneytree KK",
+      "url": "https://bugcrowd.com/engagements/moneytreekkog",
+      "source": {
+        "name": "Moneytree KK",
+        "tagline": "Your Lifetime Financial Record",
+        "briefUrl": "/engagements/moneytreekkog",
+        "backgroundColor": "#11C048",
+        "logoUrl": "https://logos.bugcrowdusercontent.com/logos/c891/9763/1f705e53/210983b0044133f8fc9f72107033767a_moneytree-logo.png",
+        "rewardSummary": {
+          "summary": "$300 - $5,000",
+          "hint": null,
+          "minReward": "$300",
+          "maxReward": "$5,000",
+          "compensationSummary": null,
+          "compensationHint": null
+        },
+        "isDemo": false,
+        "scopeRank": 4,
+        "isBanned": false,
+        "isFollowing": false,
+        "industryName": "Computer Software",
+        "accessStatus": "open",
+        "paymentAllocationUrl": null,
+        "badgeVariant": null,
+        "endsAt": null,
+        "productEngagementType": {
+          "label": "Bug Bounty",
+          "iconVariant": "bug-bounty"
+        },
+        "subscriptionUrl": "/moneytreekkog/engagement_subscribers",
         "isPrivate": false,
         "serviceLevel": "Platform"
       }
@@ -7248,42 +7248,6 @@
       }
     },
     {
-      "slug": "BrowserStack_Inc._Marketplace_Managed_Bug_Bounty_Engagement",
-      "name": "BrowserStack Inc. Marketplace Managed Bug Bounty Engagement",
-      "url": "https://bugcrowd.com/engagements/browserstack-market",
-      "source": {
-        "name": "BrowserStack Inc. Marketplace Managed Bug Bounty Engagement",
-        "tagline": "The most comprehensive test platform with AI agents across the testing lifecycle. Open and flexible.",
-        "briefUrl": "/engagements/browserstack-market",
-        "backgroundColor": "#ffffff",
-        "logoUrl": "https://logos.bugcrowdusercontent.com/logos/2f45/c873/588b563b/7320f8f7e73a83d231e37c2750c77428_browserstack_logo.jpeg",
-        "rewardSummary": {
-          "summary": "$100 - $1,500",
-          "hint": null,
-          "minReward": "$100",
-          "maxReward": "$1,500",
-          "compensationSummary": null,
-          "compensationHint": null
-        },
-        "isDemo": false,
-        "scopeRank": 1,
-        "isBanned": false,
-        "isFollowing": false,
-        "industryName": "Computer Software",
-        "accessStatus": "open",
-        "paymentAllocationUrl": null,
-        "badgeVariant": null,
-        "endsAt": null,
-        "productEngagementType": {
-          "label": "Bug Bounty",
-          "iconVariant": "bug-bounty"
-        },
-        "subscriptionUrl": "/browserstack-market/engagement_subscribers",
-        "isPrivate": false,
-        "serviceLevel": "Platform"
-      }
-    },
-    {
       "slug": "Jora",
       "name": "Jora",
       "url": "https://bugcrowd.com/engagements/jora",
@@ -7315,6 +7279,42 @@
           "iconVariant": "bug-bounty"
         },
         "subscriptionUrl": "/jora/engagement_subscribers",
+        "isPrivate": false,
+        "serviceLevel": "Platform"
+      }
+    },
+    {
+      "slug": "BrowserStack_Inc._Marketplace_Managed_Bug_Bounty_Engagement",
+      "name": "BrowserStack Inc. Marketplace Managed Bug Bounty Engagement",
+      "url": "https://bugcrowd.com/engagements/browserstack-market",
+      "source": {
+        "name": "BrowserStack Inc. Marketplace Managed Bug Bounty Engagement",
+        "tagline": "The most comprehensive test platform with AI agents across the testing lifecycle. Open and flexible.",
+        "briefUrl": "/engagements/browserstack-market",
+        "backgroundColor": "#ffffff",
+        "logoUrl": "https://logos.bugcrowdusercontent.com/logos/2f45/c873/588b563b/7320f8f7e73a83d231e37c2750c77428_browserstack_logo.jpeg",
+        "rewardSummary": {
+          "summary": "$100 - $1,500",
+          "hint": null,
+          "minReward": "$100",
+          "maxReward": "$1,500",
+          "compensationSummary": null,
+          "compensationHint": null
+        },
+        "isDemo": false,
+        "scopeRank": 1,
+        "isBanned": false,
+        "isFollowing": false,
+        "industryName": "Computer Software",
+        "accessStatus": "open",
+        "paymentAllocationUrl": null,
+        "badgeVariant": null,
+        "endsAt": null,
+        "productEngagementType": {
+          "label": "Bug Bounty",
+          "iconVariant": "bug-bounty"
+        },
+        "subscriptionUrl": "/browserstack-market/engagement_subscribers",
         "isPrivate": false,
         "serviceLevel": "Platform"
       }
@@ -7423,42 +7423,6 @@
           "iconVariant": "bug-bounty"
         },
         "subscriptionUrl": "/soteri/engagement_subscribers",
-        "isPrivate": false,
-        "serviceLevel": "Platform"
-      }
-    },
-    {
-      "slug": "KuCoin_Managed_Bug_Bounty_Program",
-      "name": "KuCoin Managed Bug Bounty Program",
-      "url": "https://bugcrowd.com/engagements/kucoin",
-      "source": {
-        "name": "KuCoin Managed Bug Bounty Program",
-        "tagline": "KuCoin, a global cryptocurrency exchange based in Seychelles, offers over 700 digital assets, spot trading, margin trading, P2P fiat trading, futures trading, staking, and lending to 30 million users globally.",
-        "briefUrl": "/engagements/kucoin",
-        "backgroundColor": "#fff",
-        "logoUrl": "https://logos.bugcrowdusercontent.com/logos/250c/ec4b/fe1020f0/883a7949cbbe5fbd1e75f2101f46248e_1706015092041.jpeg",
-        "rewardSummary": {
-          "summary": "$20 - $15,000",
-          "hint": null,
-          "minReward": "$20",
-          "maxReward": "$15,000",
-          "compensationSummary": null,
-          "compensationHint": null
-        },
-        "isDemo": false,
-        "scopeRank": 1,
-        "isBanned": false,
-        "isFollowing": false,
-        "industryName": "Finance",
-        "accessStatus": "open",
-        "paymentAllocationUrl": null,
-        "badgeVariant": null,
-        "endsAt": null,
-        "productEngagementType": {
-          "label": "Bug Bounty",
-          "iconVariant": "bug-bounty"
-        },
-        "subscriptionUrl": "/kucoin/engagement_subscribers",
         "isPrivate": false,
         "serviceLevel": "Platform"
       }
@@ -7932,25 +7896,25 @@
       }
     },
     {
-      "slug": "Atlassian",
-      "name": "Atlassian",
-      "url": "https://bugcrowd.com/engagements/atlassian",
+      "slug": "Deview_Studios_Marketplace_Managed_Bug_Bounty_Engagement",
+      "name": "Deview Studios Marketplace Managed Bug Bounty Engagement",
+      "url": "https://bugcrowd.com/engagements/deviewstudios-market",
       "source": {
-        "name": "Atlassian",
-        "tagline": "Collaboration tools for teams of all sizes",
-        "briefUrl": "/engagements/atlassian",
-        "backgroundColor": "#0052CC",
-        "logoUrl": "https://logos.bugcrowdusercontent.com/logos/28c0/23ec/6022bc42/ddca52b471e3ce27a2d600c0b9285b1b_bounty-logo-atlassian.png",
+        "name": "Deview Studios Marketplace Managed Bug Bounty Engagement",
+        "tagline": "Our mission is to create best-in-class productivity tools for small and large businesses",
+        "briefUrl": "/engagements/deviewstudios-market",
+        "backgroundColor": "#fff",
+        "logoUrl": "https://logos.bugcrowdusercontent.com/logos/38fe/e027/e3ba5f44/7c54140ee237117b7239584ab632f8b6_deview_studios_logo.jpeg",
         "rewardSummary": {
-          "summary": "$100 - $12,000",
+          "summary": "$100 - $1,500",
           "hint": null,
           "minReward": "$100",
-          "maxReward": "$12,000",
+          "maxReward": "$1,500",
           "compensationSummary": null,
           "compensationHint": null
         },
         "isDemo": false,
-        "scopeRank": 4,
+        "scopeRank": 1,
         "isBanned": false,
         "isFollowing": false,
         "industryName": "Computer Software",
@@ -7962,7 +7926,7 @@
           "label": "Bug Bounty",
           "iconVariant": "bug-bounty"
         },
-        "subscriptionUrl": "/atlassian/engagement_subscribers",
+        "subscriptionUrl": "/deviewstudios-market/engagement_subscribers",
         "isPrivate": false,
         "serviceLevel": "Platform"
       }
@@ -8004,25 +7968,25 @@
       }
     },
     {
-      "slug": "Deview_Studios_Marketplace_Managed_Bug_Bounty_Engagement",
-      "name": "Deview Studios Marketplace Managed Bug Bounty Engagement",
-      "url": "https://bugcrowd.com/engagements/deviewstudios-market",
+      "slug": "Atlassian",
+      "name": "Atlassian",
+      "url": "https://bugcrowd.com/engagements/atlassian",
       "source": {
-        "name": "Deview Studios Marketplace Managed Bug Bounty Engagement",
-        "tagline": "Our mission is to create best-in-class productivity tools for small and large businesses",
-        "briefUrl": "/engagements/deviewstudios-market",
-        "backgroundColor": "#fff",
-        "logoUrl": "https://logos.bugcrowdusercontent.com/logos/38fe/e027/e3ba5f44/7c54140ee237117b7239584ab632f8b6_deview_studios_logo.jpeg",
+        "name": "Atlassian",
+        "tagline": "Collaboration tools for teams of all sizes",
+        "briefUrl": "/engagements/atlassian",
+        "backgroundColor": "#0052CC",
+        "logoUrl": "https://logos.bugcrowdusercontent.com/logos/28c0/23ec/6022bc42/ddca52b471e3ce27a2d600c0b9285b1b_bounty-logo-atlassian.png",
         "rewardSummary": {
-          "summary": "$100 - $1,500",
+          "summary": "$100 - $12,000",
           "hint": null,
           "minReward": "$100",
-          "maxReward": "$1,500",
+          "maxReward": "$12,000",
           "compensationSummary": null,
           "compensationHint": null
         },
         "isDemo": false,
-        "scopeRank": 1,
+        "scopeRank": 4,
         "isBanned": false,
         "isFollowing": false,
         "industryName": "Computer Software",
@@ -8034,7 +7998,43 @@
           "label": "Bug Bounty",
           "iconVariant": "bug-bounty"
         },
-        "subscriptionUrl": "/deviewstudios-market/engagement_subscribers",
+        "subscriptionUrl": "/atlassian/engagement_subscribers",
+        "isPrivate": false,
+        "serviceLevel": "Platform"
+      }
+    },
+    {
+      "slug": "KuCoin_Managed_Bug_Bounty_Program",
+      "name": "KuCoin Managed Bug Bounty Program",
+      "url": "https://bugcrowd.com/engagements/kucoin",
+      "source": {
+        "name": "KuCoin Managed Bug Bounty Program",
+        "tagline": "KuCoin, a global cryptocurrency exchange based in Seychelles, offers over 700 digital assets, spot trading, margin trading, P2P fiat trading, futures trading, staking, and lending to 30 million users globally.",
+        "briefUrl": "/engagements/kucoin",
+        "backgroundColor": "#fff",
+        "logoUrl": "https://logos.bugcrowdusercontent.com/logos/250c/ec4b/fe1020f0/883a7949cbbe5fbd1e75f2101f46248e_1706015092041.jpeg",
+        "rewardSummary": {
+          "summary": "$20 - $15,000",
+          "hint": null,
+          "minReward": "$20",
+          "maxReward": "$15,000",
+          "compensationSummary": null,
+          "compensationHint": null
+        },
+        "isDemo": false,
+        "scopeRank": 1,
+        "isBanned": false,
+        "isFollowing": false,
+        "industryName": "Finance",
+        "accessStatus": "open",
+        "paymentAllocationUrl": null,
+        "badgeVariant": null,
+        "endsAt": null,
+        "productEngagementType": {
+          "label": "Bug Bounty",
+          "iconVariant": "bug-bounty"
+        },
+        "subscriptionUrl": "/kucoin/engagement_subscribers",
         "isPrivate": false,
         "serviceLevel": "Platform"
       }
@@ -8825,42 +8825,6 @@
       }
     },
     {
-      "slug": "Majid_Al_Futtaim_Entertainment",
-      "name": "Majid Al Futtaim Entertainment",
-      "url": "https://bugcrowd.com/engagements/vox",
-      "source": {
-        "name": "Majid Al Futtaim Entertainment",
-        "tagline": "Vox Cinemas + Entertainment",
-        "briefUrl": "/engagements/vox",
-        "backgroundColor": "#FFF",
-        "logoUrl": "https://logos.bugcrowdusercontent.com/logos/080f/3294/c7001f81/3df490d526a9a07ac91c8505bb58e57e_mYTEsbS__400x400.jpg",
-        "rewardSummary": {
-          "summary": "$75 - $2,500",
-          "hint": null,
-          "minReward": "$75",
-          "maxReward": "$2,500",
-          "compensationSummary": null,
-          "compensationHint": null
-        },
-        "isDemo": false,
-        "scopeRank": 1,
-        "isBanned": false,
-        "isFollowing": false,
-        "industryName": "Retail",
-        "accessStatus": "open",
-        "paymentAllocationUrl": null,
-        "badgeVariant": null,
-        "endsAt": null,
-        "productEngagementType": {
-          "label": "Bug Bounty",
-          "iconVariant": "bug-bounty"
-        },
-        "subscriptionUrl": "/vox/engagement_subscribers",
-        "isPrivate": false,
-        "serviceLevel": "Platform"
-      }
-    },
-    {
       "slug": "Move_Work_Forward",
       "name": "Move Work Forward",
       "url": "https://bugcrowd.com/engagements/moveworkforward",
@@ -9437,6 +9401,78 @@
       }
     },
     {
+      "slug": "Tesla",
+      "name": "Tesla",
+      "url": "https://bugcrowd.com/engagements/tesla",
+      "source": {
+        "name": "Tesla",
+        "tagline": "Accelerating the world’s transition to sustainable energy",
+        "briefUrl": "/engagements/tesla",
+        "backgroundColor": "#191919",
+        "logoUrl": "https://logos.bugcrowdusercontent.com/logos/b265/6d1f/a8ad595f/5a63bf599bb4db813eb159c6a32723dc_Tesla_T-Logo_Red-leeeeet.png",
+        "rewardSummary": {
+          "summary": "$100 - $100,000",
+          "hint": null,
+          "minReward": "$100",
+          "maxReward": "$100,000",
+          "compensationSummary": null,
+          "compensationHint": null
+        },
+        "isDemo": false,
+        "scopeRank": 4,
+        "isBanned": false,
+        "isFollowing": false,
+        "industryName": "Automotive",
+        "accessStatus": "open",
+        "paymentAllocationUrl": null,
+        "badgeVariant": null,
+        "endsAt": null,
+        "productEngagementType": {
+          "label": "Bug Bounty",
+          "iconVariant": "bug-bounty"
+        },
+        "subscriptionUrl": "/tesla/engagement_subscribers",
+        "isPrivate": false,
+        "serviceLevel": "Platform"
+      }
+    },
+    {
+      "slug": "Majid_Al_Futtaim_Entertainment",
+      "name": "Majid Al Futtaim Entertainment",
+      "url": "https://bugcrowd.com/engagements/vox",
+      "source": {
+        "name": "Majid Al Futtaim Entertainment",
+        "tagline": "Vox Cinemas + Entertainment",
+        "briefUrl": "/engagements/vox",
+        "backgroundColor": "#FFF",
+        "logoUrl": "https://logos.bugcrowdusercontent.com/logos/080f/3294/c7001f81/3df490d526a9a07ac91c8505bb58e57e_mYTEsbS__400x400.jpg",
+        "rewardSummary": {
+          "summary": "$75 - $2,500",
+          "hint": null,
+          "minReward": "$75",
+          "maxReward": "$2,500",
+          "compensationSummary": null,
+          "compensationHint": null
+        },
+        "isDemo": false,
+        "scopeRank": 1,
+        "isBanned": false,
+        "isFollowing": false,
+        "industryName": "Retail",
+        "accessStatus": "open",
+        "paymentAllocationUrl": null,
+        "badgeVariant": null,
+        "endsAt": null,
+        "productEngagementType": {
+          "label": "Bug Bounty",
+          "iconVariant": "bug-bounty"
+        },
+        "subscriptionUrl": "/vox/engagement_subscribers",
+        "isPrivate": false,
+        "serviceLevel": "Platform"
+      }
+    },
+    {
       "slug": "Electroneum_Smart_Chain_ETN-SC_EVM-Compatible_Blockchain",
       "name": "Electroneum Smart Chain (ETN-SC) — EVM-Compatible Blockchain",
       "url": "https://bugcrowd.com/engagements/smartchain-mbb-og",
@@ -9504,42 +9540,6 @@
           "iconVariant": "bug-bounty"
         },
         "subscriptionUrl": "/nord-security-mbb/engagement_subscribers",
-        "isPrivate": false,
-        "serviceLevel": "Platform"
-      }
-    },
-    {
-      "slug": "Tesla",
-      "name": "Tesla",
-      "url": "https://bugcrowd.com/engagements/tesla",
-      "source": {
-        "name": "Tesla",
-        "tagline": "Accelerating the world’s transition to sustainable energy",
-        "briefUrl": "/engagements/tesla",
-        "backgroundColor": "#191919",
-        "logoUrl": "https://logos.bugcrowdusercontent.com/logos/b265/6d1f/a8ad595f/5a63bf599bb4db813eb159c6a32723dc_Tesla_T-Logo_Red-leeeeet.png",
-        "rewardSummary": {
-          "summary": "$100 - $100,000",
-          "hint": null,
-          "minReward": "$100",
-          "maxReward": "$100,000",
-          "compensationSummary": null,
-          "compensationHint": null
-        },
-        "isDemo": false,
-        "scopeRank": 4,
-        "isBanned": false,
-        "isFollowing": false,
-        "industryName": "Automotive",
-        "accessStatus": "open",
-        "paymentAllocationUrl": null,
-        "badgeVariant": null,
-        "endsAt": null,
-        "productEngagementType": {
-          "label": "Bug Bounty",
-          "iconVariant": "bug-bounty"
-        },
-        "subscriptionUrl": "/tesla/engagement_subscribers",
         "isPrivate": false,
         "serviceLevel": "Platform"
       }
@@ -9977,42 +9977,6 @@
       }
     },
     {
-      "slug": "20_Minuten",
-      "name": "20 Minuten",
-      "url": "https://bugcrowd.com/engagements/twentyminuten",
-      "source": {
-        "name": "20 Minuten",
-        "tagline": "20 Minuten Bug Bounty Program",
-        "briefUrl": "/engagements/twentyminuten",
-        "backgroundColor": "#ffffff",
-        "logoUrl": "https://logos.bugcrowdusercontent.com/logos/9b28/bc5d/c9b6e5c5/263ca267f5529f9c73b6b45304b6e5e3_20minuten.png",
-        "rewardSummary": {
-          "summary": "$250 - $5,000",
-          "hint": null,
-          "minReward": "$250",
-          "maxReward": "$5,000",
-          "compensationSummary": null,
-          "compensationHint": null
-        },
-        "isDemo": false,
-        "scopeRank": 2,
-        "isBanned": false,
-        "isFollowing": false,
-        "industryName": "Technology",
-        "accessStatus": "open",
-        "paymentAllocationUrl": null,
-        "badgeVariant": null,
-        "endsAt": null,
-        "productEngagementType": {
-          "label": "Bug Bounty",
-          "iconVariant": "bug-bounty"
-        },
-        "subscriptionUrl": "/twentyminuten/engagement_subscribers",
-        "isPrivate": false,
-        "serviceLevel": "Platform"
-      }
-    },
-    {
       "slug": "Mastercard_Public_Bug_Bounty",
       "name": "Mastercard Public Bug Bounty ",
       "url": "https://bugcrowd.com/engagements/mastercard",
@@ -10224,42 +10188,6 @@
           "iconVariant": "bug-bounty"
         },
         "subscriptionUrl": "/thousandeyes-og/engagement_subscribers",
-        "isPrivate": false,
-        "serviceLevel": "Platform"
-      }
-    },
-    {
-      "slug": "Majid_Al_Futtaim_Customer_Solutions",
-      "name": "Majid Al Futtaim Customer Solutions",
-      "url": "https://bugcrowd.com/engagements/majidalfuttaim-loyalty",
-      "source": {
-        "name": "Majid Al Futtaim Customer Solutions",
-        "tagline": "Customer Solutions - A Majid Al Futtaim Program",
-        "briefUrl": "/engagements/majidalfuttaim-loyalty",
-        "backgroundColor": "#fff",
-        "logoUrl": "https://logos.bugcrowdusercontent.com/logos/0367/6b1b/96cbe1f0/fc9941ff36adc60246d7bfec733db604_ShareApp_Logo.jpg",
-        "rewardSummary": {
-          "summary": "$75 - $2,500",
-          "hint": "Up to $3,000",
-          "minReward": "$75",
-          "maxReward": "$2,500",
-          "compensationSummary": "Up to $3,000",
-          "compensationHint": "max reward"
-        },
-        "isDemo": false,
-        "scopeRank": 4,
-        "isBanned": false,
-        "isFollowing": false,
-        "industryName": "Retail",
-        "accessStatus": "open",
-        "paymentAllocationUrl": null,
-        "badgeVariant": null,
-        "endsAt": null,
-        "productEngagementType": {
-          "label": "Bug Bounty",
-          "iconVariant": "bug-bounty"
-        },
-        "subscriptionUrl": "/majidalfuttaim-loyalty/engagement_subscribers",
         "isPrivate": false,
         "serviceLevel": "Platform"
       }
@@ -10481,42 +10409,6 @@
       }
     },
     {
-      "slug": "Intercom",
-      "name": "Intercom",
-      "url": "https://bugcrowd.com/engagements/intercom",
-      "source": {
-        "name": "Intercom",
-        "tagline": "A fundamentally new way to communicate with your customers. Intercom is one place for every team in an internet business to communicate with customers, personally, at scale—on your website, inside web and mobile apps, and by email.",
-        "briefUrl": "/engagements/intercom",
-        "backgroundColor": "#2e92e8",
-        "logoUrl": "https://logos.bugcrowdusercontent.com/logos/b31a/9c14/6b4f88c9/94e5e6c80fdbb1522ee3f4ee3bdd2a0b_Intercom_Logo_Mark_White.png",
-        "rewardSummary": {
-          "summary": "$300 - $6,000",
-          "hint": null,
-          "minReward": "$300",
-          "maxReward": "$6,000",
-          "compensationSummary": null,
-          "compensationHint": null
-        },
-        "isDemo": false,
-        "scopeRank": 4,
-        "isBanned": false,
-        "isFollowing": false,
-        "industryName": "Computer Software",
-        "accessStatus": "open",
-        "paymentAllocationUrl": null,
-        "badgeVariant": null,
-        "endsAt": null,
-        "productEngagementType": {
-          "label": "Bug Bounty",
-          "iconVariant": "bug-bounty"
-        },
-        "subscriptionUrl": "/intercom/engagement_subscribers",
-        "isPrivate": false,
-        "serviceLevel": "P1 24/7"
-      }
-    },
-    {
       "slug": "Wyze_Bug_Bounty",
       "name": "Wyze Bug Bounty",
       "url": "https://bugcrowd.com/engagements/wyze",
@@ -10620,6 +10512,114 @@
           "iconVariant": "bug-bounty"
         },
         "subscriptionUrl": "/deviniti/engagement_subscribers",
+        "isPrivate": false,
+        "serviceLevel": "Platform"
+      }
+    },
+    {
+      "slug": "Majid_Al_Futtaim_Customer_Solutions",
+      "name": "Majid Al Futtaim Customer Solutions",
+      "url": "https://bugcrowd.com/engagements/majidalfuttaim-loyalty",
+      "source": {
+        "name": "Majid Al Futtaim Customer Solutions",
+        "tagline": "Customer Solutions - A Majid Al Futtaim Program",
+        "briefUrl": "/engagements/majidalfuttaim-loyalty",
+        "backgroundColor": "#fff",
+        "logoUrl": "https://logos.bugcrowdusercontent.com/logos/0367/6b1b/96cbe1f0/fc9941ff36adc60246d7bfec733db604_ShareApp_Logo.jpg",
+        "rewardSummary": {
+          "summary": "$75 - $2,500",
+          "hint": "Up to $3,000",
+          "minReward": "$75",
+          "maxReward": "$2,500",
+          "compensationSummary": "Up to $3,000",
+          "compensationHint": "max reward"
+        },
+        "isDemo": false,
+        "scopeRank": 4,
+        "isBanned": false,
+        "isFollowing": false,
+        "industryName": "Retail",
+        "accessStatus": "open",
+        "paymentAllocationUrl": null,
+        "badgeVariant": null,
+        "endsAt": null,
+        "productEngagementType": {
+          "label": "Bug Bounty",
+          "iconVariant": "bug-bounty"
+        },
+        "subscriptionUrl": "/majidalfuttaim-loyalty/engagement_subscribers",
+        "isPrivate": false,
+        "serviceLevel": "Platform"
+      }
+    },
+    {
+      "slug": "Intercom",
+      "name": "Intercom",
+      "url": "https://bugcrowd.com/engagements/intercom",
+      "source": {
+        "name": "Intercom",
+        "tagline": "A fundamentally new way to communicate with your customers. Intercom is one place for every team in an internet business to communicate with customers, personally, at scale—on your website, inside web and mobile apps, and by email.",
+        "briefUrl": "/engagements/intercom",
+        "backgroundColor": "#2e92e8",
+        "logoUrl": "https://logos.bugcrowdusercontent.com/logos/b31a/9c14/6b4f88c9/94e5e6c80fdbb1522ee3f4ee3bdd2a0b_Intercom_Logo_Mark_White.png",
+        "rewardSummary": {
+          "summary": "$300 - $6,000",
+          "hint": null,
+          "minReward": "$300",
+          "maxReward": "$6,000",
+          "compensationSummary": null,
+          "compensationHint": null
+        },
+        "isDemo": false,
+        "scopeRank": 4,
+        "isBanned": false,
+        "isFollowing": false,
+        "industryName": "Computer Software",
+        "accessStatus": "open",
+        "paymentAllocationUrl": null,
+        "badgeVariant": null,
+        "endsAt": null,
+        "productEngagementType": {
+          "label": "Bug Bounty",
+          "iconVariant": "bug-bounty"
+        },
+        "subscriptionUrl": "/intercom/engagement_subscribers",
+        "isPrivate": false,
+        "serviceLevel": "P1 24/7"
+      }
+    },
+    {
+      "slug": "20_Minuten",
+      "name": "20 Minuten",
+      "url": "https://bugcrowd.com/engagements/twentyminuten",
+      "source": {
+        "name": "20 Minuten",
+        "tagline": "20 Minuten Bug Bounty Program",
+        "briefUrl": "/engagements/twentyminuten",
+        "backgroundColor": "#ffffff",
+        "logoUrl": "https://logos.bugcrowdusercontent.com/logos/9b28/bc5d/c9b6e5c5/263ca267f5529f9c73b6b45304b6e5e3_20minuten.png",
+        "rewardSummary": {
+          "summary": "$250 - $5,000",
+          "hint": null,
+          "minReward": "$250",
+          "maxReward": "$5,000",
+          "compensationSummary": null,
+          "compensationHint": null
+        },
+        "isDemo": false,
+        "scopeRank": 2,
+        "isBanned": false,
+        "isFollowing": false,
+        "industryName": "Technology",
+        "accessStatus": "open",
+        "paymentAllocationUrl": null,
+        "badgeVariant": null,
+        "endsAt": null,
+        "productEngagementType": {
+          "label": "Bug Bounty",
+          "iconVariant": "bug-bounty"
+        },
+        "subscriptionUrl": "/twentyminuten/engagement_subscribers",
         "isPrivate": false,
         "serviceLevel": "Platform"
       }

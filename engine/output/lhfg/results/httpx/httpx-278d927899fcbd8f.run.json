@@ -1,0 +1,23 @@
+{
+  "command": [
+    "httpx",
+    "-l",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/httpx-278d927899fcbd8f.txt",
+    "-silent",
+    "-json",
+    "-o",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/httpx/httpx-278d927899fcbd8f.txt"
+  ],
+  "exit_code": 0,
+  "stdout": "{\"timestamp\":\"2026-12-22T02:24:17.386849512-03:00\",\"port\":\"443\",\"url\":\"https://beta.kc.epik.com/\",\"input\":\"https://beta.kc.epik.com/\",\"scheme\":\"https\",\"webserver\":\"LiteSpeed\",\"content_type\":\"text/html\",\"method\":\"GET\",\"host\":\"beta.kc.epik.com\",\"host_ip\":\"66.223.49.23\",\"path\":\"/\",\"time\":\"516.728502ms\",\"a\":[\"66.223.49.23\"],\"tech\":[\"HTTP/3\",\"LiteSpeed\"],\"words\":5,\"lines\":1,\"status_code\":200,\"content_length\":163,\"failed\":false,\"knowledgebase\":{\"pHash\":0},\"resolvers\":[\"1.1.1.1:53\",\"1.0.0.1:53\"],\"cpe\":[{\"product\":\"webp_server_go\",\"vendor\":\"webp\",\"cpe\":\"cpe:2.3:a:webp:webp_server_go:*:*:*:*:*:*:*:*\"}]}\n",
+  "stderr": "",
+  "status": "done",
+  "tool": "httpx",
+  "targets": [
+    "beta.kc.epik.com",
+    "beta.kc.epik.com"
+  ],
+  "target_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/httpx-278d927899fcbd8f.txt",
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/httpx/httpx-278d927899fcbd8f.txt",
+  "updated_at": "2026-12-22T02:24:17.412255"
+}

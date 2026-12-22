@@ -1,0 +1,22 @@
+{
+  "command": [
+    "httpx",
+    "-l",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/httpx-6a630455d58bbdbd.txt",
+    "-silent",
+    "-json",
+    "-o",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/httpx/httpx-6a630455d58bbdbd.txt"
+  ],
+  "exit_code": 0,
+  "stdout": "{\"timestamp\":\"2026-12-22T02:24:09.732526999-03:00\",\"cdn_name\":\"cloudflare\",\"cdn_type\":\"waf\",\"port\":\"443\",\"url\":\"https://adm.epik.com/\",\"input\":\"https://adm.epik.com/\",\"location\":\"https://con-troll.epik.com/\",\"title\":\"308 Permanent Redirect\",\"scheme\":\"https\",\"webserver\":\"cloudflare\",\"content_type\":\"text/html\",\"method\":\"GET\",\"host\":\"adm.epik.com\",\"host_ip\":\"104.18.2.159\",\"path\":\"/\",\"time\":\"541.319239ms\",\"a\":[\"104.18.3.159\",\"104.18.2.159\"],\"aaaa\":[\"2606:4700::6812:29f\",\"2606:4700::6812:39f\"],\"tech\":[\"Cloudflare\",\"HTTP/3\"],\"words\":18,\"lines\":7,\"status_code\":308,\"content_length\":1294,\"failed\":false,\"cdn\":true,\"knowledgebase\":{\"pHash\":0},\"resolvers\":[\"1.1.1.1:53\",\"1.0.0.1:53\"]}\n",
+  "stderr": "",
+  "status": "done",
+  "tool": "httpx",
+  "targets": [
+    "adm.epik.com"
+  ],
+  "target_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/httpx-6a630455d58bbdbd.txt",
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/httpx/httpx-6a630455d58bbdbd.txt",
+  "updated_at": "2026-12-22T02:24:09.765470"
+}

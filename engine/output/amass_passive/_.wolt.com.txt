@@ -1,1 +1,1 @@
-[ERROR: amass not found]
+[TIMEOUT after 600s]

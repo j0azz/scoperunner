@@ -1,0 +1,23 @@
+{
+  "command": [
+    "httpx",
+    "-l",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/httpx-91806532fdc09619.txt",
+    "-silent",
+    "-json",
+    "-o",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/httpx/httpx-91806532fdc09619.txt"
+  ],
+  "exit_code": 0,
+  "stdout": "{\"timestamp\":\"2026-12-22T02:22:22.697193801-03:00\",\"cdn_name\":\"aws\",\"cdn_type\":\"cloud\",\"port\":\"443\",\"url\":\"https://chat-agent.corporatetools.com/\",\"input\":\"https://chat-agent.corporatetools.com/\",\"scheme\":\"https\",\"webserver\":\"uvicorn\",\"content_type\":\"application/json\",\"method\":\"GET\",\"host\":\"chat-agent.corporatetools.com\",\"host_ip\":\"3.15.246.77\",\"path\":\"/\",\"time\":\"673.20369ms\",\"a\":[\"18.189.15.59\",\"3.15.246.77\",\"3.22.59.62\"],\"cname\":[\"agent-public-chat-production-849906385.us-east-2.elb.amazonaws.com\"],\"tech\":[\"Python\",\"Uvicorn\"],\"words\":2,\"lines\":1,\"status_code\":401,\"content_length\":33,\"failed\":false,\"knowledgebase\":{\"pHash\":0},\"resolvers\":[\"1.1.1.1:53\",\"1.0.0.1:53\"]}\n",
+  "stderr": "",
+  "status": "done",
+  "tool": "httpx",
+  "targets": [
+    "chat-agent.corporatetools.com",
+    "chat-agent.corporatetools.com"
+  ],
+  "target_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/httpx-91806532fdc09619.txt",
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/httpx/httpx-91806532fdc09619.txt",
+  "updated_at": "2026-12-22T02:22:22.922201"
+}

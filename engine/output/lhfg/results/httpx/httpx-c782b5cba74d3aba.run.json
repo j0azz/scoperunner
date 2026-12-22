@@ -1,0 +1,22 @@
+{
+  "command": [
+    "httpx",
+    "-l",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/httpx-c782b5cba74d3aba.txt",
+    "-silent",
+    "-json",
+    "-o",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/httpx/httpx-c782b5cba74d3aba.txt"
+  ],
+  "exit_code": 0,
+  "stdout": "{\"timestamp\":\"2026-12-22T02:18:32.55880293-03:00\",\"cdn_name\":\"aws\",\"cdn_type\":\"cloud\",\"port\":\"443\",\"url\":\"https://legal-api.corporatetools.com/\",\"input\":\"https://legal-api.corporatetools.com/\",\"scheme\":\"https\",\"content_type\":\"application/json\",\"method\":\"GET\",\"host\":\"legal-api.corporatetools.com\",\"host_ip\":\"3.128.135.250\",\"path\":\"/\",\"time\":\"772.747191ms\",\"a\":[\"3.21.48.247\",\"3.128.135.250\",\"3.134.119.130\"],\"cname\":[\"legal-api-prod-1848097971.us-east-2.elb.amazonaws.com\"],\"words\":2,\"lines\":1,\"status_code\":404,\"content_length\":24,\"failed\":false,\"knowledgebase\":{\"pHash\":0},\"resolvers\":[\"1.1.1.1:53\",\"1.0.0.1:53\"]}\n",
+  "stderr": "",
+  "status": "done",
+  "tool": "httpx",
+  "targets": [
+    "legal-api.corporatetools.com"
+  ],
+  "target_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/httpx-c782b5cba74d3aba.txt",
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/httpx/httpx-c782b5cba74d3aba.txt",
+  "updated_at": "2026-12-22T02:18:32.913101"
+}

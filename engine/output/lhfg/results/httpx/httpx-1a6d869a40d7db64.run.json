@@ -8,12 +8,15 @@
     "-o",
     "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/httpx/httpx-1a6d869a40d7db64.txt"
   ],
-  "status": "running",
+  "exit_code": 0,
+  "stdout": "{\"timestamp\":\"2026-12-22T02:15:22.665854502-03:00\",\"cdn_name\":\"cloudflare\",\"cdn_type\":\"waf\",\"port\":\"443\",\"url\":\"https://www.northwestregisteredagent.com/get-a-free-account\",\"input\":\"https://www.northwestregisteredagent.com/get-a-free-account\",\"title\":\"Just a moment...\",\"scheme\":\"https\",\"webserver\":\"cloudflare\",\"content_type\":\"text/html\",\"method\":\"GET\",\"host\":\"www.northwestregisteredagent.com\",\"host_ip\":\"104.18.15.190\",\"path\":\"/get-a-free-account\",\"time\":\"240.626607ms\",\"a\":[\"104.18.15.190\",\"104.18.14.190\"],\"aaaa\":[\"2606:4700::6812:ebe\",\"2606:4700::6812:fbe\"],\"tech\":[\"Cloudflare\",\"Cloudflare Bot Management\"],\"words\":138,\"lines\":1,\"status_code\":403,\"content_length\":5307,\"failed\":false,\"cdn\":true,\"knowledgebase\":{\"pHash\":0},\"resolvers\":[\"1.1.1.1:53\",\"1.0.0.1:53\"]}\n",
+  "stderr": "",
+  "status": "done",
   "tool": "httpx",
   "targets": [
     "https://www.northwestregisteredagent.com/get-a-free-account"
   ],
   "target_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/httpx-1a6d869a40d7db64.txt",
   "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/httpx/httpx-1a6d869a40d7db64.txt",
-  "started_at": "2026-12-22T01:26:05.276803"
+  "updated_at": "2026-12-22T02:15:22.787116"
 }

@@ -1,0 +1,19 @@
+{
+  "command": [
+    "nikto",
+    "-host",
+    "https://chat-agent.corporatetools.com/",
+    "-output",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/nikto/nikto-a9c393830c4903e7.json",
+    "-Format",
+    "json"
+  ],
+  "status": "running",
+  "tool": "nikto",
+  "targets": [
+    "chat-agent.corporatetools.com"
+  ],
+  "target_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/inputs/nikto-a9c393830c4903e7.txt",
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/nikto/nikto-a9c393830c4903e7.json",
+  "started_at": "2026-12-22T02:28:56.495497"
+}

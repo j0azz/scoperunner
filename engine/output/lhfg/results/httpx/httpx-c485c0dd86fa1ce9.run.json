@@ -8,12 +8,15 @@
     "-o",
     "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/httpx/httpx-c485c0dd86fa1ce9.txt"
   ],
-  "status": "running",
+  "exit_code": 0,
+  "stdout": "{\"timestamp\":\"2026-12-22T02:14:42.412434349-03:00\",\"cdn_name\":\"cloudflare\",\"cdn_type\":\"waf\",\"port\":\"443\",\"url\":\"https://northwestregisteredagent.com/\",\"input\":\"https://northwestregisteredagent.com/\",\"location\":\"https://www.northwestregisteredagent.com/\",\"title\":\"301 Moved Permanently\",\"scheme\":\"https\",\"webserver\":\"cloudflare\",\"content_type\":\"text/html\",\"method\":\"GET\",\"host\":\"northwestregisteredagent.com\",\"host_ip\":\"104.18.15.190\",\"path\":\"/\",\"time\":\"875.462608ms\",\"a\":[\"104.18.15.190\",\"104.18.14.190\"],\"aaaa\":[\"2606:4700::6812:ebe\",\"2606:4700::6812:fbe\"],\"tech\":[\"Cloudflare\",\"Cloudflare Bot Management\",\"Cloudflare Browser Insights\"],\"words\":10,\"lines\":8,\"status_code\":301,\"content_length\":523,\"failed\":false,\"cdn\":true,\"knowledgebase\":{\"pHash\":0},\"resolvers\":[\"1.1.1.1:53\",\"1.0.0.1:53\"]}\n",
+  "stderr": "",
+  "status": "done",
   "tool": "httpx",
   "targets": [
     "northwestregisteredagent.com"
   ],
   "target_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/httpx-c485c0dd86fa1ce9.txt",
   "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/httpx/httpx-c485c0dd86fa1ce9.txt",
-  "started_at": "2026-12-22T01:26:04.956110"
+  "updated_at": "2026-12-22T02:14:42.454328"
 }

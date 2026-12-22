@@ -1,7 +1,7 @@
 {
   "results": [],
   "total": 0,
-  "took": 477,
+  "took": 783,
   "has_more": false,
   "search_date_limit_days": 30
 }

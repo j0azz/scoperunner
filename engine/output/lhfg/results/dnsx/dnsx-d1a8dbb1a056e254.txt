@@ -1,0 +1,1 @@
+{"host":"220-m1.onlineaccount.net","ttl":60,"resolver":["1.0.0.1:53"],"a":["34.215.145.245","44.224.177.135"],"all":["220-m1.onlineaccount.net.\t60\tIN\tA\t34.215.145.245","220-m1.onlineaccount.net.\t60\tIN\tA\t44.224.177.135"],"status_code":"NOERROR","timestamp":"2026-12-22T02:29:36.933942059-03:00","query-time":"306ms"}

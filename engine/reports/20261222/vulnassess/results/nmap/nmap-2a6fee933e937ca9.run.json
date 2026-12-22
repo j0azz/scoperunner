@@ -8,12 +8,15 @@
     "-iL",
     "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/inputs/nmap-2a6fee933e937ca9.txt"
   ],
-  "status": "running",
+  "exit_code": 0,
+  "stdout": "Starting Nmap 7.991 ( https://nmap.org ) at 2026-12-22 02:00 -0300\nNmap scan report for agent-api.kb-triage-demo.testlab.corporatetools.com (199.184.128.242)\nHost is up (0.14s latency).\nNot shown: 998 filtered tcp ports (no-response)\nPORT    STATE SERVICE        VERSION\n80/tcp  open  http-proxy     HAProxy http proxy 2.0.0 or later\n443/tcp open  ssl/http-proxy HAProxy http proxy 2.0.0 or later\nService Info: Device: load balancer\n\nService detection performed. Please report any incorrect results at https://nmap.org/submit/ .\nNmap done: 1 IP address (1 host up) scanned in 83.13 seconds\n",
+  "stderr": "",
+  "status": "done",
   "tool": "nmap",
   "targets": [
     "agent-api.kb-triage-demo.testlab.corporatetools.com"
   ],
   "target_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/inputs/nmap-2a6fee933e937ca9.txt",
   "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/nmap/nmap-2a6fee933e937ca9.xml",
-  "started_at": "2026-12-22T01:27:08.024115"
+  "updated_at": "2026-12-22T02:01:42.747366"
 }

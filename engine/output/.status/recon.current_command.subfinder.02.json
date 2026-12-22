@@ -1,1 +1,1 @@
-{"procedure": "subfinder", "status": "running", "targets": ["*.onlineaccount.net"], "command": ["subfinder", "-d", "onlineaccount.net", "-silent", "-all"], "started_at": "2026-12-22T01:31:27.576125", "timestamp": "2026-12-22T01:31:27.576125"}
+{"procedure": "subfinder", "status": "running", "targets": ["*.dashapi.com"], "command": ["subfinder", "-d", "dashapi.com", "-silent", "-all"], "started_at": "2026-12-22T02:32:50.718825", "timestamp": "2026-12-22T02:32:50.718825"}

@@ -8,7 +8,10 @@
     "-o",
     "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/httpx/httpx-44b23a29c0f0bb6a.txt"
   ],
-  "status": "running",
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "",
+  "status": "done",
   "tool": "httpx",
   "targets": [
     "m1.corporatetools.com",
@@ -16,5 +19,5 @@
   ],
   "target_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/httpx-44b23a29c0f0bb6a.txt",
   "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/httpx/httpx-44b23a29c0f0bb6a.txt",
-  "started_at": "2026-12-22T01:26:05.019709"
+  "updated_at": "2026-12-22T02:14:58.254284"
 }

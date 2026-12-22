@@ -686,7 +686,7 @@ def _run_lhfg_tools(selected, scan_targets, tasks, checkpoint):
                 timeout=900 if name == "nuclei" else 600,
             ),
         ))
-    failures = run_parallel_tools(jobs)
+    failures = run_parallel_tools(jobs, stage="lhfg")
     for tool, error in failures.items():
         set_status(f"{tool}: tool queue failed: {error}", tool, "failed")
     return failures

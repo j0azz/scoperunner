@@ -8,12 +8,15 @@
     "-o",
     "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/httpx/httpx-fadae9203ce1efa6.txt"
   ],
-  "status": "running",
+  "exit_code": 0,
+  "stdout": "{\"timestamp\":\"2026-12-22T02:15:32.101801462-03:00\",\"cdn_name\":\"aws\",\"cdn_type\":\"cloud\",\"port\":\"443\",\"url\":\"https://api.agentprocessing.com/\",\"input\":\"https://api.agentprocessing.com/\",\"scheme\":\"https\",\"method\":\"GET\",\"host\":\"api.agentprocessing.com\",\"host_ip\":\"100.48.106.57\",\"path\":\"/\",\"time\":\"914.546447ms\",\"a\":[\"100.48.106.57\"],\"words\":0,\"lines\":0,\"status_code\":503,\"content_length\":0,\"failed\":false,\"knowledgebase\":{\"pHash\":0},\"resolvers\":[\"1.1.1.1:53\",\"1.0.0.1:53\"]}\n",
+  "stderr": "",
+  "status": "done",
   "tool": "httpx",
   "targets": [
     "api.agentprocessing.com"
   ],
   "target_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/httpx-fadae9203ce1efa6.txt",
   "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/httpx/httpx-fadae9203ce1efa6.txt",
-  "started_at": "2026-12-22T01:26:05.891612"
+  "updated_at": "2026-12-22T02:15:32.396221"
 }

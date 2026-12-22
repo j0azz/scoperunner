@@ -1,1 +1,0 @@
-{"procedure": "urlscan", "status": "running", "targets": ["digitalwallets.corporatetools.com"], "command": ["curl", "-s", "https://urlscan.io/api/v1/search/?q=page.url%3A%22https%3A%2F%2Fdigitalwallets.corporatetools.com%2F%22"], "started_at": "2026-12-22T01:31:40.767357", "timestamp": "2026-12-22T01:31:40.767357"}

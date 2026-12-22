@@ -1,0 +1,22 @@
+{
+  "command": [
+    "httpx",
+    "-l",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/httpx-a45997b0bbcbde44.txt",
+    "-silent",
+    "-json",
+    "-o",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/httpx/httpx-a45997b0bbcbde44.txt"
+  ],
+  "exit_code": 0,
+  "stdout": "{\"timestamp\":\"2026-12-22T02:19:32.962607996-03:00\",\"cdn_name\":\"aws\",\"cdn_type\":\"cloud\",\"port\":\"443\",\"url\":\"https://v2-chat.corporatetools.com/\",\"input\":\"https://v2-chat.corporatetools.com/\",\"title\":\"503 Service Temporarily Unavailable\",\"scheme\":\"https\",\"webserver\":\"awselb/2.0\",\"content_type\":\"text/html\",\"method\":\"GET\",\"host\":\"v2-chat.corporatetools.com\",\"host_ip\":\"18.188.195.150\",\"path\":\"/\",\"time\":\"880.65306ms\",\"a\":[\"18.224.237.85\",\"18.188.195.150\",\"13.185.226.193\"],\"cname\":[\"k8s-cx-v2chat-3b49c293da-1121640602.us-east-2.elb.amazonaws.com\"],\"tech\":[\"Amazon ELB\",\"Amazon Web Services\"],\"words\":7,\"lines\":6,\"status_code\":503,\"content_length\":162,\"failed\":false,\"knowledgebase\":{\"pHash\":0},\"resolvers\":[\"1.1.1.1:53\",\"1.0.0.1:53\"]}\n",
+  "stderr": "",
+  "status": "done",
+  "tool": "httpx",
+  "targets": [
+    "v2-chat.corporatetools.com"
+  ],
+  "target_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/httpx-a45997b0bbcbde44.txt",
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/httpx/httpx-a45997b0bbcbde44.txt",
+  "updated_at": "2026-12-22T02:19:33.311078"
+}

@@ -11,7 +11,6 @@ import time
 from concurrent.futures import (
     FIRST_COMPLETED,
     ThreadPoolExecutor,
-    as_completed,
     wait,
 )
 from datetime import datetime
@@ -27,12 +26,19 @@ WORKER_CONFIG_FILE = Path(
     )
 )
 WORKER_COUNTS = (10, 20, 50)
+STAGE_TARGET_COUNTS = (1, 2, 5, 10)
+TOOL_QUEUE_COUNTS = (1, 2, 3, 5, 10, 20)
+JOB_DELAY_SECONDS = (0, 0.25, 0.5, 1, 2, 5)
 MAX_WORKERS = max(WORKER_COUNTS)
 _config_lock = threading.Lock()
 _config_cache = {"checked": 0.0, "signature": None, "value": {}}
 _worker_context = threading.local()
 _status_registry_lock = threading.Lock()
 _status_registry = {}
+_stage_activity_lock = threading.Lock()
+_stage_activity = {}
+_job_pacing_lock = threading.Lock()
+_last_job_start = {}
 
 
 def _read_json(path: Path, default):
@@ -77,38 +83,168 @@ def worker_limit(stage: str, tool: str) -> int:
     stage_limits = load_worker_config().get(stage, {})
     if not isinstance(stage_limits, dict):
         return WORKER_COUNTS[0]
-    count = stage_limits.get(tool, WORKER_COUNTS[0])
+    tool_limits = stage_limits.get("tools", {})
+    tool_config = tool_limits.get(tool, {}) if isinstance(tool_limits, dict) else {}
+    if isinstance(tool_config, dict):
+        count = tool_config.get("workers")
+    else:
+        count = None
+    if count is None:
+        count = stage_limits.get(tool, WORKER_COUNTS[0])
     return count if count in WORKER_COUNTS else WORKER_COUNTS[0]
 
 
-def set_worker_limit(stage: str, tool: str, count: int) -> None:
-    if count not in WORKER_COUNTS:
-        raise ValueError(f"worker count must be one of {WORKER_COUNTS}")
+def stage_target_limit(stage: str) -> int | None:
+    config = load_worker_config().get(stage, {})
+    if not isinstance(config, dict):
+        return STAGE_TARGET_COUNTS[-1]
+    if "max_targets" not in config:
+        return STAGE_TARGET_COUNTS[-1]
+    value = config["max_targets"]
+    return value if value in STAGE_TARGET_COUNTS else 1
+
+
+def stage_tool_limit(stage: str) -> int | None:
+    config = load_worker_config().get(stage, {})
+    if not isinstance(config, dict):
+        return TOOL_QUEUE_COUNTS[3]
+    if "max_tools" not in config:
+        return TOOL_QUEUE_COUNTS[3]
+    value = config["max_tools"]
+    return value if value in TOOL_QUEUE_COUNTS else 1
+
+
+def tool_job_delay(stage: str, tool: str) -> float:
+    config = load_worker_config().get(stage, {})
+    tools = config.get("tools", {}) if isinstance(config, dict) else {}
+    tool_config = tools.get(tool, {}) if isinstance(tools, dict) else {}
+    value = tool_config.get("job_delay", 0) if isinstance(tool_config, dict) else 0
     try:
-        value = _read_json(WORKER_CONFIG_FILE, {})
-    except (OSError, json.JSONDecodeError):
-        value = {}
-    if not isinstance(value, dict):
-        value = {}
-    limits = value.setdefault("limits", {})
-    if not isinstance(limits, dict):
-        limits = {}
-        value["limits"] = limits
-    stage_limits = limits.setdefault(stage, {})
-    if not isinstance(stage_limits, dict):
-        stage_limits = {}
-        limits[stage] = stage_limits
-    stage_limits[tool] = count
-    WORKER_CONFIG_FILE.parent.mkdir(parents=True, exist_ok=True)
-    temporary = WORKER_CONFIG_FILE.with_suffix(".tmp")
-    temporary.write_text(json.dumps(value, indent=2), encoding="utf-8")
-    temporary.replace(WORKER_CONFIG_FILE)
+        value = float(value)
+    except (TypeError, ValueError):
+        return 0
+    return value if value in JOB_DELAY_SECONDS else 0
+
+
+def _update_worker_config(update) -> None:
     with _config_lock:
+        try:
+            value = _read_json(WORKER_CONFIG_FILE, {})
+        except (OSError, json.JSONDecodeError):
+            value = {}
+        if not isinstance(value, dict):
+            value = {}
+        limits = value.setdefault("limits", {})
+        if not isinstance(limits, dict):
+            limits = {}
+            value["limits"] = limits
+        update(limits)
+        WORKER_CONFIG_FILE.parent.mkdir(parents=True, exist_ok=True)
+        temporary = WORKER_CONFIG_FILE.with_suffix(".tmp")
+        temporary.write_text(json.dumps(value, indent=2), encoding="utf-8")
+        temporary.replace(WORKER_CONFIG_FILE)
         _config_cache.update({
             "checked": 0.0,
             "signature": None,
             "value": {},
         })
+
+
+def set_worker_limit(stage: str, tool: str, count: int) -> None:
+    if count not in WORKER_COUNTS:
+        raise ValueError(f"worker count must be one of {WORKER_COUNTS}")
+
+    def update(limits):
+        stage_config = limits.setdefault(stage, {})
+        if not isinstance(stage_config, dict):
+            stage_config = {}
+            limits[stage] = stage_config
+        tools = stage_config.setdefault("tools", {})
+        if not isinstance(tools, dict):
+            tools = {}
+            stage_config["tools"] = tools
+        tool_config = tools.setdefault(tool, {})
+        if not isinstance(tool_config, dict):
+            tool_config = {}
+            tools[tool] = tool_config
+        tool_config["workers"] = count
+
+    _update_worker_config(update)
+
+
+def set_stage_limit(stage: str, setting: str, value: int) -> None:
+    allowed = {
+        "max_targets": STAGE_TARGET_COUNTS,
+        "max_tools": TOOL_QUEUE_COUNTS,
+    }
+    if setting not in allowed:
+        raise ValueError(f"unknown stage limit: {setting}")
+    if value not in allowed[setting]:
+        raise ValueError(
+            f"{setting} must be one of {allowed[setting]}"
+        )
+
+    def update(limits):
+        stage_config = limits.setdefault(stage, {})
+        if not isinstance(stage_config, dict):
+            stage_config = {}
+            limits[stage] = stage_config
+        stage_config[setting] = value
+
+    _update_worker_config(update)
+
+
+def set_tool_job_delay(stage: str, tool: str, seconds: float) -> None:
+    if seconds not in JOB_DELAY_SECONDS:
+        raise ValueError(
+            f"job delay must be one of {JOB_DELAY_SECONDS} seconds"
+        )
+
+    def update(limits):
+        stage_config = limits.setdefault(stage, {})
+        if not isinstance(stage_config, dict):
+            stage_config = {}
+            limits[stage] = stage_config
+        tools = stage_config.setdefault("tools", {})
+        if not isinstance(tools, dict):
+            tools = {}
+            stage_config["tools"] = tools
+        tool_config = tools.setdefault(tool, {})
+        if not isinstance(tool_config, dict):
+            tool_config = {}
+            tools[tool] = tool_config
+        tool_config["job_delay"] = seconds
+
+    _update_worker_config(update)
+
+
+def _acquire_stage_target(stage: str) -> None:
+    while True:
+        with _stage_activity_lock:
+            active = _stage_activity.get(stage, 0)
+            limit = stage_target_limit(stage)
+            if limit is None or active < limit:
+                _stage_activity[stage] = active + 1
+                return
+        time.sleep(0.05)
+
+
+def _release_stage_target(stage: str) -> None:
+    with _stage_activity_lock:
+        _stage_activity[stage] = max(0, _stage_activity.get(stage, 1) - 1)
+
+
+def _pace_target_start(stage: str, tool: str) -> None:
+    delay = tool_job_delay(stage, tool)
+    if delay <= 0:
+        return
+    key = (stage, tool)
+    with _job_pacing_lock:
+        now = time.monotonic()
+        wait_seconds = max(0, _last_job_start.get(key, 0) + delay - now)
+        if wait_seconds:
+            time.sleep(wait_seconds)
+        _last_job_start[key] = time.monotonic()
 
 
 def worker_status(stage: str) -> list[dict]:
@@ -219,7 +355,7 @@ def _target_label(item) -> str:
 
 def run_workers(stage: str, tool: str, items, worker_fn,
                 target_label=_target_label):
-    """Process a target queue with a live-configurable cap of 10, 20, or 50."""
+    """Process targets with live per-tool and per-stage concurrency limits."""
     if hasattr(items, "__len__") and len(items) == 0:
         return
 
@@ -266,7 +402,11 @@ def run_workers(stage: str, tool: str, items, worker_fn,
                 "worker_id": worker_id,
             }
             _worker_context.value = context
+            acquired = False
             try:
+                _acquire_stage_target(stage)
+                acquired = True
+                _pace_target_start(stage, tool)
                 status.update(
                     tool, worker_id,
                     status="running",
@@ -302,6 +442,8 @@ def run_workers(stage: str, tool: str, items, worker_fn,
                     failures.append(error)
             finally:
                 _worker_context.value = None
+                if acquired:
+                    _release_stage_target(stage)
                 pending.task_done()
 
     producer = threading.Thread(
@@ -337,20 +479,38 @@ def run_workers(stage: str, tool: str, items, worker_fn,
     return
 
 
-def run_parallel_tools(jobs):
-    """Run independent tool queues together, returning any queue failures."""
+def run_parallel_tools(jobs, stage: str | None = None):
+    """Run bounded independent tool queues and return any queue failures."""
     if not jobs:
         return {}
     failures = {}
-    with ThreadPoolExecutor(max_workers=len(jobs)) as executor:
-        futures = {
-            executor.submit(run): tool
-            for tool, run in jobs
-        }
-        for future in as_completed(futures):
-            tool = futures[future]
-            try:
-                future.result()
-            except Exception as error:
-                failures[tool] = error
+    pending = iter(jobs)
+    with ThreadPoolExecutor(max_workers=max(1, len(jobs))) as executor:
+        futures = {}
+        exhausted = False
+        while futures or not exhausted:
+            limit = (
+                stage_tool_limit(stage) if stage
+                else None
+            )
+            if limit is None:
+                limit = max(1, len(jobs))
+            while not exhausted and len(futures) < limit:
+                try:
+                    tool, run = next(pending)
+                except StopIteration:
+                    exhausted = True
+                    break
+                futures[executor.submit(run)] = tool
+            if futures:
+                completed, _ = wait(
+                    futures, timeout=0.1, return_when=FIRST_COMPLETED)
+                for future in completed:
+                    tool = futures.pop(future)
+                    try:
+                        future.result()
+                    except Exception as error:
+                        failures[tool] = error
+            elif not exhausted:
+                time.sleep(0.05)
     return failures

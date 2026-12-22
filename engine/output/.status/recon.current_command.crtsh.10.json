@@ -1,1 +1,0 @@
-{"procedure": "crtsh", "status": "running", "targets": ["*.wolt.com"], "command": ["curl", "-s", "https://crt.sh/?q=%25.wolt.com&output=json"], "started_at": "2026-12-22T01:31:28.819624", "timestamp": "2026-12-22T01:31:28.819624"}

@@ -1,0 +1,22 @@
+{
+  "command": [
+    "httpx",
+    "-l",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/httpx-e46a30209e878790.txt",
+    "-silent",
+    "-json",
+    "-o",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/httpx/httpx-e46a30209e878790.txt"
+  ],
+  "exit_code": 0,
+  "stdout": "{\"timestamp\":\"2026-12-22T02:23:20.508823917-03:00\",\"cdn_name\":\"cloudfront\",\"cdn_type\":\"cdn\",\"port\":\"443\",\"url\":\"https://notifications.corporatetools.com/\",\"input\":\"https://notifications.corporatetools.com/\",\"scheme\":\"https\",\"webserver\":\"CloudFront\",\"content_type\":\"application/json\",\"method\":\"GET\",\"host\":\"notifications.corporatetools.com\",\"host_ip\":\"108.157.173.37\",\"path\":\"/\",\"time\":\"401.33703ms\",\"a\":[\"108.157.173.37\",\"108.157.173.53\",\"108.157.173.72\",\"108.157.173.97\"],\"aaaa\":[\"2600:9000:2353:7000:6:11ca:a680:93a1\",\"2600:9000:2353:e400:6:11ca:a680:93a1\",\"2600:9000:2353:3200:6:11ca:a680:93a1\",\"2600:9000:2353:2200:6:11ca:a680:93a1\",\"2600:9000:2353:1a00:6:11ca:a680:93a1\",\"2600:9000:2353:4e00:6:11ca:a680:93a1\",\"2600:9000:2353:800:6:11ca:a680:93a1\",\"2600:9000:2353:4400:6:11ca:a680:93a1\"],\"cname\":[\"d35gyxr6bx0c62.cloudfront.net\"],\"tech\":[\"Amazon CloudFront\",\"Amazon Web Services\"],\"words\":5,\"lines\":3,\"status_code\":403,\"content_length\":28,\"failed\":false,\"cdn\":true,\"knowledgebase\":{\"pHash\":0},\"resolvers\":[\"1.1.1.1:53\",\"1.0.0.1:53\"]}\n",
+  "stderr": "",
+  "status": "done",
+  "tool": "httpx",
+  "targets": [
+    "notifications.corporatetools.com"
+  ],
+  "target_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/httpx-e46a30209e878790.txt",
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/httpx/httpx-e46a30209e878790.txt",
+  "updated_at": "2026-12-22T02:23:20.542035"
+}

@@ -1,0 +1,22 @@
+{
+  "command": [
+    "httpx",
+    "-l",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/httpx-2114dc8388936dcd.txt",
+    "-silent",
+    "-json",
+    "-o",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/httpx/httpx-2114dc8388936dcd.txt"
+  ],
+  "exit_code": 0,
+  "stdout": "{\"timestamp\":\"2026-12-22T02:19:45.446522573-03:00\",\"cdn_name\":\"aws\",\"cdn_type\":\"cloud\",\"port\":\"443\",\"url\":\"https://v2-legal.corporatetools.com/\",\"input\":\"https://v2-legal.corporatetools.com/\",\"title\":\"Corporate Tools \u2014 Legal\",\"scheme\":\"https\",\"webserver\":\"nginx\",\"content_type\":\"text/html\",\"method\":\"GET\",\"host\":\"v2-legal.corporatetools.com\",\"host_ip\":\"18.118.73.191\",\"path\":\"/\",\"time\":\"646.164505ms\",\"a\":[\"3.20.45.216\",\"13.185.212.72\",\"18.118.73.191\"],\"cname\":[\"legal-portal-prod-1969074087.us-east-2.elb.amazonaws.com\"],\"tech\":[\"Nginx\"],\"words\":59,\"lines\":14,\"status_code\":200,\"content_length\":470,\"failed\":false,\"knowledgebase\":{\"pHash\":0},\"resolvers\":[\"1.1.1.1:53\",\"1.0.0.1:53\"]}\n",
+  "stderr": "",
+  "status": "done",
+  "tool": "httpx",
+  "targets": [
+    "v2-legal.corporatetools.com"
+  ],
+  "target_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/httpx-2114dc8388936dcd.txt",
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/httpx/httpx-2114dc8388936dcd.txt",
+  "updated_at": "2026-12-22T02:19:45.621044"
+}

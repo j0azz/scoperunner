@@ -1,0 +1,19 @@
+{
+  "command": [
+    "nikto",
+    "-host",
+    "https://ats.corporatetools.com/",
+    "-output",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/nikto/nikto-33282fbae335cf48.json",
+    "-Format",
+    "json"
+  ],
+  "status": "running",
+  "tool": "nikto",
+  "targets": [
+    "ats.corporatetools.com"
+  ],
+  "target_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/inputs/nikto-33282fbae335cf48.txt",
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/nikto/nikto-33282fbae335cf48.json",
+  "started_at": "2026-12-22T02:28:55.411047"
+}

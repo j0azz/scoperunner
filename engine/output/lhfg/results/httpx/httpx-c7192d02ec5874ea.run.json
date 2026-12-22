@@ -1,0 +1,22 @@
+{
+  "command": [
+    "httpx",
+    "-l",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/httpx-c7192d02ec5874ea.txt",
+    "-silent",
+    "-json",
+    "-o",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/httpx/httpx-c7192d02ec5874ea.txt"
+  ],
+  "exit_code": 0,
+  "stdout": "{\"timestamp\":\"2026-12-22T02:19:21.829196827-03:00\",\"cdn_name\":\"aws\",\"cdn_type\":\"cloud\",\"port\":\"443\",\"url\":\"https://stageline.corporatetools.com/\",\"input\":\"https://stageline.corporatetools.com/\",\"title\":\"Stageline\",\"scheme\":\"https\",\"webserver\":\"nginx\",\"content_type\":\"text/html\",\"method\":\"GET\",\"host\":\"stageline.corporatetools.com\",\"host_ip\":\"18.222.245.237\",\"path\":\"/\",\"time\":\"819.682679ms\",\"a\":[\"3.131.244.255\",\"77.113.145.149\",\"18.222.245.237\"],\"cname\":[\"stageline-production-1098444732.us-east-2.elb.amazonaws.com\"],\"tech\":[\"Nginx\"],\"words\":63,\"lines\":14,\"status_code\":200,\"content_length\":518,\"failed\":false,\"knowledgebase\":{\"pHash\":0},\"resolvers\":[\"1.1.1.1:53\",\"1.0.0.1:53\"]}\n",
+  "stderr": "",
+  "status": "done",
+  "tool": "httpx",
+  "targets": [
+    "stageline.corporatetools.com"
+  ],
+  "target_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/httpx-c7192d02ec5874ea.txt",
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/httpx/httpx-c7192d02ec5874ea.txt",
+  "updated_at": "2026-12-22T02:19:22.119861"
+}

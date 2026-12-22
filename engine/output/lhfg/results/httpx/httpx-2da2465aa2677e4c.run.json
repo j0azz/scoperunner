@@ -1,0 +1,23 @@
+{
+  "command": [
+    "httpx",
+    "-l",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/httpx-2da2465aa2677e4c.txt",
+    "-silent",
+    "-json",
+    "-o",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/httpx/httpx-2da2465aa2677e4c.txt"
+  ],
+  "exit_code": 0,
+  "stdout": "{\"timestamp\":\"2026-12-22T02:23:23.709275515-03:00\",\"cdn_name\":\"aws\",\"cdn_type\":\"cloud\",\"port\":\"443\",\"url\":\"https://profiler.corporatetools.com/\",\"input\":\"https://profiler.corporatetools.com/\",\"scheme\":\"https\",\"content_type\":\"text/html\",\"method\":\"GET\",\"host\":\"profiler.corporatetools.com\",\"host_ip\":\"44.250.112.105\",\"path\":\"/\",\"time\":\"1.168407355s\",\"a\":[\"44.239.81.231\",\"44.250.112.105\"],\"cname\":[\"dualstack.corptools-pro-filer-1273023650.us-west-2.elb.amazonaws.com\"],\"words\":0,\"lines\":0,\"status_code\":404,\"content_length\":0,\"failed\":false,\"knowledgebase\":{\"pHash\":0},\"resolvers\":[\"1.1.1.1:53\",\"1.0.0.1:53\"]}\n",
+  "stderr": "",
+  "status": "done",
+  "tool": "httpx",
+  "targets": [
+    "profiler.corporatetools.com",
+    "profiler.corporatetools.com"
+  ],
+  "target_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/httpx-2da2465aa2677e4c.txt",
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/httpx/httpx-2da2465aa2677e4c.txt",
+  "updated_at": "2026-12-22T02:23:23.748680"
+}

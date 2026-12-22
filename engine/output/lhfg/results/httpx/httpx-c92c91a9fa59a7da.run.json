@@ -8,7 +8,10 @@
     "-o",
     "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/httpx/httpx-c92c91a9fa59a7da.txt"
   ],
-  "status": "running",
+  "exit_code": 0,
+  "stdout": "{\"timestamp\":\"2026-12-22T02:14:34.643246528-03:00\",\"cdn_name\":\"aws\",\"cdn_type\":\"cloud\",\"port\":\"443\",\"url\":\"https://www.onlineaccount.net/\",\"input\":\"https://www.onlineaccount.net/\",\"title\":\"Online Account\",\"scheme\":\"https\",\"webserver\":\"nginx\",\"content_type\":\"text/html\",\"method\":\"GET\",\"host\":\"www.onlineaccount.net\",\"host_ip\":\"34.215.145.245\",\"path\":\"/\",\"time\":\"937.462222ms\",\"a\":[\"44.224.177.135\",\"34.215.145.245\"],\"tech\":[\"Google Hosted Libraries\",\"HSTS\",\"Nginx\",\"jsDelivr\"],\"words\":2674,\"lines\":198,\"status_code\":200,\"content_length\":9131,\"failed\":false,\"knowledgebase\":{\"pHash\":0},\"resolvers\":[\"1.1.1.1:53\",\"1.0.0.1:53\"],\"cpe\":[{\"product\":\"keycloak\",\"vendor\":\"redhat\",\"cpe\":\"cpe:2.3:a:redhat:keycloak:*:*:*:*:*:*:*:*\"}]}\n",
+  "stderr": "",
+  "status": "done",
   "tool": "httpx",
   "targets": [
     "www.onlineaccount.net",
@@ -16,5 +19,5 @@
   ],
   "target_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/httpx-c92c91a9fa59a7da.txt",
   "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/httpx/httpx-c92c91a9fa59a7da.txt",
-  "started_at": "2026-12-22T01:26:04.204572"
+  "updated_at": "2026-12-22T02:14:34.676573"
 }

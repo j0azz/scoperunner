@@ -8,12 +8,15 @@
     "-iL",
     "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/inputs/nmap-76a15c57013390ed.txt"
   ],
-  "status": "running",
+  "exit_code": 0,
+  "stdout": "Starting Nmap 7.991 ( https://nmap.org ) at 2026-12-22 02:00 -0300\nNmap scan report for agent-api.iframe-test.testlab.corporatetools.com (199.184.128.242)\nHost is up (0.14s latency).\nNot shown: 998 filtered tcp ports (no-response)\nPORT    STATE SERVICE        VERSION\n80/tcp  open  tcpwrapped\n443/tcp open  ssl/tcpwrapped\n\nService detection performed. Please report any incorrect results at https://nmap.org/submit/ .\nNmap done: 1 IP address (1 host up) scanned in 28.24 seconds\n",
+  "stderr": "",
+  "status": "done",
   "tool": "nmap",
   "targets": [
     "agent-api.iframe-test.testlab.corporatetools.com"
   ],
   "target_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/inputs/nmap-76a15c57013390ed.txt",
   "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/nmap/nmap-76a15c57013390ed.xml",
-  "started_at": "2026-12-22T01:26:33.349153"
+  "updated_at": "2026-12-22T02:00:47.141132"
 }

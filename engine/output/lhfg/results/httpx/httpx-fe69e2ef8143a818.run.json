@@ -1,0 +1,22 @@
+{
+  "command": [
+    "httpx",
+    "-l",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/httpx-fe69e2ef8143a818.txt",
+    "-silent",
+    "-json",
+    "-o",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/httpx/httpx-fe69e2ef8143a818.txt"
+  ],
+  "exit_code": 0,
+  "stdout": "{\"timestamp\":\"2026-12-22T02:18:10.513098513-03:00\",\"cdn_name\":\"aws\",\"cdn_type\":\"cloud\",\"port\":\"443\",\"url\":\"https://icarus-public.corporatetools.com/\",\"input\":\"https://icarus-public.corporatetools.com/\",\"scheme\":\"https\",\"webserver\":\"awselb/2.0\",\"content_type\":\"text/plain\",\"method\":\"GET\",\"host\":\"icarus-public.corporatetools.com\",\"host_ip\":\"3.137.78.214\",\"path\":\"/\",\"time\":\"664.177966ms\",\"a\":[\"3.137.78.214\",\"18.191.29.194\",\"3.138.166.120\"],\"cname\":[\"k8s-v1-notifica-d5c9c3de56-672588082.us-east-2.elb.amazonaws.com\"],\"tech\":[\"Amazon ELB\",\"Amazon Web Services\"],\"words\":0,\"lines\":0,\"status_code\":404,\"content_length\":0,\"failed\":false,\"knowledgebase\":{\"pHash\":0},\"resolvers\":[\"1.1.1.1:53\",\"1.0.0.1:53\"]}\n",
+  "stderr": "",
+  "status": "done",
+  "tool": "httpx",
+  "targets": [
+    "icarus-public.corporatetools.com"
+  ],
+  "target_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/httpx-fe69e2ef8143a818.txt",
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/httpx/httpx-fe69e2ef8143a818.txt",
+  "updated_at": "2026-12-22T02:18:10.879478"
+}

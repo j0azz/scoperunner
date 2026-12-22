@@ -1,0 +1,23 @@
+{
+  "command": [
+    "httpx",
+    "-l",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/httpx-bf68818f5f4cd5a5.txt",
+    "-silent",
+    "-json",
+    "-o",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/httpx/httpx-bf68818f5f4cd5a5.txt"
+  ],
+  "exit_code": 0,
+  "stdout": "{\"timestamp\":\"2026-12-22T02:22:38.622545747-03:00\",\"port\":\"443\",\"url\":\"https://chat.corporatetools.com/\",\"input\":\"https://chat.corporatetools.com/\",\"scheme\":\"https\",\"content_type\":\"text/html\",\"method\":\"GET\",\"host\":\"chat.corporatetools.com\",\"host_ip\":\"66.223.60.125\",\"path\":\"/\",\"time\":\"704.70557ms\",\"a\":[\"66.223.60.125\"],\"words\":6,\"lines\":3,\"status_code\":403,\"content_length\":93,\"failed\":false,\"knowledgebase\":{\"pHash\":0},\"resolvers\":[\"1.1.1.1:53\",\"1.0.0.1:53\"]}\n",
+  "stderr": "",
+  "status": "done",
+  "tool": "httpx",
+  "targets": [
+    "chat.corporatetools.com",
+    "chat.corporatetools.com"
+  ],
+  "target_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/httpx-bf68818f5f4cd5a5.txt",
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/httpx/httpx-bf68818f5f4cd5a5.txt",
+  "updated_at": "2026-12-22T02:22:38.916124"
+}

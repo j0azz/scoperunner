@@ -927,7 +927,7 @@ def process_snapshot(snapshot_paths, selected_tool, checkpoint):
                             timeout=1200, extension=".json"),
                     ))
 
-    tool_failures.update(run_parallel_tools(tool_jobs))
+    tool_failures.update(run_parallel_tools(tool_jobs, stage="vulnassess"))
     for tool, error in tool_failures.items():
         set_status(f"{tool}: tool queue failed: {error}", tool, "failed")
 

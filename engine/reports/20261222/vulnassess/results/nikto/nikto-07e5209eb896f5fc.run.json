@@ -1,0 +1,19 @@
+{
+  "command": [
+    "nikto",
+    "-host",
+    "https://2fa-enroll.corporatetools.com/",
+    "-output",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/nikto/nikto-07e5209eb896f5fc.json",
+    "-Format",
+    "json"
+  ],
+  "status": "running",
+  "tool": "nikto",
+  "targets": [
+    "2fa-enroll.corporatetools.com"
+  ],
+  "target_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/inputs/nikto-07e5209eb896f5fc.txt",
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/nikto/nikto-07e5209eb896f5fc.json",
+  "started_at": "2026-12-22T02:28:51.985410"
+}

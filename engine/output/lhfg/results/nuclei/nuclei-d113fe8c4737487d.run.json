@@ -10,12 +10,15 @@
     "-o",
     "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/nuclei/nuclei-d113fe8c4737487d.txt"
   ],
-  "status": "running",
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "WARNING: sonic/ast only supports (go1.17~1.26 and amd64 CPU) or (go1.20~1.26 and arm64 CPU), but your environment is not suitable and will fallback to encoding/json\n",
+  "status": "done",
   "tool": "nuclei",
   "targets": [
     "bitmitigate.epik.com"
   ],
   "target_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/nuclei-d113fe8c4737487d.txt",
   "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/nuclei/nuclei-d113fe8c4737487d.txt",
-  "started_at": "2026-12-22T01:26:03.659412"
+  "updated_at": "2026-12-22T02:31:08.381192"
 }

@@ -228,7 +228,7 @@
     }
   ],
   "total": 4,
-  "took": 530,
+  "took": 40,
   "has_more": false,
   "search_date_limit_days": 30
 }

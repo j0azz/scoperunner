@@ -1,0 +1,4 @@
+[tooling] dnsx is missing; invoking install.py.
+System requirements already installed.
++ /usr/bin/go install github.com/projectdiscovery/dnsx/cmd/dnsx@latest
+Installed dnsx into /home/kali/.local/share/bountyflow/venv/bin

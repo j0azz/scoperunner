@@ -1305,3 +1305,455 @@
 {"key": "certspotter|*.order.online", "task": {"status": "running", "started_at": "2026-12-22T01:31:42.533510"}}
 {"key": "certspotter|*.ramp.twilio.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.ramp.twilio.com.txt", "duration_seconds": 3.432, "finished_at": "2026-12-22T01:31:42.624805"}}
 {"key": "certspotter|*.rhinternal.net", "task": {"status": "running", "started_at": "2026-12-22T01:31:43.054730"}}
+{"key": "subfinder|*.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T01:59:33.503539"}}
+{"key": "subfinder|*.at.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T01:59:33.551191"}}
+{"key": "subfinder|*.onlineaccount.net", "task": {"status": "running", "started_at": "2026-12-22T01:59:33.610005"}}
+{"key": "amass_passive|*.epik.com", "task": {"status": "running", "started_at": "2026-12-22T01:59:33.659810"}}
+{"key": "amass_passive|*.at.two.one.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T01:59:33.723981"}}
+{"key": "amass_passive|*.wolt.com", "task": {"status": "running", "started_at": "2026-12-22T01:59:33.774439"}}
+{"key": "amass_passive|*.vercel.live", "task": {"status": "running", "started_at": "2026-12-22T01:59:33.849215"}}
+{"key": "amass_passive|*.vercel.com", "task": {"status": "running", "started_at": "2026-12-22T01:59:33.926801"}}
+{"key": "amass_passive|*.at.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T01:59:34.013394"}}
+{"key": "amass_passive|*.arc.io", "task": {"status": "running", "started_at": "2026-12-22T01:59:34.076869"}}
+{"key": "amass_passive|*.vercel.app", "task": {"status": "running", "started_at": "2026-12-22T01:59:34.169531"}}
+{"key": "subfinder|*.epik.com", "task": {"status": "running", "started_at": "2026-12-22T01:59:34.292737"}}
+{"key": "subfinder|*.vercel.live", "task": {"status": "running", "started_at": "2026-12-22T01:59:34.338720"}}
+{"key": "subfinder|*.arc.io", "task": {"status": "running", "started_at": "2026-12-22T01:59:34.405807"}}
+{"key": "subfinder|*.vercel.app", "task": {"status": "running", "started_at": "2026-12-22T01:59:34.507519"}}
+{"key": "amass_passive|*.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T01:59:34.600558"}}
+{"key": "subfinder|*.at.two.one.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T01:59:34.688077"}}
+{"key": "amass_passive|*.onlineaccount.net", "task": {"status": "running", "started_at": "2026-12-22T01:59:34.832189"}}
+{"key": "subfinder|*.vercel.com", "task": {"status": "running", "started_at": "2026-12-22T01:59:34.971630"}}
+{"key": "crtsh|*.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T01:59:35.084516"}}
+{"key": "subfinder|*.wolt.com", "task": {"status": "running", "started_at": "2026-12-22T01:59:35.193641"}}
+{"key": "certspotter|*.at.two.one.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T01:59:35.395590"}}
+{"key": "certspotter|*.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T01:59:35.500167"}}
+{"key": "certspotter|*.vercel.com", "task": {"status": "running", "started_at": "2026-12-22T01:59:35.568060"}}
+{"key": "certspotter|*.arc.io", "task": {"status": "running", "started_at": "2026-12-22T01:59:35.687826"}}
+{"key": "certspotter|*.vercel.live", "task": {"status": "running", "started_at": "2026-12-22T01:59:35.759938"}}
+{"key": "certspotter|*.at.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T01:59:35.891242"}}
+{"key": "certspotter|*.vercel.app", "task": {"status": "running", "started_at": "2026-12-22T01:59:35.990406"}}
+{"key": "certspotter|*.epik.com", "task": {"status": "running", "started_at": "2026-12-22T01:59:36.088601"}}
+{"key": "crtsh|*.vercel.com", "task": {"status": "running", "started_at": "2026-12-22T01:59:36.157396"}}
+{"key": "urlscan|m1.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T01:59:36.223599"}}
+{"key": "urlscan|https://www.northwestregisteredagent.com/get-a-free-account", "task": {"status": "running", "started_at": "2026-12-22T01:59:36.289027"}}
+{"key": "urlscan|api.agentprocessing.com", "task": {"status": "running", "started_at": "2026-12-22T01:59:36.340412"}}
+{"key": "urlscan|northwestregisteredagent.com", "task": {"status": "running", "started_at": "2026-12-22T01:59:36.401849"}}
+{"key": "urlscan|registeredagentsinc.com", "task": {"status": "running", "started_at": "2026-12-22T01:59:36.463109"}}
+{"key": "certspotter|*.wolt.com", "task": {"status": "running", "started_at": "2026-12-22T01:59:36.524364"}}
+{"key": "urlscan|bitmitigate.epik.com", "task": {"status": "running", "started_at": "2026-12-22T01:59:36.591406"}}
+{"key": "crtsh|*.vercel.app", "task": {"status": "running", "started_at": "2026-12-22T01:59:36.639003"}}
+{"key": "crtsh|*.epik.com", "task": {"status": "running", "started_at": "2026-12-22T01:59:36.720459"}}
+{"key": "crtsh|*.onlineaccount.net", "task": {"status": "running", "started_at": "2026-12-22T01:59:36.770663"}}
+{"key": "urlscan|www.onlineaccount.net", "task": {"status": "running", "started_at": "2026-12-22T01:59:36.817355"}}
+{"key": "crtsh|*.vercel.live", "task": {"status": "running", "started_at": "2026-12-22T01:59:36.861248"}}
+{"key": "crtsh|*.wolt.com", "task": {"status": "running", "started_at": "2026-12-22T01:59:36.903730"}}
+{"key": "certspotter|*.onlineaccount.net", "task": {"status": "running", "started_at": "2026-12-22T01:59:36.970521"}}
+{"key": "urlscan|api.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T01:59:37.010342"}}
+{"key": "crtsh|*.arc.io", "task": {"status": "running", "started_at": "2026-12-22T01:59:37.057139"}}
+{"key": "urlscan|www.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T01:59:37.099695"}}
+{"key": "crtsh|*.at.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T01:59:37.167856"}}
+{"key": "crtsh|*.at.two.one.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T01:59:37.223868"}}
+{"key": "urlscan|tp-nl.epik.com", "task": {"status": "running", "started_at": "2026-12-22T01:59:37.276067"}}
+{"key": "certspotter|*.vercel.live", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.vercel.live.txt", "duration_seconds": 2.423, "finished_at": "2026-12-22T01:59:42.955051"}}
+{"key": "certspotter|*.at.two.one.corporatetools.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.at.two.one.corporatetools.com.txt", "duration_seconds": 3.157, "finished_at": "2026-12-22T01:59:43.434993"}}
+{"key": "certspotter|*.at.corporatetools.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.at.corporatetools.com.txt", "duration_seconds": 3.16, "finished_at": "2026-12-22T01:59:43.800978"}}
+{"key": "certspotter|*.epik.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.epik.com.txt", "duration_seconds": 3.327, "finished_at": "2026-12-22T01:59:44.059716"}}
+{"key": "certspotter|*.vercel.app", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.vercel.app.txt", "duration_seconds": 3.961, "finished_at": "2026-12-22T01:59:44.653680"}}
+{"key": "certspotter|*.vercel.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.vercel.com.txt", "duration_seconds": 4.594, "finished_at": "2026-12-22T01:59:44.950014"}}
+{"key": "urlscan|m1.corporatetools.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/urlscan/m1.corporatetools.com.txt", "duration_seconds": 4.3, "finished_at": "2026-12-22T01:59:45.112847"}}
+{"key": "urlscan|api.agentprocessing.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/urlscan/api.agentprocessing.com.txt", "duration_seconds": 4.281, "finished_at": "2026-12-22T01:59:45.237062"}}
+{"key": "certspotter|*.pipedrive.com", "task": {"status": "running", "started_at": "2026-12-22T01:59:45.494809"}}
+{"key": "certspotter|*.whatnot.com", "task": {"status": "running", "started_at": "2026-12-22T01:59:45.687155"}}
+{"key": "certspotter|*.meeshogcp.in", "task": {"status": "running", "started_at": "2026-12-22T01:59:45.777727"}}
+{"key": "certspotter|*.meeshoaiservices.ai", "task": {"status": "running", "started_at": "2026-12-22T01:59:45.888087"}}
+{"key": "certspotter|*.meesho.com", "task": {"status": "running", "started_at": "2026-12-22T01:59:46.070109"}}
+{"key": "urlscan|https://www.northwestregisteredagent.com/get-a-free-account", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/urlscan/https___www.northwestregisteredagent.com_get-a-free-account.txt", "duration_seconds": 5.304, "finished_at": "2026-12-22T01:59:46.147882"}}
+{"key": "certspotter|*.meeshosupply.com", "task": {"status": "running", "started_at": "2026-12-22T01:59:46.323195"}}
+{"key": "urlscan|nameliquidate.com", "task": {"status": "running", "started_at": "2026-12-22T01:59:46.400128"}}
+{"key": "urlscan|registeredagentsinc.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/urlscan/registeredagentsinc.com.txt", "duration_seconds": 5.496, "finished_at": "2026-12-22T01:59:46.612589"}}
+{"key": "urlscan|tokenizer.onlineaccount.net", "task": {"status": "running", "started_at": "2026-12-22T01:59:46.863714"}}
+{"key": "certspotter|*.arc.io", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.arc.io.txt", "duration_seconds": 6.533, "finished_at": "2026-12-22T01:59:46.938590"}}
+{"key": "certspotter|*.wolt.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.wolt.com.txt", "duration_seconds": 6.055, "finished_at": "2026-12-22T01:59:47.231664"}}
+{"key": "urlscan|bitmitigate.epik.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/urlscan/bitmitigate.epik.com.txt", "duration_seconds": 6.355, "finished_at": "2026-12-22T01:59:47.572810"}}
+{"key": "urlscan|northwestregisteredagent.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/urlscan/northwestregisteredagent.com.txt", "duration_seconds": 6.909, "finished_at": "2026-12-22T01:59:47.935706"}}
+{"key": "urlscan|tokenizertest.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T01:59:48.174813"}}
+{"key": "urlscan|2fa-enroll.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T01:59:48.313662"}}
+{"key": "certspotter|*.valmo.in", "task": {"status": "running", "started_at": "2026-12-22T01:59:48.460221"}}
+{"key": "certspotter|*.corporatetools.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.corporatetools.com.txt", "duration_seconds": 8.33, "finished_at": "2026-12-22T01:59:48.635883"}}
+{"key": "certspotter|*.meeshoapi.com", "task": {"status": "running", "started_at": "2026-12-22T01:59:48.914120"}}
+{"key": "certspotter|*.onlineaccount.net", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.onlineaccount.net.txt", "duration_seconds": 7.334, "finished_at": "2026-12-22T01:59:49.094051"}}
+{"key": "urlscan|www.onlineaccount.net", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/urlscan/www.onlineaccount.net.txt", "duration_seconds": 7.815, "finished_at": "2026-12-22T01:59:49.351666"}}
+{"key": "urlscan|api.corporatetools.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/urlscan/api.corporatetools.com.txt", "duration_seconds": 7.692, "finished_at": "2026-12-22T01:59:49.544802"}}
+{"key": "urlscan|builder-api.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T01:59:49.764195"}}
+{"key": "urlscan|www.corporatetools.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/urlscan/www.corporatetools.com.txt", "duration_seconds": 7.937, "finished_at": "2026-12-22T01:59:49.941567"}}
+{"key": "crtsh|*.onlineaccount.net", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/crtsh/_.onlineaccount.net.txt", "duration_seconds": 8.708, "finished_at": "2026-12-22T01:59:50.162147"}}
+{"key": "urlscan|builder.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T01:59:50.524182"}}
+{"key": "urlscan|tp-nl.epik.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/urlscan/tp-nl.epik.com.txt", "duration_seconds": 8.353, "finished_at": "2026-12-22T01:59:50.656198"}}
+{"key": "crtsh|*.vercel.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/crtsh/_.vercel.com.txt", "duration_seconds": 10.265, "finished_at": "2026-12-22T01:59:51.037331"}}
+{"key": "crtsh|*.vercel.live", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/crtsh/_.vercel.live.txt", "duration_seconds": 9.791, "finished_at": "2026-12-22T01:59:51.358543"}}
+{"key": "certspotter|*.ramp.twilio.com", "task": {"status": "running", "started_at": "2026-12-22T01:59:51.567574"}}
+{"key": "certspotter|*.andurildev.com", "task": {"status": "running", "started_at": "2026-12-22T01:59:51.786991"}}
+{"key": "urlscan|comms-livechat.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T01:59:51.902948"}}
+{"key": "urlscan|ct-frontend.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T01:59:52.023800"}}
+{"key": "urlscan|digitalwallets.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T01:59:52.205334"}}
+{"key": "crtsh|*.pipedrive.com", "task": {"status": "running", "started_at": "2026-12-22T01:59:52.278721"}}
+{"key": "crtsh|*.corporatetools.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/crtsh/_.corporatetools.com.txt", "duration_seconds": 12.173, "finished_at": "2026-12-22T01:59:52.372398"}}
+{"key": "urlscan|esign.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T01:59:52.593917"}}
+{"key": "crtsh|*.epik.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/crtsh/_.epik.com.txt", "duration_seconds": 11.465, "finished_at": "2026-12-22T01:59:52.869203"}}
+{"key": "crtsh|*.whatnot.com", "task": {"status": "running", "started_at": "2026-12-22T01:59:53.045836"}}
+{"key": "crtsh|*.meeshogcp.in", "task": {"status": "running", "started_at": "2026-12-22T01:59:53.135609"}}
+{"key": "crtsh|*.vercel.app", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/crtsh/_.vercel.app.txt", "duration_seconds": 12.417, "finished_at": "2026-12-22T01:59:53.727941"}}
+{"key": "crtsh|*.meeshoaiservices.ai", "task": {"status": "running", "started_at": "2026-12-22T01:59:54.271564"}}
+{"key": "crtsh|*.meesho.com", "task": {"status": "running", "started_at": "2026-12-22T01:59:54.475417"}}
+{"key": "certspotter|*.pipedrive.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.pipedrive.com.txt", "duration_seconds": 6.376, "finished_at": "2026-12-22T01:59:54.854588"}}
+{"key": "certspotter|*.whatnot.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.whatnot.com.txt", "duration_seconds": 6.441, "finished_at": "2026-12-22T01:59:55.195882"}}
+{"key": "certspotter|*.meeshogcp.in", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.meeshogcp.in.txt", "duration_seconds": 6.924, "finished_at": "2026-12-22T01:59:55.871742"}}
+{"key": "crtsh|*.meeshosupply.com", "task": {"status": "running", "started_at": "2026-12-22T01:59:56.033646"}}
+{"key": "certspotter|*.meeshoaiservices.ai", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.meeshoaiservices.ai.txt", "duration_seconds": 6.366, "finished_at": "2026-12-22T01:59:56.202095"}}
+{"key": "certspotter|*.meesho.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.meesho.com.txt", "duration_seconds": 6.111, "finished_at": "2026-12-22T01:59:56.670833"}}
+{"key": "crtsh|*.wolt.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/crtsh/_.wolt.com.txt", "duration_seconds": 15.421, "finished_at": "2026-12-22T01:59:57.110878"}}
+{"key": "certspotter|*.meeshosupply.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.meeshosupply.com.txt", "duration_seconds": 6.902, "finished_at": "2026-12-22T01:59:57.670049"}}
+{"key": "urlscan|nameliquidate.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/urlscan/nameliquidate.com.txt", "duration_seconds": 7.173, "finished_at": "2026-12-22T01:59:57.965928"}}
+{"key": "certspotter|*.anduril.dev", "task": {"status": "running", "started_at": "2026-12-22T01:59:58.088721"}}
+{"key": "certspotter|*.andurildev.au", "task": {"status": "running", "started_at": "2026-12-22T01:59:58.172290"}}
+{"key": "urlscan|tokenizer.onlineaccount.net", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/urlscan/tokenizer.onlineaccount.net.txt", "duration_seconds": 7.34, "finished_at": "2026-12-22T01:59:58.263606"}}
+{"key": "certspotter|*.platacard.mx", "task": {"status": "running", "started_at": "2026-12-22T01:59:58.535717"}}
+{"key": "certspotter|*.bancoplata.mx", "task": {"status": "running", "started_at": "2026-12-22T01:59:58.782929"}}
+{"key": "amass_passive|*.vercel.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/amass_passive/_.vercel.com.txt", "duration_seconds": 19.328, "finished_at": "2026-12-22T01:59:58.988674"}}
+{"key": "amass_passive|*.at.corporatetools.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/amass_passive/_.at.corporatetools.com.txt", "duration_seconds": 19.391, "finished_at": "2026-12-22T01:59:59.114975"}}
+{"key": "amass_passive|*.vercel.live", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/amass_passive/_.vercel.live.txt", "duration_seconds": 19.574, "finished_at": "2026-12-22T01:59:59.203928"}}
+{"key": "amass_passive|*.onlineaccount.net", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/amass_passive/_.onlineaccount.net.txt", "duration_seconds": 19.303, "finished_at": "2026-12-22T01:59:59.395075"}}
+{"key": "certspotter|*.stripchat.com", "task": {"status": "running", "started_at": "2026-12-22T01:59:59.654271"}}
+{"key": "crtsh|*.valmo.in", "task": {"status": "running", "started_at": "2026-12-22T01:59:59.789644"}}
+{"key": "certspotter|*.dashapi.com", "task": {"status": "running", "started_at": "2026-12-22T01:59:59.925200"}}
+{"key": "urlscan|iam.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T01:59:59.986398"}}
+{"key": "urlscan|tokenizertest.corporatetools.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/urlscan/tokenizertest.corporatetools.com.txt", "duration_seconds": 7.858, "finished_at": "2026-12-22T02:00:00.550966"}}
+{"key": "certspotter|*.valmo.in", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.valmo.in.txt", "duration_seconds": 8.234, "finished_at": "2026-12-22T02:00:01.304712"}}
+{"key": "urlscan|icarus-callbacks.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T02:00:01.643217"}}
+{"key": "urlscan|2fa-enroll.corporatetools.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/urlscan/2fa-enroll.corporatetools.com.txt", "duration_seconds": 8.811, "finished_at": "2026-12-22T02:00:01.780821"}}
+{"key": "certspotter|*.meeshoapi.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.meeshoapi.com.txt", "duration_seconds": 8.862, "finished_at": "2026-12-22T02:00:02.094455"}}
+{"key": "amass_passive|*.pipedrive.com", "task": {"status": "running", "started_at": "2026-12-22T02:00:02.577243"}}
+{"key": "amass_passive|*.whatnot.com", "task": {"status": "running", "started_at": "2026-12-22T02:00:02.895921"}}
+{"key": "amass_passive|*.meeshogcp.in", "task": {"status": "running", "started_at": "2026-12-22T02:00:03.050968"}}
+{"key": "amass_passive|*.meeshoaiservices.ai", "task": {"status": "running", "started_at": "2026-12-22T02:00:03.241971"}}
+{"key": "urlscan|builder-api.corporatetools.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/urlscan/builder-api.corporatetools.com.txt", "duration_seconds": 10.112, "finished_at": "2026-12-22T02:00:03.620482"}}
+{"key": "amass_passive|*.at.two.one.corporatetools.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/amass_passive/_.at.two.one.corporatetools.com.txt", "duration_seconds": 24.658, "finished_at": "2026-12-22T02:00:04.163083"}}
+{"key": "urlscan|builder.corporatetools.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/urlscan/builder.corporatetools.com.txt", "duration_seconds": 10.664, "finished_at": "2026-12-22T02:00:04.779606"}}
+{"key": "certspotter|*.ramp.twilio.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.ramp.twilio.com.txt", "duration_seconds": 10.443, "finished_at": "2026-12-22T02:00:05.109064"}}
+{"key": "certspotter|*.andurildev.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.andurildev.com.txt", "duration_seconds": 10.492, "finished_at": "2026-12-22T02:00:05.502657"}}
+{"key": "urlscan|icarus-public.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T02:00:05.981680"}}
+{"key": "certspotter|*.doorcrawl.com", "task": {"status": "running", "started_at": "2026-12-22T02:00:06.428667"}}
+{"key": "urlscan|id.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T02:00:06.996644"}}
+{"key": "certspotter|*.order.online", "task": {"status": "running", "started_at": "2026-12-22T02:00:07.283301"}}
+{"key": "urlscan|comms-livechat.corporatetools.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/urlscan/comms-livechat.corporatetools.com.txt", "duration_seconds": 13.77, "finished_at": "2026-12-22T02:00:09.470529"}}
+{"key": "urlscan|ct-frontend.corporatetools.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/urlscan/ct-frontend.corporatetools.com.txt", "duration_seconds": 14.009, "finished_at": "2026-12-22T02:00:09.961966"}}
+{"key": "urlscan|digitalwallets.corporatetools.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/urlscan/digitalwallets.corporatetools.com.txt", "duration_seconds": 14.34, "finished_at": "2026-12-22T02:00:10.401606"}}
+{"key": "urlscan|esign.corporatetools.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/urlscan/esign.corporatetools.com.txt", "duration_seconds": 14.675, "finished_at": "2026-12-22T02:00:10.974762"}}
+{"key": "urlscan|legal-api.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T02:00:11.668797"}}
+{"key": "crtsh|*.whatnot.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/crtsh/_.whatnot.com.txt", "duration_seconds": 15.967, "finished_at": "2026-12-22T02:00:12.537174"}}
+{"key": "amass_passive|*.meesho.com", "task": {"status": "running", "started_at": "2026-12-22T02:00:13.371067"}}
+{"key": "urlscan|legal-portal.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T02:00:13.826675"}}
+{"key": "certspotter|*.rhinternal.net", "task": {"status": "running", "started_at": "2026-12-22T02:00:14.344942"}}
+{"key": "certspotter|*.robinhood.com", "task": {"status": "running", "started_at": "2026-12-22T02:00:14.721294"}}
+{"key": "crtsh|*.at.corporatetools.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/crtsh/_.at.corporatetools.com.txt", "duration_seconds": 35.015, "finished_at": "2026-12-22T02:00:17.122803"}}
+{"key": "crtsh|*.meeshogcp.in", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/crtsh/_.meeshogcp.in.txt", "duration_seconds": 20.138, "finished_at": "2026-12-22T02:00:17.927958"}}
+{"key": "urlscan|mobile-messaging-api.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T02:00:19.463934"}}
+{"key": "urlscan|quickpay.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T02:00:20.575991"}}
+{"key": "urlscan|stageline-api.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T02:00:21.078284"}}
+{"key": "crtsh|*.meeshoaiservices.ai", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/crtsh/_.meeshoaiservices.ai.txt", "duration_seconds": 22.889, "finished_at": "2026-12-22T02:00:21.736065"}}
+{"key": "urlscan|stageline.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T02:00:22.857037"}}
+{"key": "crtsh|*.meeshoapi.com", "task": {"status": "running", "started_at": "2026-12-22T02:00:24.012358"}}
+{"key": "crtsh|*.meesho.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/crtsh/_.meesho.com.txt", "duration_seconds": 25.13, "finished_at": "2026-12-22T02:00:24.658897"}}
+{"key": "crtsh|*.ramp.twilio.com", "task": {"status": "running", "started_at": "2026-12-22T02:00:26.289330"}}
+{"key": "crtsh|*.andurildev.com", "task": {"status": "running", "started_at": "2026-12-22T02:00:27.449046"}}
+{"key": "crtsh|*.meeshosupply.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/crtsh/_.meeshosupply.com.txt", "duration_seconds": 26.291, "finished_at": "2026-12-22T02:00:28.606595"}}
+{"key": "crtsh|*.anduril.dev", "task": {"status": "running", "started_at": "2026-12-22T02:00:29.769297"}}
+{"key": "crtsh|*.arc.io", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/crtsh/_.arc.io.txt", "duration_seconds": 49.776, "finished_at": "2026-12-22T02:00:31.707871"}}
+{"key": "crtsh|*.andurildev.au", "task": {"status": "running", "started_at": "2026-12-22T02:00:32.742463"}}
+{"key": "certspotter|*.anduril.dev", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.anduril.dev.txt", "duration_seconds": 28.827, "finished_at": "2026-12-22T02:00:33.809561"}}
+{"key": "certspotter|*.andurildev.au", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.andurildev.au.txt", "duration_seconds": 29.536, "finished_at": "2026-12-22T02:00:34.832732"}}
+{"key": "certspotter|*.platacard.mx", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.platacard.mx.txt", "duration_seconds": 29.454, "finished_at": "2026-12-22T02:00:36.932423"}}
+{"key": "certspotter|*.bancoplata.mx", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.bancoplata.mx.txt", "duration_seconds": 31.029, "finished_at": "2026-12-22T02:00:38.781149"}}
+{"key": "crtsh|*.platacard.mx", "task": {"status": "running", "started_at": "2026-12-22T02:00:40.872082"}}
+{"key": "certspotter|*.stripchat.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.stripchat.com.txt", "duration_seconds": 31.068, "finished_at": "2026-12-22T02:00:41.827755"}}
+{"key": "subfinder|*.onlineaccount.net", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/subfinder/_.onlineaccount.net.txt", "duration_seconds": 63.295, "finished_at": "2026-12-22T02:00:42.719179"}}
+{"key": "subfinder|*.arc.io", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/subfinder/_.arc.io.txt", "duration_seconds": 64.695, "finished_at": "2026-12-22T02:00:44.648977"}}
+{"key": "crtsh|*.valmo.in", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/crtsh/_.valmo.in.txt", "duration_seconds": 35.384, "finished_at": "2026-12-22T02:00:47.275153"}}
+{"key": "crtsh|*.bancoplata.mx", "task": {"status": "running", "started_at": "2026-12-22T02:00:50.624765"}}
+{"key": "certspotter|*.dashapi.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.dashapi.com.txt", "duration_seconds": 38.909, "finished_at": "2026-12-22T02:00:52.436569"}}
+{"key": "subfinder|*.wolt.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/subfinder/_.wolt.com.txt", "duration_seconds": 73.529, "finished_at": "2026-12-22T02:00:53.756362"}}
+{"key": "certspotter|*.robinhood.net", "task": {"status": "running", "started_at": "2026-12-22T02:00:54.897219"}}
+{"key": "urlscan|iam.corporatetools.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/urlscan/iam.corporatetools.com.txt", "duration_seconds": 41.602, "finished_at": "2026-12-22T02:00:55.630566"}}
+{"key": "certspotter|*.say.rocks", "task": {"status": "running", "started_at": "2026-12-22T02:00:58.332529"}}
+{"key": "urlscan|icarus-callbacks.corporatetools.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/urlscan/icarus-callbacks.corporatetools.com.txt", "duration_seconds": 44.475, "finished_at": "2026-12-22T02:01:00.348497"}}
+{"key": "crtsh|*.at.two.one.corporatetools.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/crtsh/_.at.two.one.corporatetools.com.txt", "duration_seconds": 79.211, "finished_at": "2026-12-22T02:01:01.408639"}}
+{"key": "certspotter|*.saytechnologies.com", "task": {"status": "running", "started_at": "2026-12-22T02:01:04.545475"}}
+{"key": "certspotter|*.cp.dyson.com", "task": {"status": "running", "started_at": "2026-12-22T02:01:06.141997"}}
+{"key": "certspotter|*.dynsystem.kr", "task": {"status": "running", "started_at": "2026-12-22T02:01:06.408676"}}
+{"key": "subfinder|*.pipedrive.com", "task": {"status": "running", "started_at": "2026-12-22T02:01:07.549822"}}
+{"key": "subfinder|*.whatnot.com", "task": {"status": "running", "started_at": "2026-12-22T02:01:08.748194"}}
+{"key": "crtsh|*.stripchat.com", "task": {"status": "running", "started_at": "2026-12-22T02:01:10.291237"}}
+{"key": "certspotter|*.hubspotemail.net", "task": {"status": "running", "started_at": "2026-12-22T02:01:13.939154"}}
+{"key": "subfinder|*.meeshogcp.in", "task": {"status": "running", "started_at": "2026-12-22T02:01:14.700987"}}
+{"key": "urlscan|v2-chat.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T02:01:15.314944"}}
+{"key": "urlscan|id.corporatetools.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/urlscan/id.corporatetools.com.txt", "duration_seconds": 50.701, "finished_at": "2026-12-22T02:01:16.229142"}}
+{"key": "urlscan|v2-legal.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T02:01:18.262637"}}
+{"key": "crtsh|*.dashapi.com", "task": {"status": "running", "started_at": "2026-12-22T02:01:18.896953"}}
+{"key": "urlscan|icarus-public.corporatetools.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/urlscan/icarus-public.corporatetools.com.txt", "duration_seconds": 54.618, "finished_at": "2026-12-22T02:01:19.763734"}}
+{"key": "certspotter|*.order.online", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.order.online.txt", "duration_seconds": 55.092, "finished_at": "2026-12-22T02:01:20.886390"}}
+{"key": "subfinder|*.at.corporatetools.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/subfinder/_.at.corporatetools.com.txt", "duration_seconds": 101.773, "finished_at": "2026-12-22T02:01:21.154058"}}
+{"key": "certspotter|*.doorcrawl.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.doorcrawl.com.txt", "duration_seconds": 57.103, "finished_at": "2026-12-22T02:01:22.502726"}}
+{"key": "subfinder|*.at.two.one.corporatetools.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/subfinder/_.at.two.one.corporatetools.com.txt", "duration_seconds": 105.362, "finished_at": "2026-12-22T02:01:25.425422"}}
+{"key": "subfinder|*.epik.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/subfinder/_.epik.com.txt", "duration_seconds": 107.506, "finished_at": "2026-12-22T02:01:27.379861"}}
+{"key": "subfinder|*.vercel.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/subfinder/_.vercel.com.txt", "duration_seconds": 109.867, "finished_at": "2026-12-22T02:01:30.021893"}}
+{"key": "subfinder|*.vercel.live", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/subfinder/_.vercel.live.txt", "duration_seconds": 117.118, "finished_at": "2026-12-22T02:01:37.039270"}}
+{"key": "certspotter|*.rhinternal.net", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.rhinternal.net.txt", "duration_seconds": 66.94, "finished_at": "2026-12-22T02:01:37.842779"}}
+{"key": "urlscan|legal-api.corporatetools.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/urlscan/legal-api.corporatetools.com.txt", "duration_seconds": 69.706, "finished_at": "2026-12-22T02:01:39.587831"}}
+{"key": "certspotter|*.robinhood.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.robinhood.com.txt", "duration_seconds": 69.512, "finished_at": "2026-12-22T02:01:41.533941"}}
+{"key": "urlscan|legal-portal.corporatetools.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/urlscan/legal-portal.corporatetools.com.txt", "duration_seconds": 74.603, "finished_at": "2026-12-22T02:01:45.431350"}}
+{"key": "urlscan|v2-workflows-public.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T02:01:48.562069"}}
+{"key": "urlscan|v2.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T02:01:49.312520"}}
+{"key": "certspotter|*.hubspotpagebuilder.com", "task": {"status": "running", "started_at": "2026-12-22T02:01:49.983975"}}
+{"key": "subfinder|*.meeshoaiservices.ai", "task": {"status": "running", "started_at": "2026-12-22T02:01:50.547279"}}
+{"key": "certspotter|*.hubspotpagebuilder.eu", "task": {"status": "running", "started_at": "2026-12-22T02:01:51.522893"}}
+{"key": "subfinder|*.meesho.com", "task": {"status": "running", "started_at": "2026-12-22T02:01:52.360716"}}
+{"key": "subfinder|*.meeshosupply.com", "task": {"status": "running", "started_at": "2026-12-22T02:01:53.534740"}}
+{"key": "subfinder|*.valmo.in", "task": {"status": "running", "started_at": "2026-12-22T02:01:54.938076"}}
+{"key": "amass_passive|*.meesho.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/amass_passive/_.meesho.com.txt", "duration_seconds": 87.558, "finished_at": "2026-12-22T02:01:58.247837"}}
+{"key": "urlscan|quickpay.corporatetools.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/urlscan/quickpay.corporatetools.com.txt", "duration_seconds": 78.144, "finished_at": "2026-12-22T02:01:59.089793"}}
+{"key": "urlscan|stageline-api.corporatetools.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/urlscan/stageline-api.corporatetools.com.txt", "duration_seconds": 80.042, "finished_at": "2026-12-22T02:02:01.040708"}}
+{"key": "urlscan|mobile-messaging-api.corporatetools.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/urlscan/mobile-messaging-api.corporatetools.com.txt", "duration_seconds": 82.672, "finished_at": "2026-12-22T02:02:01.836084"}}
+{"key": "urlscan|stageline.corporatetools.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/urlscan/stageline.corporatetools.com.txt", "duration_seconds": 81.814, "finished_at": "2026-12-22T02:02:03.192411"}}
+{"key": "subfinder|*.meeshoapi.com", "task": {"status": "running", "started_at": "2026-12-22T02:02:03.992645"}}
+{"key": "subfinder|*.vercel.app", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/subfinder/_.vercel.app.txt", "duration_seconds": 144.305, "finished_at": "2026-12-22T02:02:04.295738"}}
+{"key": "certspotter|*.acx.com", "task": {"status": "running", "started_at": "2026-12-22T02:02:04.665372"}}
+{"key": "urlscan|workflows-frontend-livechat.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T02:02:04.722063"}}
+{"key": "certspotter|*.flipkart.net", "task": {"status": "running", "started_at": "2026-12-22T02:02:05.257689"}}
+{"key": "crtsh|*.pipedrive.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/crtsh/_.pipedrive.com.txt", "duration_seconds": 131.456, "finished_at": "2026-12-22T02:02:07.564316"}}
+{"key": "subfinder|*.corporatetools.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/subfinder/_.corporatetools.com.txt", "duration_seconds": 150.686, "finished_at": "2026-12-22T02:02:10.039790"}}
+{"key": "urlscan|workflows-livechat.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T02:02:11.057079"}}
+{"key": "amass_passive|*.meeshosupply.com", "task": {"status": "running", "started_at": "2026-12-22T02:02:18.047158"}}
+{"key": "urlscan|workflows.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T02:02:19.092583"}}
+{"key": "urlscan|ats.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T02:02:21.963582"}}
+{"key": "urlscan|cartographer.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T02:02:25.184099"}}
+{"key": "urlscan|chat-agent.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T02:02:27.666729"}}
+{"key": "subfinder|*.ramp.twilio.com", "task": {"status": "running", "started_at": "2026-12-22T02:02:30.376159"}}
+{"key": "crtsh|*.doorcrawl.com", "task": {"status": "running", "started_at": "2026-12-22T02:02:41.497645"}}
+{"key": "crtsh|*.andurildev.au", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/crtsh/_.andurildev.au.txt", "duration_seconds": 99.309, "finished_at": "2026-12-22T02:02:51.443079"}}
+{"key": "subfinder|*.andurildev.com", "task": {"status": "running", "started_at": "2026-12-22T02:02:54.786597"}}
+{"key": "crtsh|*.ramp.twilio.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/crtsh/_.ramp.twilio.com.txt", "duration_seconds": 594.425, "finished_at": "2026-12-22T02:10:53.310389"}}
+{"key": "subfinder|*.onlineaccount.net", "task": {"status": "running", "started_at": "2026-12-22T02:12:49.553867"}}
+{"key": "subfinder|*.onlineaccount.net", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/subfinder/_.onlineaccount.net.txt", "duration_seconds": 38.606, "finished_at": "2026-12-22T02:13:28.252537"}}
+{"key": "subfinder|*.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T02:13:28.415237"}}
+{"key": "subfinder|*.corporatetools.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/subfinder/_.corporatetools.com.txt", "duration_seconds": 31.216, "finished_at": "2026-12-22T02:13:59.672882"}}
+{"key": "subfinder|*.epik.com", "task": {"status": "running", "started_at": "2026-12-22T02:14:00.231214"}}
+{"key": "subfinder|*.epik.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/subfinder/_.epik.com.txt", "duration_seconds": 41.354, "finished_at": "2026-12-22T02:14:41.683950"}}
+{"key": "subfinder|*.at.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T02:14:41.757354"}}
+{"key": "subfinder|*.at.corporatetools.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/subfinder/_.at.corporatetools.com.txt", "duration_seconds": 45.489, "finished_at": "2026-12-22T02:15:27.278236"}}
+{"key": "subfinder|*.at.two.one.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T02:15:27.528792"}}
+{"key": "subfinder|*.at.two.one.corporatetools.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/subfinder/_.at.two.one.corporatetools.com.txt", "duration_seconds": 53.831, "finished_at": "2026-12-22T02:16:21.443651"}}
+{"key": "subfinder|*.vercel.live", "task": {"status": "running", "started_at": "2026-12-22T02:16:21.896389"}}
+{"key": "subfinder|*.vercel.live", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/subfinder/_.vercel.live.txt", "duration_seconds": 42.091, "finished_at": "2026-12-22T02:17:04.091710"}}
+{"key": "subfinder|*.vercel.com", "task": {"status": "running", "started_at": "2026-12-22T02:17:04.356774"}}
+{"key": "subfinder|*.vercel.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/subfinder/_.vercel.com.txt", "duration_seconds": 43.193, "finished_at": "2026-12-22T02:17:47.591870"}}
+{"key": "subfinder|*.vercel.app", "task": {"status": "running", "started_at": "2026-12-22T02:17:47.863998"}}
+{"key": "subfinder|*.vercel.app", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/subfinder/_.vercel.app.txt", "duration_seconds": 70.689, "finished_at": "2026-12-22T02:18:58.639016"}}
+{"key": "subfinder|*.arc.io", "task": {"status": "running", "started_at": "2026-12-22T02:18:58.825276"}}
+{"key": "subfinder|*.arc.io", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/subfinder/_.arc.io.txt", "duration_seconds": 38.804, "finished_at": "2026-12-22T02:19:37.699048"}}
+{"key": "subfinder|*.wolt.com", "task": {"status": "running", "started_at": "2026-12-22T02:19:38.217304"}}
+{"key": "subfinder|*.wolt.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/subfinder/_.wolt.com.txt", "duration_seconds": 32.543, "finished_at": "2026-12-22T02:20:10.891079"}}
+{"key": "subfinder|*.pipedrive.com", "task": {"status": "running", "started_at": "2026-12-22T02:20:11.141080"}}
+{"key": "subfinder|*.pipedrive.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/subfinder/_.pipedrive.com.txt", "duration_seconds": 31.254, "finished_at": "2026-12-22T02:20:42.455253"}}
+{"key": "subfinder|*.whatnot.com", "task": {"status": "running", "started_at": "2026-12-22T02:20:43.088466"}}
+{"key": "subfinder|*.whatnot.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/subfinder/_.whatnot.com.txt", "duration_seconds": 46.434, "finished_at": "2026-12-22T02:21:29.593294"}}
+{"key": "subfinder|*.meeshogcp.in", "task": {"status": "running", "started_at": "2026-12-22T02:21:29.850636"}}
+{"key": "subfinder|*.meeshogcp.in", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/subfinder/_.meeshogcp.in.txt", "duration_seconds": 32.807, "finished_at": "2026-12-22T02:22:02.715575"}}
+{"key": "subfinder|*.meeshoaiservices.ai", "task": {"status": "running", "started_at": "2026-12-22T02:22:03.537904"}}
+{"key": "subfinder|*.meeshoaiservices.ai", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/subfinder/_.meeshoaiservices.ai.txt", "duration_seconds": 43.259, "finished_at": "2026-12-22T02:22:46.972561"}}
+{"key": "subfinder|*.meesho.com", "task": {"status": "running", "started_at": "2026-12-22T02:22:47.646918"}}
+{"key": "subfinder|*.meesho.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/subfinder/_.meesho.com.txt", "duration_seconds": 55.5, "finished_at": "2026-12-22T02:23:43.961627"}}
+{"key": "subfinder|*.meeshosupply.com", "task": {"status": "running", "started_at": "2026-12-22T02:23:44.048226"}}
+{"key": "subfinder|*.meeshosupply.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/subfinder/_.meeshosupply.com.txt", "duration_seconds": 30.832, "finished_at": "2026-12-22T02:24:14.914012"}}
+{"key": "subfinder|*.valmo.in", "task": {"status": "running", "started_at": "2026-12-22T02:24:14.999371"}}
+{"key": "subfinder|*.valmo.in", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/subfinder/_.valmo.in.txt", "duration_seconds": 30.884, "finished_at": "2026-12-22T02:24:45.919795"}}
+{"key": "subfinder|*.meeshoapi.com", "task": {"status": "running", "started_at": "2026-12-22T02:24:46.042133"}}
+{"key": "subfinder|*.meeshoapi.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/subfinder/_.meeshoapi.com.txt", "duration_seconds": 31.391, "finished_at": "2026-12-22T02:25:17.474729"}}
+{"key": "subfinder|*.ramp.twilio.com", "task": {"status": "running", "started_at": "2026-12-22T02:25:18.041741"}}
+{"key": "subfinder|*.ramp.twilio.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/subfinder/_.ramp.twilio.com.txt", "duration_seconds": 32.356, "finished_at": "2026-12-22T02:25:50.589194"}}
+{"key": "subfinder|*.andurildev.com", "task": {"status": "running", "started_at": "2026-12-22T02:25:50.695957"}}
+{"key": "subfinder|*.andurildev.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/subfinder/_.andurildev.com.txt", "duration_seconds": 36.606, "finished_at": "2026-12-22T02:26:27.345330"}}
+{"key": "subfinder|*.at.two.one.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T02:28:38.595073"}}
+{"key": "subfinder|*.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T02:28:38.705412"}}
+{"key": "subfinder|*.onlineaccount.net", "task": {"status": "running", "started_at": "2026-12-22T02:28:38.835938"}}
+{"key": "subfinder|*.at.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T02:28:38.951334"}}
+{"key": "subfinder|*.epik.com", "task": {"status": "running", "started_at": "2026-12-22T02:28:39.052699"}}
+{"key": "subfinder|*.arc.io", "task": {"status": "running", "started_at": "2026-12-22T02:28:39.113027"}}
+{"key": "subfinder|*.vercel.app", "task": {"status": "running", "started_at": "2026-12-22T02:28:39.188815"}}
+{"key": "subfinder|*.vercel.com", "task": {"status": "running", "started_at": "2026-12-22T02:28:39.243645"}}
+{"key": "subfinder|*.vercel.live", "task": {"status": "running", "started_at": "2026-12-22T02:28:39.300234"}}
+{"key": "subfinder|*.wolt.com", "task": {"status": "running", "started_at": "2026-12-22T02:28:39.357817"}}
+{"key": "subfinder|*.at.two.one.corporatetools.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/subfinder/_.at.two.one.corporatetools.com.txt", "duration_seconds": 31.75, "finished_at": "2026-12-22T02:29:11.681474"}}
+{"key": "crtsh|*.vercel.live", "task": {"status": "running", "started_at": "2026-12-22T02:29:11.835655"}}
+{"key": "subfinder|*.vercel.live", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/subfinder/_.vercel.live.txt", "duration_seconds": 33.419, "finished_at": "2026-12-22T02:29:13.849228"}}
+{"key": "certspotter|*.at.two.one.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T02:29:14.023240"}}
+{"key": "subfinder|*.onlineaccount.net", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/subfinder/_.onlineaccount.net.txt", "duration_seconds": 34.561, "finished_at": "2026-12-22T02:29:14.583943"}}
+{"key": "certspotter|*.epik.com", "task": {"status": "running", "started_at": "2026-12-22T02:29:14.913790"}}
+{"key": "subfinder|*.epik.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/subfinder/_.epik.com.txt", "duration_seconds": 35.174, "finished_at": "2026-12-22T02:29:15.249798"}}
+{"key": "subfinder|*.corporatetools.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/subfinder/_.corporatetools.com.txt", "duration_seconds": 35.488, "finished_at": "2026-12-22T02:29:15.454358"}}
+{"key": "subfinder|*.at.corporatetools.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/subfinder/_.at.corporatetools.com.txt", "duration_seconds": 35.508, "finished_at": "2026-12-22T02:29:15.566666"}}
+{"key": "certspotter|*.wolt.com", "task": {"status": "running", "started_at": "2026-12-22T02:29:15.707540"}}
+{"key": "subfinder|*.meesho.com", "task": {"status": "running", "started_at": "2026-12-22T02:29:15.762432"}}
+{"key": "crtsh|*.vercel.app", "task": {"status": "running", "started_at": "2026-12-22T02:29:15.829118"}}
+{"key": "certspotter|*.at.two.one.corporatetools.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.at.two.one.corporatetools.com.txt", "duration_seconds": 2.03, "finished_at": "2026-12-22T02:29:16.109420"}}
+{"key": "amass_passive|*.epik.com", "task": {"status": "running", "started_at": "2026-12-22T02:29:16.739094"}}
+{"key": "certspotter|*.epik.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.epik.com.txt", "duration_seconds": 1.329, "finished_at": "2026-12-22T02:29:17.185961"}}
+{"key": "certspotter|*.whatnot.com", "task": {"status": "running", "started_at": "2026-12-22T02:29:17.431568"}}
+{"key": "certspotter|*.wolt.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.wolt.com.txt", "duration_seconds": 1.806, "finished_at": "2026-12-22T02:29:18.369851"}}
+{"key": "certspotter|*.meeshogcp.in", "task": {"status": "running", "started_at": "2026-12-22T02:29:18.680460"}}
+{"key": "certspotter|*.whatnot.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.whatnot.com.txt", "duration_seconds": 1.352, "finished_at": "2026-12-22T02:29:18.896670"}}
+{"key": "certspotter|*.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T02:29:19.132405"}}
+{"key": "certspotter|*.meeshogcp.in", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.meeshogcp.in.txt", "duration_seconds": 0.99, "finished_at": "2026-12-22T02:29:19.981497"}}
+{"key": "certspotter|*.meesho.com", "task": {"status": "running", "started_at": "2026-12-22T02:29:20.255986"}}
+{"key": "certspotter|*.corporatetools.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.corporatetools.com.txt", "duration_seconds": 1.229, "finished_at": "2026-12-22T02:29:20.408536"}}
+{"key": "crtsh|*.arc.io", "task": {"status": "running", "started_at": "2026-12-22T02:29:20.800424"}}
+{"key": "crtsh|*.vercel.live", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/crtsh/_.vercel.live.txt", "duration_seconds": 9.313, "finished_at": "2026-12-22T02:29:21.186705"}}
+{"key": "amass_passive|*.at.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T02:29:21.397440"}}
+{"key": "certspotter|*.meesho.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.meesho.com.txt", "duration_seconds": 0.808, "finished_at": "2026-12-22T02:29:21.671036"}}
+{"key": "crtsh|*.vercel.com", "task": {"status": "running", "started_at": "2026-12-22T02:29:21.904929"}}
+{"key": "subfinder|*.wolt.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/subfinder/_.wolt.com.txt", "duration_seconds": 44.081, "finished_at": "2026-12-22T02:29:24.648239"}}
+{"key": "subfinder|*.pipedrive.com", "task": {"status": "running", "started_at": "2026-12-22T02:29:24.889629"}}
+{"key": "subfinder|*.vercel.app", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/subfinder/_.vercel.app.txt", "duration_seconds": 46.352, "finished_at": "2026-12-22T02:29:26.713740"}}
+{"key": "crtsh|*.at.two.one.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T02:29:26.894544"}}
+{"key": "amass_passive|*.at.corporatetools.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/amass_passive/_.at.corporatetools.com.txt", "duration_seconds": 10.922, "finished_at": "2026-12-22T02:29:32.430879"}}
+{"key": "urlscan|api.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T02:29:32.622365"}}
+{"key": "urlscan|api.corporatetools.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/urlscan/api.corporatetools.com.txt", "duration_seconds": 0.826, "finished_at": "2026-12-22T02:29:33.501822"}}
+{"key": "subfinder|*.meeshoapi.com", "task": {"status": "running", "started_at": "2026-12-22T02:29:33.671219"}}
+{"key": "crtsh|*.vercel.app", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/crtsh/_.vercel.app.txt", "duration_seconds": 26.637, "finished_at": "2026-12-22T02:29:43.400370"}}
+{"key": "crtsh|*.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T02:29:43.530906"}}
+{"key": "subfinder|*.arc.io", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/subfinder/_.arc.io.txt", "duration_seconds": 64.773, "finished_at": "2026-12-22T02:29:44.981752"}}
+{"key": "subfinder|*.ramp.twilio.com", "task": {"status": "running", "started_at": "2026-12-22T02:29:45.066958"}}
+{"key": "subfinder|*.vercel.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/subfinder/_.vercel.com.txt", "duration_seconds": 65.052, "finished_at": "2026-12-22T02:29:45.447050"}}
+{"key": "crtsh|*.arc.io", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/crtsh/_.arc.io.txt", "duration_seconds": 24.295, "finished_at": "2026-12-22T02:29:45.568734"}}
+{"key": "certspotter|*.meeshoaiservices.ai", "task": {"status": "running", "started_at": "2026-12-22T02:29:45.630605"}}
+{"key": "urlscan|registeredagentsinc.com", "task": {"status": "running", "started_at": "2026-12-22T02:29:45.662829"}}
+{"key": "certspotter|*.meeshoaiservices.ai", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.meeshoaiservices.ai.txt", "duration_seconds": 0.576, "finished_at": "2026-12-22T02:29:46.288264"}}
+{"key": "certspotter|*.meeshosupply.com", "task": {"status": "running", "started_at": "2026-12-22T02:29:46.424547"}}
+{"key": "urlscan|registeredagentsinc.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/urlscan/registeredagentsinc.com.txt", "duration_seconds": 1.245, "finished_at": "2026-12-22T02:29:46.972690"}}
+{"key": "certspotter|*.meeshosupply.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.meeshosupply.com.txt", "duration_seconds": 0.587, "finished_at": "2026-12-22T02:29:47.057018"}}
+{"key": "amass_passive|*.vercel.com", "task": {"status": "running", "started_at": "2026-12-22T02:29:47.120079"}}
+{"key": "certspotter|*.vercel.com", "task": {"status": "running", "started_at": "2026-12-22T02:29:47.170453"}}
+{"key": "certspotter|*.vercel.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.vercel.com.txt", "duration_seconds": 0.583, "finished_at": "2026-12-22T02:29:47.850460"}}
+{"key": "certspotter|*.andurildev.com", "task": {"status": "running", "started_at": "2026-12-22T02:29:47.983125"}}
+{"key": "certspotter|*.andurildev.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.andurildev.com.txt", "duration_seconds": 0.527, "finished_at": "2026-12-22T02:29:48.548048"}}
+{"key": "urlscan|tokenizer.onlineaccount.net", "task": {"status": "running", "started_at": "2026-12-22T02:29:48.637922"}}
+{"key": "urlscan|tokenizer.onlineaccount.net", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/urlscan/tokenizer.onlineaccount.net.txt", "duration_seconds": 0.907, "finished_at": "2026-12-22T02:29:49.576232"}}
+{"key": "crtsh|*.pipedrive.com", "task": {"status": "running", "started_at": "2026-12-22T02:29:49.749183"}}
+{"key": "amass_passive|*.vercel.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/amass_passive/_.vercel.com.txt", "duration_seconds": 12.694, "finished_at": "2026-12-22T02:29:59.929942"}}
+{"key": "amass_passive|*.whatnot.com", "task": {"status": "running", "started_at": "2026-12-22T02:30:00.336761"}}
+{"key": "subfinder|*.meesho.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/subfinder/_.meesho.com.txt", "duration_seconds": 45.933, "finished_at": "2026-12-22T02:30:02.548258"}}
+{"key": "crtsh|*.epik.com", "task": {"status": "running", "started_at": "2026-12-22T02:30:02.811596"}}
+{"key": "subfinder|*.pipedrive.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/subfinder/_.pipedrive.com.txt", "duration_seconds": 37.894, "finished_at": "2026-12-22T02:30:02.867038"}}
+{"key": "crtsh|*.whatnot.com", "task": {"status": "running", "started_at": "2026-12-22T02:30:03.069413"}}
+{"key": "subfinder|*.meeshoapi.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/subfinder/_.meeshoapi.com.txt", "duration_seconds": 35.976, "finished_at": "2026-12-22T02:30:09.705930"}}
+{"key": "urlscan|nameliquidate.com", "task": {"status": "running", "started_at": "2026-12-22T02:30:09.937295"}}
+{"key": "crtsh|*.at.two.one.corporatetools.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/crtsh/_.at.two.one.corporatetools.com.txt", "duration_seconds": 44.263, "finished_at": "2026-12-22T02:30:11.191313"}}
+{"key": "urlscan|bitmitigate.epik.com", "task": {"status": "running", "started_at": "2026-12-22T02:30:11.329905"}}
+{"key": "urlscan|nameliquidate.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/urlscan/nameliquidate.com.txt", "duration_seconds": 3.515, "finished_at": "2026-12-22T02:30:13.529690"}}
+{"key": "amass_passive|*.onlineaccount.net", "task": {"status": "running", "started_at": "2026-12-22T02:30:13.692914"}}
+{"key": "crtsh|*.vercel.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/crtsh/_.vercel.com.txt", "duration_seconds": 52.505, "finished_at": "2026-12-22T02:30:14.443393"}}
+{"key": "certspotter|*.meeshoapi.com", "task": {"status": "running", "started_at": "2026-12-22T02:30:14.594398"}}
+{"key": "certspotter|*.meeshoapi.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.meeshoapi.com.txt", "duration_seconds": 0.619, "finished_at": "2026-12-22T02:30:15.262183"}}
+{"key": "urlscan|bitmitigate.epik.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/urlscan/bitmitigate.epik.com.txt", "duration_seconds": 4.019, "finished_at": "2026-12-22T02:30:15.388915"}}
+{"key": "certspotter|*.anduril.dev", "task": {"status": "running", "started_at": "2026-12-22T02:30:15.449407"}}
+{"key": "subfinder|*.meeshogcp.in", "task": {"status": "running", "started_at": "2026-12-22T02:30:15.493678"}}
+{"key": "certspotter|*.anduril.dev", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.anduril.dev.txt", "duration_seconds": 0.493, "finished_at": "2026-12-22T02:30:16.038219"}}
+{"key": "subfinder|*.anduril.dev", "task": {"status": "running", "started_at": "2026-12-22T02:30:16.123416"}}
+{"key": "amass_passive|*.onlineaccount.net", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/amass_passive/_.onlineaccount.net.txt", "duration_seconds": 13.728, "finished_at": "2026-12-22T02:30:27.472617"}}
+{"key": "subfinder|*.andurildev.com", "task": {"status": "running", "started_at": "2026-12-22T02:30:28.446942"}}
+{"key": "crtsh|*.corporatetools.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/crtsh/_.corporatetools.com.txt", "duration_seconds": 45.362, "finished_at": "2026-12-22T02:30:28.936289"}}
+{"key": "urlscan|https://www.northwestregisteredagent.com/get-a-free-account", "task": {"status": "running", "started_at": "2026-12-22T02:30:30.335193"}}
+{"key": "urlscan|https://www.northwestregisteredagent.com/get-a-free-account", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/urlscan/https___www.northwestregisteredagent.com_get-a-free-account.txt", "duration_seconds": 4.773, "finished_at": "2026-12-22T02:30:35.700440"}}
+{"key": "urlscan|builder.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T02:30:36.202867"}}
+{"key": "crtsh|*.pipedrive.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/crtsh/_.pipedrive.com.txt", "duration_seconds": 48.006, "finished_at": "2026-12-22T02:30:37.785317"}}
+{"key": "urlscan|builder.corporatetools.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/urlscan/builder.corporatetools.com.txt", "duration_seconds": 1.989, "finished_at": "2026-12-22T02:30:38.299587"}}
+{"key": "crtsh|*.valmo.in", "task": {"status": "running", "started_at": "2026-12-22T02:30:38.625510"}}
+{"key": "subfinder|*.whatnot.com", "task": {"status": "running", "started_at": "2026-12-22T02:30:39.067568"}}
+{"key": "subfinder|*.ramp.twilio.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/subfinder/_.ramp.twilio.com.txt", "duration_seconds": 56.769, "finished_at": "2026-12-22T02:30:41.870404"}}
+{"key": "subfinder|*.bancoplata.mx", "task": {"status": "running", "started_at": "2026-12-22T02:30:42.211404"}}
+{"key": "subfinder|*.meeshogcp.in", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/subfinder/_.meeshogcp.in.txt", "duration_seconds": 32.155, "finished_at": "2026-12-22T02:30:47.710316"}}
+{"key": "subfinder|*.stripchat.com", "task": {"status": "running", "started_at": "2026-12-22T02:30:49.022427"}}
+{"key": "subfinder|*.anduril.dev", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/subfinder/_.anduril.dev.txt", "duration_seconds": 34.42, "finished_at": "2026-12-22T02:30:50.591954"}}
+{"key": "subfinder|*.valmo.in", "task": {"status": "running", "started_at": "2026-12-22T02:30:52.117466"}}
+{"key": "crtsh|*.epik.com", "task": {"status": "failed", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/crtsh/_.epik.com.txt", "duration_seconds": 60.892, "finished_at": "2026-12-22T02:31:03.868536"}}
+{"key": "crtsh|*.whatnot.com", "task": {"status": "failed", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/crtsh/_.whatnot.com.txt", "duration_seconds": 61.357, "finished_at": "2026-12-22T02:31:04.467600"}}
+{"key": "urlscan|comms-livechat.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T02:31:05.431167"}}
+{"key": "amass_passive|*.wolt.com", "task": {"status": "running", "started_at": "2026-12-22T02:31:05.882358"}}
+{"key": "subfinder|*.andurildev.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/subfinder/_.andurildev.com.txt", "duration_seconds": 36.794, "finished_at": "2026-12-22T02:31:06.457447"}}
+{"key": "urlscan|tokenizertest.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T02:31:07.201354"}}
+{"key": "urlscan|tokenizertest.corporatetools.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/urlscan/tokenizertest.corporatetools.com.txt", "duration_seconds": 4.718, "finished_at": "2026-12-22T02:31:12.348264"}}
+{"key": "urlscan|comms-livechat.corporatetools.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/urlscan/comms-livechat.corporatetools.com.txt", "duration_seconds": 6.674, "finished_at": "2026-12-22T02:31:12.920781"}}
+{"key": "certspotter|*.vercel.live", "task": {"status": "running", "started_at": "2026-12-22T02:31:13.432975"}}
+{"key": "amass_passive|*.vercel.live", "task": {"status": "running", "started_at": "2026-12-22T02:31:14.208252"}}
+{"key": "certspotter|*.vercel.live", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.vercel.live.txt", "duration_seconds": 1.443, "finished_at": "2026-12-22T02:31:16.053231"}}
+{"key": "certspotter|*.bancoplata.mx", "task": {"status": "running", "started_at": "2026-12-22T02:31:16.678452"}}
+{"key": "certspotter|*.bancoplata.mx", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.bancoplata.mx.txt", "duration_seconds": 3.616, "finished_at": "2026-12-22T02:31:21.146628"}}
+{"key": "certspotter|*.stripchat.com", "task": {"status": "running", "started_at": "2026-12-22T02:31:22.213222"}}
+{"key": "subfinder|*.whatnot.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/subfinder/_.whatnot.com.txt", "duration_seconds": 43.214, "finished_at": "2026-12-22T02:31:22.776585"}}
+{"key": "subfinder|*.order.online", "task": {"status": "running", "started_at": "2026-12-22T02:31:23.842554"}}
+{"key": "crtsh|*.valmo.in", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/crtsh/_.valmo.in.txt", "duration_seconds": 44.755, "finished_at": "2026-12-22T02:31:24.285908"}}
+{"key": "certspotter|*.vercel.app", "task": {"status": "running", "started_at": "2026-12-22T02:31:24.760574"}}
+{"key": "certspotter|*.stripchat.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.stripchat.com.txt", "duration_seconds": 1.941, "finished_at": "2026-12-22T02:31:25.898691"}}
+{"key": "certspotter|*.vercel.app", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.vercel.app.txt", "duration_seconds": 1.756, "finished_at": "2026-12-22T02:31:26.631616"}}
+{"key": "certspotter|*.dashapi.com", "task": {"status": "running", "started_at": "2026-12-22T02:31:26.942519"}}
+{"key": "urlscan|northwestregisteredagent.com", "task": {"status": "running", "started_at": "2026-12-22T02:31:27.269415"}}
+{"key": "certspotter|*.dashapi.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.dashapi.com.txt", "duration_seconds": 1.993, "finished_at": "2026-12-22T02:31:29.629782"}}
+{"key": "urlscan|northwestregisteredagent.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/urlscan/northwestregisteredagent.com.txt", "duration_seconds": 3.288, "finished_at": "2026-12-22T02:31:31.024790"}}
+{"key": "certspotter|*.pipedrive.com", "task": {"status": "running", "started_at": "2026-12-22T02:31:32.505554"}}
+{"key": "certspotter|*.ramp.twilio.com", "task": {"status": "running", "started_at": "2026-12-22T02:31:33.954635"}}
+{"key": "subfinder|*.bancoplata.mx", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/subfinder/_.bancoplata.mx.txt", "duration_seconds": 52.449, "finished_at": "2026-12-22T02:31:34.852509"}}
+{"key": "subfinder|*.stripchat.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/subfinder/_.stripchat.com.txt", "duration_seconds": 46.615, "finished_at": "2026-12-22T02:31:35.863547"}}
+{"key": "urlscan|ct-frontend.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T02:31:37.103853"}}
+{"key": "subfinder|*.platacard.mx", "task": {"status": "running", "started_at": "2026-12-22T02:31:37.946675"}}
+{"key": "subfinder|*.valmo.in", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/subfinder/_.valmo.in.txt", "duration_seconds": 45.571, "finished_at": "2026-12-22T02:31:38.605652"}}
+{"key": "certspotter|*.pipedrive.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.pipedrive.com.txt", "duration_seconds": 5.882, "finished_at": "2026-12-22T02:31:40.398547"}}
+{"key": "certspotter|*.doorcrawl.com", "task": {"status": "running", "started_at": "2026-12-22T02:31:41.860461"}}
+{"key": "amass_passive|*.vercel.live", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/amass_passive/_.vercel.live.txt", "duration_seconds": 27.619, "finished_at": "2026-12-22T02:31:42.350268"}}
+{"key": "certspotter|*.ramp.twilio.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.ramp.twilio.com.txt", "duration_seconds": 6.68, "finished_at": "2026-12-22T02:31:42.850582"}}
+{"key": "amass_passive|*.arc.io", "task": {"status": "running", "started_at": "2026-12-22T02:31:44.120903"}}
+{"key": "certspotter|*.valmo.in", "task": {"status": "running", "started_at": "2026-12-22T02:31:45.365255"}}
+{"key": "urlscan|www.onlineaccount.net", "task": {"status": "running", "started_at": "2026-12-22T02:31:46.965881"}}
+{"key": "urlscan|ct-frontend.corporatetools.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/urlscan/ct-frontend.corporatetools.com.txt", "duration_seconds": 10.229, "finished_at": "2026-12-22T02:31:49.768439"}}
+{"key": "urlscan|iam.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T02:31:51.635321"}}
+{"key": "certspotter|*.doorcrawl.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.doorcrawl.com.txt", "duration_seconds": 5.304, "finished_at": "2026-12-22T02:31:53.020428"}}
+{"key": "certspotter|*.valmo.in", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.valmo.in.txt", "duration_seconds": 4.254, "finished_at": "2026-12-22T02:31:55.377915"}}
+{"key": "crtsh|*.meeshoaiservices.ai", "task": {"status": "running", "started_at": "2026-12-22T02:31:56.620232"}}
+{"key": "amass_passive|*.pipedrive.com", "task": {"status": "running", "started_at": "2026-12-22T02:31:57.935638"}}
+{"key": "urlscan|www.onlineaccount.net", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/urlscan/www.onlineaccount.net.txt", "duration_seconds": 8.2, "finished_at": "2026-12-22T02:31:59.972046"}}
+{"key": "subfinder|*.order.online", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/subfinder/_.order.online.txt", "duration_seconds": 36.856, "finished_at": "2026-12-22T02:32:01.415601"}}
+{"key": "subfinder|*.andurildev.au", "task": {"status": "running", "started_at": "2026-12-22T02:32:02.932898"}}
+{"key": "amass_passive|*.meeshogcp.in", "task": {"status": "running", "started_at": "2026-12-22T02:32:04.086153"}}
+{"key": "urlscan|iam.corporatetools.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/urlscan/iam.corporatetools.com.txt", "duration_seconds": 10.54, "finished_at": "2026-12-22T02:32:04.596870"}}
+{"key": "amass_passive|*.vercel.app", "task": {"status": "running", "started_at": "2026-12-22T02:32:07.727479"}}
+{"key": "crtsh|*.meeshoaiservices.ai", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/crtsh/_.meeshoaiservices.ai.txt", "duration_seconds": 9.704, "finished_at": "2026-12-22T02:32:08.567593"}}
+{"key": "urlscan|api.agentprocessing.com", "task": {"status": "running", "started_at": "2026-12-22T02:32:11.576547"}}
+{"key": "subfinder|*.platacard.mx", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/subfinder/_.platacard.mx.txt", "duration_seconds": 37.147, "finished_at": "2026-12-22T02:32:18.096034"}}
+{"key": "urlscan|api.agentprocessing.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/urlscan/api.agentprocessing.com.txt", "duration_seconds": 7.396, "finished_at": "2026-12-22T02:32:20.175146"}}
+{"key": "subfinder|*.robinhood.net", "task": {"status": "running", "started_at": "2026-12-22T02:32:21.365382"}}
+{"key": "crtsh|*.at.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T02:32:23.378658"}}
+{"key": "amass_passive|*.pipedrive.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/amass_passive/_.pipedrive.com.txt", "duration_seconds": 36.581, "finished_at": "2026-12-22T02:32:37.327176"}}
+{"key": "subfinder|*.saytechnologies.com", "task": {"status": "running", "started_at": "2026-12-22T02:32:39.806966"}}
+{"key": "crtsh|*.at.corporatetools.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/crtsh/_.at.corporatetools.com.txt", "duration_seconds": 17.059, "finished_at": "2026-12-22T02:32:43.092173"}}
+{"key": "crtsh|*.andurildev.au", "task": {"status": "running", "started_at": "2026-12-22T02:32:45.895051"}}
+{"key": "subfinder|*.andurildev.au", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/subfinder/_.andurildev.au.txt", "duration_seconds": 41.823, "finished_at": "2026-12-22T02:32:48.026258"}}
+{"key": "subfinder|*.dashapi.com", "task": {"status": "running", "started_at": "2026-12-22T02:32:49.653063"}}
+{"key": "crtsh|*.andurildev.au", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/crtsh/_.andurildev.au.txt", "duration_seconds": 18.331, "finished_at": "2026-12-22T02:33:05.231569"}}
+{"key": "certspotter|*.arc.io", "task": {"status": "running", "started_at": "2026-12-22T02:33:07.857776"}}
+{"key": "subfinder|*.robinhood.net", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/subfinder/_.robinhood.net.txt", "duration_seconds": 53.018, "finished_at": "2026-12-22T02:33:14.897068"}}
+{"key": "certspotter|*.arc.io", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.arc.io.txt", "duration_seconds": 7.45, "finished_at": "2026-12-22T02:33:16.702813"}}
+{"key": "certspotter|*.onlineaccount.net", "task": {"status": "running", "started_at": "2026-12-22T02:33:19.015415"}}
+{"key": "certspotter|*.saytechnologies.com", "task": {"status": "running", "started_at": "2026-12-22T02:33:20.200185"}}
+{"key": "certspotter|*.onlineaccount.net", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.onlineaccount.net.txt", "duration_seconds": 1.824, "finished_at": "2026-12-22T02:33:23.169926"}}
+{"key": "certspotter|*.saytechnologies.com", "task": {"status": "done", "output": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/certspotter/_.saytechnologies.com.txt", "duration_seconds": 3.496, "finished_at": "2026-12-22T02:33:25.018565"}}
+{"key": "urlscan|digitalwallets.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T02:33:26.047021"}}
+{"key": "amass_passive|*.at.two.one.corporatetools.com", "task": {"status": "running", "started_at": "2026-12-22T02:33:26.574973"}}

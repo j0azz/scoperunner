@@ -1,1 +1,0 @@
-{"procedure": "urlscan", "status": "running", "targets": ["2fa-enroll.corporatetools.com"], "command": ["curl", "-s", "https://urlscan.io/api/v1/search/?q=page.url%3A%22https%3A%2F%2F2fa-enroll.corporatetools.com%2F%22"], "started_at": "2026-12-22T01:31:40.196666", "timestamp": "2026-12-22T01:31:40.196666"}

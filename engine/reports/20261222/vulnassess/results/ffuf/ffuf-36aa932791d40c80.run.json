@@ -1,0 +1,22 @@
+{
+  "command": [
+    "ffuf",
+    "-u",
+    "https://2fa-enroll.corporatetools.com/FUZZ",
+    "-w",
+    "/usr/share/dirb/wordlists/common.txt",
+    "-noninteractive",
+    "-of",
+    "json",
+    "-o",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/ffuf/ffuf-36aa932791d40c80.json"
+  ],
+  "status": "running",
+  "tool": "ffuf",
+  "targets": [
+    "2fa-enroll.corporatetools.com"
+  ],
+  "target_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/inputs/ffuf-36aa932791d40c80.txt",
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/reports/20261222/vulnassess/results/ffuf/ffuf-36aa932791d40c80.json",
+  "started_at": "2026-12-22T02:28:53.615762"
+}

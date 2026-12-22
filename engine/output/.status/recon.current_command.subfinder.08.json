@@ -1,1 +1,0 @@
-{"procedure": "subfinder", "status": "running", "targets": ["*.arc.io"], "command": ["subfinder", "-d", "arc.io", "-silent", "-all"], "started_at": "2026-12-22T01:31:27.795815", "timestamp": "2026-12-22T01:31:27.795815"}

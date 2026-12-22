@@ -1,7 +1,7 @@
 {
   "schema": "bountyflow.bbp-site-assets.v1",
   "site": "bugcrowd",
-  "updated_at": "2026-12-22T03:39:03.380391+00:00",
+  "updated_at": "2026-12-22T05:23:18.315868+00:00",
   "programs": {
     "Optus_Managed_Bug_Bounty": {
       "slug": "Optus_Managed_Bug_Bounty",
@@ -11,9 +11,9 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.361950+00:00",
+      "updated_at": "2026-12-22T05:23:18.295036+00:00",
       "status": "failed",
-      "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/optus-mbb-og"
+      "error": "Message: script timeout\n  (Session info: chrome=156.0.8078.129)\nStacktrace:\n#0 0x61f6ce30bc92 <unknown>\n#1 0x61f6cdc31b0d <unknown>\n#2 0x61f6cdcd52b6 <unknown>\n#3 0x61f6cdcd44a1 <unknown>\n#4 0x61f6cdc799ac <unknown>\n#5 0x61f6cdc7a905 <unknown>\n#6 0x61f6ce2cd73e <unknown>\n#7 0x61f6ce2cc29d <unknown>\n#8 0x61f6ce2cbc4e <unknown>\n#9 0x61f6ce2bac88 <unknown>\n#10 0x61f6ce2ccac6 <unknown>\n#11 0x61f6ce2a4719 <unknown>\n#12 0x61f6ce2f5a29 <unknown>\n#13 0x61f6ce2f5c13 <unknown>\n#14 0x61f6ce30a653 <unknown>\n#15 0x7cd495b1ff38 <unknown>\n"
     },
     "PlanetHoster_Bug_Bounty": {
       "slug": "PlanetHoster_Bug_Bounty",
@@ -23,7 +23,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.362490+00:00",
+      "updated_at": "2026-12-22T05:23:18.296431+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/planethosterinc"
     },
@@ -35,7 +35,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.362664+00:00",
+      "updated_at": "2026-12-22T05:23:18.296566+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/bitso-mbb-og"
     },
@@ -47,7 +47,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.362823+00:00",
+      "updated_at": "2026-12-22T05:23:18.296664+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/vinted-uab-mbb"
     },
@@ -59,7 +59,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.362902+00:00",
+      "updated_at": "2026-12-22T05:23:18.296695+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/hostgator-latam-bb"
     },
@@ -71,7 +71,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.362919+00:00",
+      "updated_at": "2026-12-22T05:23:18.296774+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/webdotcom"
     },
@@ -83,7 +83,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.363016+00:00",
+      "updated_at": "2026-12-22T05:23:18.296935+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/nubank"
     },
@@ -95,7 +95,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.363157+00:00",
+      "updated_at": "2026-12-22T05:23:18.297072+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/launchdarkly-mbb-og"
     },
@@ -107,7 +107,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.363180+00:00",
+      "updated_at": "2026-12-22T05:23:18.297195+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/matlab-online"
     },
@@ -119,7 +119,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.363223+00:00",
+      "updated_at": "2026-12-22T05:23:18.297439+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/rapyd"
     },
@@ -131,7 +131,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.363271+00:00",
+      "updated_at": "2026-12-22T05:23:18.297469+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/openai-safety"
     },
@@ -143,7 +143,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.363289+00:00",
+      "updated_at": "2026-12-22T05:23:18.297589+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/etoro-mbb-og"
     },
@@ -155,7 +155,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.363359+00:00",
+      "updated_at": "2026-12-22T05:23:18.297616+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/moovit-mbb-og"
     },
@@ -167,7 +167,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.363382+00:00",
+      "updated_at": "2026-12-22T05:23:18.297735+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/fireblocks-mbb-og"
     },
@@ -179,7 +179,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.363398+00:00",
+      "updated_at": "2026-12-22T05:23:18.297765+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/blockchain-dot-com"
     },
@@ -191,7 +191,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.363414+00:00",
+      "updated_at": "2026-12-22T05:23:18.297962+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/magiclabs-mbb-og"
     },
@@ -203,7 +203,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.363429+00:00",
+      "updated_at": "2026-12-22T05:23:18.298027+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/chime"
     },
@@ -215,7 +215,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.363614+00:00",
+      "updated_at": "2026-12-22T05:23:18.298151+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/zendesk"
     },
@@ -227,7 +227,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.363651+00:00",
+      "updated_at": "2026-12-22T05:23:18.298271+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/klaviyo-og"
     },
@@ -239,7 +239,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.363703+00:00",
+      "updated_at": "2026-12-22T05:23:18.298336+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/okta"
     },
@@ -251,7 +251,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.363724+00:00",
+      "updated_at": "2026-12-22T05:23:18.298359+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/onetrust"
     },
@@ -263,7 +263,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.363836+00:00",
+      "updated_at": "2026-12-22T05:23:18.298450+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/snapnames"
     },
@@ -275,7 +275,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.363863+00:00",
+      "updated_at": "2026-12-22T05:23:18.298594+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/bitgo-mobileapps-mbb-og"
     },
@@ -287,7 +287,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.363910+00:00",
+      "updated_at": "2026-12-22T05:23:18.298711+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/internetbrands-public"
     },
@@ -299,7 +299,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.363981+00:00",
+      "updated_at": "2026-12-22T05:23:18.299009+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/ynab"
     },
@@ -311,7 +311,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.364007+00:00",
+      "updated_at": "2026-12-22T05:23:18.299046+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/city-of-vienna-mbb-og"
     },
@@ -323,7 +323,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.364053+00:00",
+      "updated_at": "2026-12-22T05:23:18.299193+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/verisign"
     },
@@ -335,7 +335,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.364129+00:00",
+      "updated_at": "2026-12-22T05:23:18.299256+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/justeattakeaway"
     },
@@ -347,7 +347,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.364152+00:00",
+      "updated_at": "2026-12-22T05:23:18.299365+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/underarmour"
     },
@@ -359,7 +359,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.364209+00:00",
+      "updated_at": "2026-12-22T05:23:18.299614+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/underarmour-corp"
     },
@@ -371,7 +371,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.364260+00:00",
+      "updated_at": "2026-12-22T05:23:18.299718+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/octopus-deploy"
     },
@@ -383,7 +383,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.364329+00:00",
+      "updated_at": "2026-12-22T05:23:18.299736+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/gearset-mbb"
     },
@@ -395,7 +395,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.364437+00:00",
+      "updated_at": "2026-12-22T05:23:18.299805+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/viator"
     },
@@ -407,7 +407,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.364546+00:00",
+      "updated_at": "2026-12-22T05:23:18.299851+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/tripadvisor-bb-og"
     },
@@ -419,7 +419,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.364635+00:00",
+      "updated_at": "2026-12-22T05:23:18.299869+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/chipotle-mbb-og"
     },
@@ -431,7 +431,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.364811+00:00",
+      "updated_at": "2026-12-22T05:23:18.299883+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/ultramobile-mobile-apps"
     },
@@ -443,7 +443,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.365280+00:00",
+      "updated_at": "2026-12-22T05:23:18.299974+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/myfitnesspal-mbb"
     },
@@ -455,7 +455,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.365354+00:00",
+      "updated_at": "2026-12-22T05:23:18.300048+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/aurory-mbb-og2"
     },
@@ -467,7 +467,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.365371+00:00",
+      "updated_at": "2026-12-22T05:23:18.300171+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/ifood-og"
     },
@@ -479,7 +479,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.365427+00:00",
+      "updated_at": "2026-12-22T05:23:18.300193+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/ultramobile-ecomm"
     },
@@ -491,7 +491,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.365483+00:00",
+      "updated_at": "2026-12-22T05:23:18.300206+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/immutable"
     },
@@ -503,7 +503,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.365631+00:00",
+      "updated_at": "2026-12-22T05:23:18.300339+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/bolt-og"
     },
@@ -515,7 +515,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.365694+00:00",
+      "updated_at": "2026-12-22T05:23:18.300357+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/thetradedesk-mbb"
     },
@@ -527,7 +527,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.365745+00:00",
+      "updated_at": "2026-12-22T05:23:18.300370+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/motorolamobility-iot"
     },
@@ -539,7 +539,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.365810+00:00",
+      "updated_at": "2026-12-22T05:23:18.300413+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/mgmmacau-mbb-og"
     },
@@ -551,7 +551,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.365883+00:00",
+      "updated_at": "2026-12-22T05:23:18.300466+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/codeorg"
     },
@@ -563,7 +563,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.365900+00:00",
+      "updated_at": "2026-12-22T05:23:18.300481+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/bitpanda-og-bb"
     },
@@ -575,7 +575,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.365919+00:00",
+      "updated_at": "2026-12-22T05:23:18.300493+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/pnimedia-bb"
     },
@@ -587,7 +587,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.366051+00:00",
+      "updated_at": "2026-12-22T05:23:18.300634+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/lime"
     },
@@ -599,7 +599,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.366182+00:00",
+      "updated_at": "2026-12-22T05:23:18.300679+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/trm-labs-public-mbb"
     },
@@ -611,7 +611,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.366224+00:00",
+      "updated_at": "2026-12-22T05:23:18.300695+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/lightspeed-retail"
     },
@@ -623,7 +623,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.366331+00:00",
+      "updated_at": "2026-12-22T05:23:18.300706+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/lightspeed-hospitality"
     },
@@ -635,7 +635,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.366426+00:00",
+      "updated_at": "2026-12-22T05:23:18.300718+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/axis-os-public"
     },
@@ -647,7 +647,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.366441+00:00",
+      "updated_at": "2026-12-22T05:23:18.300731+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/financialforce"
     },
@@ -659,7 +659,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.366478+00:00",
+      "updated_at": "2026-12-22T05:23:18.300744+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/osl-mbb-og1"
     },
@@ -671,7 +671,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.366586+00:00",
+      "updated_at": "2026-12-22T05:23:18.300859+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/northwestern-mutual-mbb-og"
     },
@@ -683,7 +683,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.366605+00:00",
+      "updated_at": "2026-12-22T05:23:18.300907+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/mattermost-mbb-public"
     },
@@ -695,7 +695,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.366660+00:00",
+      "updated_at": "2026-12-22T05:23:18.300960+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/glean-technologies-public"
     },
@@ -707,7 +707,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.366713+00:00",
+      "updated_at": "2026-12-22T05:23:18.301061+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/sophos"
     },
@@ -719,7 +719,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.366727+00:00",
+      "updated_at": "2026-12-22T05:23:18.301215+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/recroom-og"
     },
@@ -731,7 +731,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.366942+00:00",
+      "updated_at": "2026-12-22T05:23:18.301350+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/cms-bbpublic"
     },
@@ -743,7 +743,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.367083+00:00",
+      "updated_at": "2026-12-22T05:23:18.301365+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/tempusex-public-mbb-og"
     },
@@ -755,7 +755,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.367099+00:00",
+      "updated_at": "2026-12-22T05:23:18.301374+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/ibotta"
     },
@@ -767,7 +767,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.367112+00:00",
+      "updated_at": "2026-12-22T05:23:18.301385+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/ultramobile-retailer-portal"
     },
@@ -779,7 +779,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.367123+00:00",
+      "updated_at": "2026-12-22T05:23:18.301395+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/newrelic-mbb-og-public"
     },
@@ -791,7 +791,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.367249+00:00",
+      "updated_at": "2026-12-22T05:23:18.301489+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/sap-private-invite"
     },
@@ -803,7 +803,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.367264+00:00",
+      "updated_at": "2026-12-22T05:23:18.301548+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/nextupai"
     },
@@ -815,7 +815,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.367317+00:00",
+      "updated_at": "2026-12-22T05:23:18.301659+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/orderlynetwork-mbb-og"
     },
@@ -827,7 +827,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.367333+00:00",
+      "updated_at": "2026-12-22T05:23:18.301745+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/dell-product"
     },
@@ -839,7 +839,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.367512+00:00",
+      "updated_at": "2026-12-22T05:23:18.301799+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/epicsumup"
     },
@@ -851,7 +851,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.367601+00:00",
+      "updated_at": "2026-12-22T05:23:18.301843+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/akeles"
     },
@@ -863,7 +863,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.367617+00:00",
+      "updated_at": "2026-12-22T05:23:18.301859+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/volkswagen-og"
     },
@@ -875,7 +875,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.367698+00:00",
+      "updated_at": "2026-12-22T05:23:18.301908+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/nemetschek"
     },
@@ -887,7 +887,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.367787+00:00",
+      "updated_at": "2026-12-22T05:23:18.302021+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/saasjet"
     },
@@ -899,7 +899,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.367801+00:00",
+      "updated_at": "2026-12-22T05:23:18.302039+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/mallofemirates"
     },
@@ -911,7 +911,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.367837+00:00",
+      "updated_at": "2026-12-22T05:23:18.302048+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/raleyapps"
     },
@@ -923,7 +923,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.367904+00:00",
+      "updated_at": "2026-12-22T05:23:18.302059+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/almarise-market"
     },
@@ -935,7 +935,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.367961+00:00",
+      "updated_at": "2026-12-22T05:23:18.302133+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/kohls"
     },
@@ -947,7 +947,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.368017+00:00",
+      "updated_at": "2026-12-22T05:23:18.302209+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/recorded-future-mbb-og"
     },
@@ -959,7 +959,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.368123+00:00",
+      "updated_at": "2026-12-22T05:23:18.302283+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/stagil"
     },
@@ -971,7 +971,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.368163+00:00",
+      "updated_at": "2026-12-22T05:23:18.302328+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/brokenbuild"
     },
@@ -983,7 +983,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.368217+00:00",
+      "updated_at": "2026-12-22T05:23:18.302401+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/atlassianapps"
     },
@@ -995,7 +995,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.368294+00:00",
+      "updated_at": "2026-12-22T05:23:18.302442+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/sky-plc-mbb-og"
     },
@@ -1007,7 +1007,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.368350+00:00",
+      "updated_at": "2026-12-22T05:23:18.302460+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/craftcoders"
     },
@@ -1019,7 +1019,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.368424+00:00",
+      "updated_at": "2026-12-22T05:23:18.302503+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/bytera-market"
     },
@@ -1031,21 +1031,9 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.368520+00:00",
+      "updated_at": "2026-12-22T05:23:18.302581+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/quirk-consulting"
-    },
-    "BitGo_Managed_Public_Bug_Bounty_Engagement": {
-      "slug": "BitGo_Managed_Public_Bug_Bounty_Engagement",
-      "name": "BitGo Managed Public Bug Bounty Engagement ",
-      "url": "https://bugcrowd.com/engagements/bitgo-mbb-og-public",
-      "asset_source": "https://bugcrowd.com/engagements/bitgo-mbb-og-public",
-      "asset_count": 0,
-      "headers": [],
-      "assets": [],
-      "updated_at": "2026-12-22T03:39:03.368577+00:00",
-      "status": "failed",
-      "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/bitgo-mbb-og-public"
     },
     "Jaanga_Marketplace_Bug_Bounty": {
       "slug": "Jaanga_Marketplace_Bug_Bounty",
@@ -1055,7 +1043,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.368652+00:00",
+      "updated_at": "2026-12-22T05:23:18.302646+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/JaangaInc-mbb-market"
     },
@@ -1067,21 +1055,9 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.368669+00:00",
+      "updated_at": "2026-12-22T05:23:18.302736+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/binance"
-    },
-    "CoinDesk_Data_-_Data_API": {
-      "slug": "CoinDesk_Data_-_Data_API",
-      "name": "CoinDesk Data - Data API ",
-      "url": "https://bugcrowd.com/engagements/CCData-mbb-og",
-      "asset_source": "https://bugcrowd.com/engagements/CCData-mbb-og",
-      "asset_count": 0,
-      "headers": [],
-      "assets": [],
-      "updated_at": "2026-12-22T03:39:03.368681+00:00",
-      "status": "failed",
-      "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/CCData-mbb-og"
     },
     "Capable_for_Confluence_Managed_Bug_Bounty_Engagement": {
       "slug": "Capable_for_Confluence_Managed_Bug_Bounty_Engagement",
@@ -1091,7 +1067,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.368776+00:00",
+      "updated_at": "2026-12-22T05:23:18.302756+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/capableforconfluence-market"
     },
@@ -1103,7 +1079,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.368844+00:00",
+      "updated_at": "2026-12-22T05:23:18.302811+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/mobilitystream"
     },
@@ -1115,7 +1091,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.368960+00:00",
+      "updated_at": "2026-12-22T05:23:18.302829+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/carrefour"
     },
@@ -1127,7 +1103,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.369016+00:00",
+      "updated_at": "2026-12-22T05:23:18.302897+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/bullish-exchange"
     },
@@ -1139,7 +1115,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.369028+00:00",
+      "updated_at": "2026-12-22T05:23:18.302913+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/originenergy-og1"
     },
@@ -1151,7 +1127,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.369113+00:00",
+      "updated_at": "2026-12-22T05:23:18.302969+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/quizlet"
     },
@@ -1163,7 +1139,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.369150+00:00",
+      "updated_at": "2026-12-22T05:23:18.302983+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/freedomofpress"
     },
@@ -1175,7 +1151,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.369166+00:00",
+      "updated_at": "2026-12-22T05:23:18.303032+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/opera"
     },
@@ -1187,7 +1163,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.369178+00:00",
+      "updated_at": "2026-12-22T05:23:18.303247+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/hutgroup-public"
     },
@@ -1199,7 +1175,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.369232+00:00",
+      "updated_at": "2026-12-22T05:23:18.303326+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/hypixel-studios-mbb-og"
     },
@@ -1211,7 +1187,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.369248+00:00",
+      "updated_at": "2026-12-22T05:23:18.303371+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/opensea"
     },
@@ -1223,21 +1199,9 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.369346+00:00",
+      "updated_at": "2026-12-22T05:23:18.303555+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/fireblocks-mbb-og2"
-    },
-    "OpenAI": {
-      "slug": "OpenAI",
-      "name": "OpenAI",
-      "url": "https://bugcrowd.com/engagements/openai",
-      "asset_source": "https://bugcrowd.com/engagements/openai",
-      "asset_count": 0,
-      "headers": [],
-      "assets": [],
-      "updated_at": "2026-12-22T03:39:03.369437+00:00",
-      "status": "failed",
-      "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/openai"
     },
     "SimpliSafe_Managed_Bug_Bounty_Engagement": {
       "slug": "SimpliSafe_Managed_Bug_Bounty_Engagement",
@@ -1247,9 +1211,21 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.369547+00:00",
+      "updated_at": "2026-12-22T05:23:18.303610+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/simplisafe"
+    },
+    "OpenAI": {
+      "slug": "OpenAI",
+      "name": "OpenAI",
+      "url": "https://bugcrowd.com/engagements/openai",
+      "asset_source": "https://bugcrowd.com/engagements/openai",
+      "asset_count": 0,
+      "headers": [],
+      "assets": [],
+      "updated_at": "2026-12-22T05:23:18.303663+00:00",
+      "status": "failed",
+      "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/openai"
     },
     "Aiven_Managed_Bug_Bounty": {
       "slug": "Aiven_Managed_Bug_Bounty",
@@ -1259,9 +1235,33 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.369559+00:00",
+      "updated_at": "2026-12-22T05:23:18.303709+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/aiven-mbb-og"
+    },
+    "BitGo_Managed_Public_Bug_Bounty_Engagement": {
+      "slug": "BitGo_Managed_Public_Bug_Bounty_Engagement",
+      "name": "BitGo Managed Public Bug Bounty Engagement ",
+      "url": "https://bugcrowd.com/engagements/bitgo-mbb-og-public",
+      "asset_source": "https://bugcrowd.com/engagements/bitgo-mbb-og-public",
+      "asset_count": 0,
+      "headers": [],
+      "assets": [],
+      "updated_at": "2026-12-22T05:23:18.303788+00:00",
+      "status": "failed",
+      "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/bitgo-mbb-og-public"
+    },
+    "CoinDesk_Data_-_Data_API": {
+      "slug": "CoinDesk_Data_-_Data_API",
+      "name": "CoinDesk Data - Data API ",
+      "url": "https://bugcrowd.com/engagements/CCData-mbb-og",
+      "asset_source": "https://bugcrowd.com/engagements/CCData-mbb-og",
+      "asset_count": 0,
+      "headers": [],
+      "assets": [],
+      "updated_at": "2026-12-22T05:23:18.303809+00:00",
+      "status": "failed",
+      "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/CCData-mbb-og"
     },
     "Block_Open_Source": {
       "slug": "Block_Open_Source",
@@ -1271,7 +1271,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.369594+00:00",
+      "updated_at": "2026-12-22T05:23:18.303820+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/blockopensource"
     },
@@ -1283,7 +1283,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.369609+00:00",
+      "updated_at": "2026-12-22T05:23:18.303830+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/acorns"
     },
@@ -1295,7 +1295,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.369729+00:00",
+      "updated_at": "2026-12-22T05:23:18.303930+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/latitude-financial-service-bugbounty"
     },
@@ -1307,7 +1307,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.369822+00:00",
+      "updated_at": "2026-12-22T05:23:18.304077+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/railsware"
     },
@@ -1319,7 +1319,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.370017+00:00",
+      "updated_at": "2026-12-22T05:23:18.304099+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/releasemanagement"
     },
@@ -1331,7 +1331,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.370137+00:00",
+      "updated_at": "2026-12-22T05:23:18.304171+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/FindOut-infovis"
     },
@@ -1343,7 +1343,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.370180+00:00",
+      "updated_at": "2026-12-22T05:23:18.304214+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/herocoders"
     },
@@ -1355,7 +1355,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.370246+00:00",
+      "updated_at": "2026-12-22T05:23:18.304286+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/codecentric"
     },
@@ -1367,7 +1367,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.370439+00:00",
+      "updated_at": "2026-12-22T05:23:18.304351+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/j-tricks"
     },
@@ -1379,7 +1379,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.370466+00:00",
+      "updated_at": "2026-12-22T05:23:18.304369+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/dutch-beginners-market"
     },
@@ -1391,7 +1391,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.370558+00:00",
+      "updated_at": "2026-12-22T05:23:18.304405+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/prosus-og"
     },
@@ -1403,7 +1403,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.370957+00:00",
+      "updated_at": "2026-12-22T05:23:18.304428+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/volkswagen-vwfs-mbb-og"
     },
@@ -1415,7 +1415,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.371130+00:00",
+      "updated_at": "2026-12-22T05:23:18.304499+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/skroutz"
     },
@@ -1427,7 +1427,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.371154+00:00",
+      "updated_at": "2026-12-22T05:23:18.304572+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/kantega"
     },
@@ -1439,7 +1439,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.371268+00:00",
+      "updated_at": "2026-12-22T05:23:18.304656+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/neohrms"
     },
@@ -1451,7 +1451,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.371317+00:00",
+      "updated_at": "2026-12-22T05:23:18.304814+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/classdojo"
     },
@@ -1463,7 +1463,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.371481+00:00",
+      "updated_at": "2026-12-22T05:23:18.304869+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/coindesk-mbb-og"
     },
@@ -1475,7 +1475,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.371533+00:00",
+      "updated_at": "2026-12-22T05:23:18.304893+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/vr-group-mbb-og1"
     },
@@ -1487,7 +1487,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.371587+00:00",
+      "updated_at": "2026-12-22T05:23:18.304915+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/automationconsultants"
     },
@@ -1499,7 +1499,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.371683+00:00",
+      "updated_at": "2026-12-22T05:23:18.304931+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/asana"
     },
@@ -1511,7 +1511,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.371728+00:00",
+      "updated_at": "2026-12-22T05:23:18.304946+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/pexels"
     },
@@ -1523,7 +1523,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.371747+00:00",
+      "updated_at": "2026-12-22T05:23:18.305011+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/projectbalm"
     },
@@ -1535,7 +1535,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.371810+00:00",
+      "updated_at": "2026-12-22T05:23:18.305290+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/indeed"
     },
@@ -1547,7 +1547,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.372035+00:00",
+      "updated_at": "2026-12-22T05:23:18.305558+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/upwork"
     },
@@ -1559,7 +1559,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.372120+00:00",
+      "updated_at": "2026-12-22T05:23:18.305837+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/glassdoor-ogbb"
     },
@@ -1571,7 +1571,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.372138+00:00",
+      "updated_at": "2026-12-22T05:23:18.305874+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/flourish"
     },
@@ -1583,7 +1583,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.372155+00:00",
+      "updated_at": "2026-12-22T05:23:18.306925+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/rea-mbb-og"
     },
@@ -1595,7 +1595,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.372244+00:00",
+      "updated_at": "2026-12-22T05:23:18.306980+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/radbee"
     },
@@ -1607,7 +1607,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.372338+00:00",
+      "updated_at": "2026-12-22T05:23:18.306998+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/bitdefender"
     },
@@ -1619,7 +1619,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.372410+00:00",
+      "updated_at": "2026-12-22T05:23:18.307012+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/aelbox"
     },
@@ -1631,7 +1631,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.372479+00:00",
+      "updated_at": "2026-12-22T05:23:18.307022+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/navarambh"
     },
@@ -1643,7 +1643,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.372501+00:00",
+      "updated_at": "2026-12-22T05:23:18.307233+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/odesk"
     },
@@ -1655,7 +1655,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.372517+00:00",
+      "updated_at": "2026-12-22T05:23:18.307405+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/kiteworks-public"
     },
@@ -1667,7 +1667,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.372613+00:00",
+      "updated_at": "2026-12-22T05:23:18.307502+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/orderlynetwork-mbb-og2"
     },
@@ -1679,7 +1679,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.372663+00:00",
+      "updated_at": "2026-12-22T05:23:18.307578+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/directly"
     },
@@ -1691,7 +1691,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.372684+00:00",
+      "updated_at": "2026-12-22T05:23:18.307600+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/tidal-bugbounty"
     },
@@ -1703,7 +1703,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.372733+00:00",
+      "updated_at": "2026-12-22T05:23:18.307679+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/cfr"
     },
@@ -1715,7 +1715,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.372811+00:00",
+      "updated_at": "2026-12-22T05:23:18.307702+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/shinetech-software-market"
     },
@@ -1727,7 +1727,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.372831+00:00",
+      "updated_at": "2026-12-22T05:23:18.307777+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/opsgenie"
     },
@@ -1739,7 +1739,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.372897+00:00",
+      "updated_at": "2026-12-22T05:23:18.307911+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/stonikbyte"
     },
@@ -1751,7 +1751,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.372968+00:00",
+      "updated_at": "2026-12-22T05:23:18.307963+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/ost-consulting-market"
     },
@@ -1763,7 +1763,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.372988+00:00",
+      "updated_at": "2026-12-22T05:23:18.308091+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/entain-public-mbb-og"
     },
@@ -1775,7 +1775,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.373060+00:00",
+      "updated_at": "2026-12-22T05:23:18.308223+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/blofin-crypto-mbb-og"
     },
@@ -1787,7 +1787,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.373083+00:00",
+      "updated_at": "2026-12-22T05:23:18.308252+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/thefork-mbb-og"
     },
@@ -1799,7 +1799,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.373102+00:00",
+      "updated_at": "2026-12-22T05:23:18.308273+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/imperva-mbb"
     },
@@ -1811,7 +1811,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.373148+00:00",
+      "updated_at": "2026-12-22T05:23:18.308293+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/bitdefenderbox2"
     },
@@ -1823,7 +1823,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.373162+00:00",
+      "updated_at": "2026-12-22T05:23:18.308308+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/meetical"
     },
@@ -1835,7 +1835,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.373197+00:00",
+      "updated_at": "2026-12-22T05:23:18.308364+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/devacrobats-market"
     },
@@ -1847,7 +1847,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.373255+00:00",
+      "updated_at": "2026-12-22T05:23:18.308389+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/caelor-group-market"
     },
@@ -1859,7 +1859,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.373369+00:00",
+      "updated_at": "2026-12-22T05:23:18.308407+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/statuspage"
     },
@@ -1871,7 +1871,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.373394+00:00",
+      "updated_at": "2026-12-22T05:23:18.308521+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/bloompeak"
     },
@@ -1883,7 +1883,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.373460+00:00",
+      "updated_at": "2026-12-22T05:23:18.308606+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/plusgrade-mbb-public"
     },
@@ -1895,7 +1895,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.373476+00:00",
+      "updated_at": "2026-12-22T05:23:18.308680+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/izymes"
     },
@@ -1907,7 +1907,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.373598+00:00",
+      "updated_at": "2026-12-22T05:23:18.308808+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/irobot"
     },
@@ -1919,7 +1919,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.373654+00:00",
+      "updated_at": "2026-12-22T05:23:18.308828+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/fiftyfivedegrees"
     },
@@ -1931,7 +1931,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.373763+00:00",
+      "updated_at": "2026-12-22T05:23:18.308872+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/plugin-people"
     },
@@ -1943,7 +1943,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.373777+00:00",
+      "updated_at": "2026-12-22T05:23:18.308889+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/magic-apps"
     },
@@ -1955,7 +1955,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.373830+00:00",
+      "updated_at": "2026-12-22T05:23:18.308961+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/boja"
     },
@@ -1967,7 +1967,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.373845+00:00",
+      "updated_at": "2026-12-22T05:23:18.308979+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/moneytreekkog"
     },
@@ -1979,7 +1979,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.373899+00:00",
+      "updated_at": "2026-12-22T05:23:18.308992+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/dell-com"
     },
@@ -1991,7 +1991,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.374007+00:00",
+      "updated_at": "2026-12-22T05:23:18.309035+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/agiledoyens-market"
     },
@@ -2003,7 +2003,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.374062+00:00",
+      "updated_at": "2026-12-22T05:23:18.309050+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/lululemon"
     },
@@ -2015,7 +2015,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.374075+00:00",
+      "updated_at": "2026-12-22T05:23:18.309152+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/trello"
     },
@@ -2027,7 +2027,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.374107+00:00",
+      "updated_at": "2026-12-22T05:23:18.309210+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/usaa"
     },
@@ -2039,7 +2039,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.374125+00:00",
+      "updated_at": "2026-12-22T05:23:18.309288+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/unity"
     },
@@ -2051,7 +2051,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.374136+00:00",
+      "updated_at": "2026-12-22T05:23:18.309304+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/navan"
     },
@@ -2063,7 +2063,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.374144+00:00",
+      "updated_at": "2026-12-22T05:23:18.309313+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/etsy"
     },
@@ -2075,7 +2075,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.374154+00:00",
+      "updated_at": "2026-12-22T05:23:18.309325+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/barracuda"
     },
@@ -2087,7 +2087,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.374167+00:00",
+      "updated_at": "2026-12-22T05:23:18.309420+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/cappsule-sarl"
     },
@@ -2099,7 +2099,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.374205+00:00",
+      "updated_at": "2026-12-22T05:23:18.309475+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/spacex"
     },
@@ -2111,7 +2111,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.374243+00:00",
+      "updated_at": "2026-12-22T05:23:18.309660+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/apps-plus2"
     },
@@ -2123,7 +2123,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.374259+00:00",
+      "updated_at": "2026-12-22T05:23:18.309678+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/felix-health-mbb-og"
     },
@@ -2135,7 +2135,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.374295+00:00",
+      "updated_at": "2026-12-22T05:23:18.309750+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/soldevelo"
     },
@@ -2147,7 +2147,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.374350+00:00",
+      "updated_at": "2026-12-22T05:23:18.309799+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/revyz"
     },
@@ -2159,7 +2159,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.374421+00:00",
+      "updated_at": "2026-12-22T05:23:18.309878+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/codefortynine"
     },
@@ -2171,7 +2171,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.374475+00:00",
+      "updated_at": "2026-12-22T05:23:18.309972+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/amoeboids"
     },
@@ -2183,7 +2183,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.374581+00:00",
+      "updated_at": "2026-12-22T05:23:18.310061+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/auth0-okta"
     },
@@ -2195,7 +2195,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.374597+00:00",
+      "updated_at": "2026-12-22T05:23:18.310084+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/shipwire"
     },
@@ -2207,7 +2207,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.374634+00:00",
+      "updated_at": "2026-12-22T05:23:18.310103+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/seek-com"
     },
@@ -2219,7 +2219,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.374704+00:00",
+      "updated_at": "2026-12-22T05:23:18.310113+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/gliffy"
     },
@@ -2231,7 +2231,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.374819+00:00",
+      "updated_at": "2026-12-22T05:23:18.310196+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/celix-solutions-market"
     },
@@ -2243,7 +2243,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.374873+00:00",
+      "updated_at": "2026-12-22T05:23:18.310214+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/xfinity-home"
     },
@@ -2255,7 +2255,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.374887+00:00",
+      "updated_at": "2026-12-22T05:23:18.310335+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/bullish"
     },
@@ -2267,7 +2267,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.374897+00:00",
+      "updated_at": "2026-12-22T05:23:18.310417+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/vicosoft"
     },
@@ -2279,7 +2279,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.374931+00:00",
+      "updated_at": "2026-12-22T05:23:18.310457+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/cvent-bb-og"
     },
@@ -2291,7 +2291,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.374988+00:00",
+      "updated_at": "2026-12-22T05:23:18.310477+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/we-weave"
     },
@@ -2303,7 +2303,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.375041+00:00",
+      "updated_at": "2026-12-22T05:23:18.310488+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/colined"
     },
@@ -2315,7 +2315,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.375078+00:00",
+      "updated_at": "2026-12-22T05:23:18.310583+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/vectors-marketplace"
     },
@@ -2327,7 +2327,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.375133+00:00",
+      "updated_at": "2026-12-22T05:23:18.310657+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/avisi"
     },
@@ -2339,7 +2339,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.375190+00:00",
+      "updated_at": "2026-12-22T05:23:18.310684+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/ultramobile-public"
     },
@@ -2351,7 +2351,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.375226+00:00",
+      "updated_at": "2026-12-22T05:23:18.310750+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/metainfkft"
     },
@@ -2363,7 +2363,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.375262+00:00",
+      "updated_at": "2026-12-22T05:23:18.310801+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/elements"
     },
@@ -2375,7 +2375,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.375346+00:00",
+      "updated_at": "2026-12-22T05:23:18.310914+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/unisys-mbb-og"
     },
@@ -2387,7 +2387,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.375359+00:00",
+      "updated_at": "2026-12-22T05:23:18.310976+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/optimizely"
     },
@@ -2399,7 +2399,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.375395+00:00",
+      "updated_at": "2026-12-22T05:23:18.311058+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/agile-pulse"
     },
@@ -2411,7 +2411,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.375505+00:00",
+      "updated_at": "2026-12-22T05:23:18.311074+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/quintoandar"
     },
@@ -2423,21 +2423,9 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.375602+00:00",
+      "updated_at": "2026-12-22T05:23:18.311085+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/refined2"
-    },
-    "Jora": {
-      "slug": "Jora",
-      "name": "Jora",
-      "url": "https://bugcrowd.com/engagements/jora",
-      "asset_source": "https://bugcrowd.com/engagements/jora",
-      "asset_count": 0,
-      "headers": [],
-      "assets": [],
-      "updated_at": "2026-12-22T03:39:03.375618+00:00",
-      "status": "failed",
-      "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/jora"
     },
     "BrowserStack_Inc._Marketplace_Managed_Bug_Bounty_Engagement": {
       "slug": "BrowserStack_Inc._Marketplace_Managed_Bug_Bounty_Engagement",
@@ -2447,9 +2435,21 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.375707+00:00",
+      "updated_at": "2026-12-22T05:23:18.311157+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/browserstack-market"
+    },
+    "Jora": {
+      "slug": "Jora",
+      "name": "Jora",
+      "url": "https://bugcrowd.com/engagements/jora",
+      "asset_source": "https://bugcrowd.com/engagements/jora",
+      "asset_count": 0,
+      "headers": [],
+      "assets": [],
+      "updated_at": "2026-12-22T05:23:18.311340+00:00",
+      "status": "failed",
+      "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/jora"
     },
     "LastPass": {
       "slug": "LastPass",
@@ -2459,7 +2459,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.375761+00:00",
+      "updated_at": "2026-12-22T05:23:18.311413+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/lastpass"
     },
@@ -2471,7 +2471,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.375895+00:00",
+      "updated_at": "2026-12-22T05:23:18.311462+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/balsamiq"
     },
@@ -2483,7 +2483,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.375911+00:00",
+      "updated_at": "2026-12-22T05:23:18.311482+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/soteri"
     },
@@ -2495,7 +2495,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.375965+00:00",
+      "updated_at": "2026-12-22T05:23:18.311663+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/kucoin"
     },
@@ -2507,7 +2507,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.375980+00:00",
+      "updated_at": "2026-12-22T05:23:18.311712+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/consensus-mbb-og"
     },
@@ -2519,7 +2519,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.376032+00:00",
+      "updated_at": "2026-12-22T05:23:18.311730+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/elementor"
     },
@@ -2531,7 +2531,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.376047+00:00",
+      "updated_at": "2026-12-22T05:23:18.311741+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/rv-softwares"
     },
@@ -2543,7 +2543,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.376058+00:00",
+      "updated_at": "2026-12-22T05:23:18.311792+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/litew8"
     },
@@ -2555,7 +2555,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.376106+00:00",
+      "updated_at": "2026-12-22T05:23:18.311862+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/octopus-og"
     },
@@ -2567,7 +2567,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.376121+00:00",
+      "updated_at": "2026-12-22T05:23:18.311887+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/marvelutionbv"
     },
@@ -2579,7 +2579,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.376170+00:00",
+      "updated_at": "2026-12-22T05:23:18.311962+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/t-mobile"
     },
@@ -2591,7 +2591,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.376246+00:00",
+      "updated_at": "2026-12-22T05:23:18.311980+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/monash-mbb"
     },
@@ -2603,7 +2603,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.376372+00:00",
+      "updated_at": "2026-12-22T05:23:18.312109+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/fivetran-mbb-og"
     },
@@ -2615,7 +2615,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.376389+00:00",
+      "updated_at": "2026-12-22T05:23:18.312178+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/digitalrose"
     },
@@ -2627,7 +2627,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.376445+00:00",
+      "updated_at": "2026-12-22T05:23:18.312348+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/tyler-tech-data-insights"
     },
@@ -2639,7 +2639,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.376611+00:00",
+      "updated_at": "2026-12-22T05:23:18.312527+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/maffashion"
     },
@@ -2651,7 +2651,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.376750+00:00",
+      "updated_at": "2026-12-22T05:23:18.312549+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/legacy-blockchain-mbb-og"
     },
@@ -2663,21 +2663,9 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.376774+00:00",
+      "updated_at": "2026-12-22T05:23:18.312560+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/atlassian"
-    },
-    "Pinterest": {
-      "slug": "Pinterest",
-      "name": "Pinterest",
-      "url": "https://bugcrowd.com/engagements/pinterest",
-      "asset_source": "https://bugcrowd.com/engagements/pinterest",
-      "asset_count": 0,
-      "headers": [],
-      "assets": [],
-      "updated_at": "2026-12-22T03:39:03.376835+00:00",
-      "status": "failed",
-      "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/pinterest"
     },
     "Deview_Studios_Marketplace_Managed_Bug_Bounty_Engagement": {
       "slug": "Deview_Studios_Marketplace_Managed_Bug_Bounty_Engagement",
@@ -2687,9 +2675,21 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.376892+00:00",
+      "updated_at": "2026-12-22T05:23:18.312572+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/deviewstudios-market"
+    },
+    "Pinterest": {
+      "slug": "Pinterest",
+      "name": "Pinterest",
+      "url": "https://bugcrowd.com/engagements/pinterest",
+      "asset_source": "https://bugcrowd.com/engagements/pinterest",
+      "asset_count": 0,
+      "headers": [],
+      "assets": [],
+      "updated_at": "2026-12-22T05:23:18.312663+00:00",
+      "status": "failed",
+      "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/pinterest"
     },
     "Smart_Guess_ehf._-_Marketplace_Bug_Bounty_Program": {
       "slug": "Smart_Guess_ehf._-_Marketplace_Bug_Bounty_Program",
@@ -2699,7 +2699,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.376906+00:00",
+      "updated_at": "2026-12-22T05:23:18.312682+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/envision-ehf"
     },
@@ -2711,7 +2711,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.376944+00:00",
+      "updated_at": "2026-12-22T05:23:18.312693+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/comcast-mbb"
     },
@@ -2723,7 +2723,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.376997+00:00",
+      "updated_at": "2026-12-22T05:23:18.312702+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/afterpay"
     },
@@ -2735,7 +2735,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.377053+00:00",
+      "updated_at": "2026-12-22T05:23:18.312767+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/onward-software-solutions-inc"
     },
@@ -2747,7 +2747,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.377209+00:00",
+      "updated_at": "2026-12-22T05:23:18.312919+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/personalcapital"
     },
@@ -2759,7 +2759,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.377317+00:00",
+      "updated_at": "2026-12-22T05:23:18.312991+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/square"
     },
@@ -2771,7 +2771,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.377391+00:00",
+      "updated_at": "2026-12-22T05:23:18.313011+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/opus-guard-market"
     },
@@ -2783,7 +2783,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.377439+00:00",
+      "updated_at": "2026-12-22T05:23:18.313021+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/cashapp"
     },
@@ -2795,7 +2795,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.377457+00:00",
+      "updated_at": "2026-12-22T05:23:18.313032+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/zola-mbb-og"
     },
@@ -2807,7 +2807,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.377524+00:00",
+      "updated_at": "2026-12-22T05:23:18.313041+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/toolsplus"
     },
@@ -2819,7 +2819,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.377693+00:00",
+      "updated_at": "2026-12-22T05:23:18.313158+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/appliger"
     },
@@ -2831,7 +2831,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.377711+00:00",
+      "updated_at": "2026-12-22T05:23:18.313173+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/kaleido"
     },
@@ -2843,7 +2843,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.377784+00:00",
+      "updated_at": "2026-12-22T05:23:18.313222+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/creativas"
     },
@@ -2855,7 +2855,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.377881+00:00",
+      "updated_at": "2026-12-22T05:23:18.313339+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/sky-plc-mbb-og2"
     },
@@ -2867,7 +2867,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.377954+00:00",
+      "updated_at": "2026-12-22T05:23:18.313390+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/devsamurai"
     },
@@ -2879,7 +2879,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.377968+00:00",
+      "updated_at": "2026-12-22T05:23:18.313405+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/appsvio"
     },
@@ -2891,7 +2891,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.378006+00:00",
+      "updated_at": "2026-12-22T05:23:18.313417+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/presago"
     },
@@ -2903,7 +2903,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.378023+00:00",
+      "updated_at": "2026-12-22T05:23:18.313540+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/xopero-software-marketplace"
     },
@@ -2915,7 +2915,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.378034+00:00",
+      "updated_at": "2026-12-22T05:23:18.313559+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/codeclou"
     },
@@ -2927,7 +2927,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.378043+00:00",
+      "updated_at": "2026-12-22T05:23:18.313610+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/accxia-gmbh"
     },
@@ -2939,7 +2939,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.378052+00:00",
+      "updated_at": "2026-12-22T05:23:18.313630+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/agilislt"
     },
@@ -2951,21 +2951,9 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.378088+00:00",
+      "updated_at": "2026-12-22T05:23:18.313642+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/comcastvdp"
-    },
-    "Majid_Al_Futtaim_Entertainment": {
-      "slug": "Majid_Al_Futtaim_Entertainment",
-      "name": "Majid Al Futtaim Entertainment",
-      "url": "https://bugcrowd.com/engagements/vox",
-      "asset_source": "https://bugcrowd.com/engagements/vox",
-      "asset_count": 0,
-      "headers": [],
-      "assets": [],
-      "updated_at": "2026-12-22T03:39:03.378161+00:00",
-      "status": "failed",
-      "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/vox"
     },
     "Move_Work_Forward": {
       "slug": "Move_Work_Forward",
@@ -2975,7 +2963,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.378175+00:00",
+      "updated_at": "2026-12-22T05:23:18.313710+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/moveworkforward"
     },
@@ -2987,7 +2975,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.378224+00:00",
+      "updated_at": "2026-12-22T05:23:18.313814+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/requirement-yogi"
     },
@@ -2999,7 +2987,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.378244+00:00",
+      "updated_at": "2026-12-22T05:23:18.313883+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/bugcrowd"
     },
@@ -3011,7 +2999,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.378390+00:00",
+      "updated_at": "2026-12-22T05:23:18.313901+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/lively-apps"
     },
@@ -3023,7 +3011,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.378483+00:00",
+      "updated_at": "2026-12-22T05:23:18.313911+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/tamedia"
     },
@@ -3035,7 +3023,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.378500+00:00",
+      "updated_at": "2026-12-22T05:23:18.313920+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/brizoit"
     },
@@ -3047,7 +3035,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.378594+00:00",
+      "updated_at": "2026-12-22T05:23:18.313989+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/wise"
     },
@@ -3059,7 +3047,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.378671+00:00",
+      "updated_at": "2026-12-22T05:23:18.314069+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/skyscanner"
     },
@@ -3071,7 +3059,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.378686+00:00",
+      "updated_at": "2026-12-22T05:23:18.314083+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/soundcloud"
     },
@@ -3083,7 +3071,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.378696+00:00",
+      "updated_at": "2026-12-22T05:23:18.314133+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/catapultlabs"
     },
@@ -3095,7 +3083,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.378705+00:00",
+      "updated_at": "2026-12-22T05:23:18.314176+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/easyagile"
     },
@@ -3107,7 +3095,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.378715+00:00",
+      "updated_at": "2026-12-22T05:23:18.314195+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/epam-mbb-og"
     },
@@ -3119,7 +3107,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.378723+00:00",
+      "updated_at": "2026-12-22T05:23:18.314207+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/fis"
     },
@@ -3131,7 +3119,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.378731+00:00",
+      "updated_at": "2026-12-22T05:23:18.314216+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/k15t"
     },
@@ -3143,7 +3131,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.378739+00:00",
+      "updated_at": "2026-12-22T05:23:18.314275+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/tesla"
     },
@@ -3155,9 +3143,9 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.378748+00:00",
+      "updated_at": "2026-12-22T05:23:18.314291+00:00",
       "status": "failed",
-      "error": "Message: javascript error: No asset table found for clickhouse\n  (Session info: chrome=156.0.8078.129)\nStacktrace:\n#0 0x5e2df35d7c92 <unknown>\n#1 0x5e2df2efdce8 <unknown>\n#2 0x5e2df2f055b7 <unknown>\n#3 0x5e2df2f07ed6 <unknown>\n#4 0x5e2df2fa1273 <unknown>\n#5 0x5e2df2fa04a1 <unknown>\n#6 0x5e2df2f459ac <unknown>\n#7 0x5e2df2f46905 <unknown>\n#8 0x5e2df359973e <unknown>\n#9 0x5e2df359829d <unknown>\n#10 0x5e2df3597c4e <unknown>\n#11 0x5e2df3586c88 <unknown>\n#12 0x5e2df3598ac6 <unknown>\n#13 0x5e2df3570719 <unknown>\n#14 0x5e2df35c1a29 <unknown>\n#15 0x5e2df35c1c13 <unknown>\n#16 0x5e2df35d6653 <unknown>\n#17 0x7ec4d9ae3f38 <unknown>\n"
+      "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/clickhouse"
     },
     "Keeper_Security_Public_Bounty_Program": {
       "slug": "Keeper_Security_Public_Bounty_Program",
@@ -3167,9 +3155,21 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.378904+00:00",
+      "updated_at": "2026-12-22T05:23:18.314303+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/keepersecurity"
+    },
+    "Majid_Al_Futtaim_Entertainment": {
+      "slug": "Majid_Al_Futtaim_Entertainment",
+      "name": "Majid Al Futtaim Entertainment",
+      "url": "https://bugcrowd.com/engagements/vox",
+      "asset_source": "https://bugcrowd.com/engagements/vox",
+      "asset_count": 0,
+      "headers": [],
+      "assets": [],
+      "updated_at": "2026-12-22T05:23:18.314360+00:00",
+      "status": "failed",
+      "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/vox"
     },
     "Electroneum_Smart_Chain_ETN-SC_EVM-Compatible_Blockchain": {
       "slug": "Electroneum_Smart_Chain_ETN-SC_EVM-Compatible_Blockchain",
@@ -3179,7 +3179,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.378946+00:00",
+      "updated_at": "2026-12-22T05:23:18.314437+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/smartchain-mbb-og"
     },
@@ -3191,7 +3191,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.379055+00:00",
+      "updated_at": "2026-12-22T05:23:18.314481+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/nord-security-mbb"
     },
@@ -3203,7 +3203,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.379148+00:00",
+      "updated_at": "2026-12-22T05:23:18.314565+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/sykora-it-market"
     },
@@ -3215,7 +3215,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.379243+00:00",
+      "updated_at": "2026-12-22T05:23:18.314582+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/secureflag-mbb-market"
     },
@@ -3227,7 +3227,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.379307+00:00",
+      "updated_at": "2026-12-22T05:23:18.314594+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/entain-glf-mbb-og"
     },
@@ -3239,7 +3239,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.379334+00:00",
+      "updated_at": "2026-12-22T05:23:18.314603+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/redmoon"
     },
@@ -3251,7 +3251,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.379348+00:00",
+      "updated_at": "2026-12-22T05:23:18.314612+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/inprowiser"
     },
@@ -3263,7 +3263,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.379357+00:00",
+      "updated_at": "2026-12-22T05:23:18.314678+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/cisconetworking"
     },
@@ -3275,7 +3275,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.379365+00:00",
+      "updated_at": "2026-12-22T05:23:18.314747+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/pixabay"
     },
@@ -3287,7 +3287,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.379403+00:00",
+      "updated_at": "2026-12-22T05:23:18.314824+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/savignano"
     },
@@ -3299,7 +3299,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.379417+00:00",
+      "updated_at": "2026-12-22T05:23:18.314877+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/coindesk-mobile-mbb-og"
     },
@@ -3311,7 +3311,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.379576+00:00",
+      "updated_at": "2026-12-22T05:23:18.315015+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/pantheon"
     },
@@ -3323,7 +3323,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.379646+00:00",
+      "updated_at": "2026-12-22T05:23:18.315066+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/seek"
     },
@@ -3335,21 +3335,9 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.379693+00:00",
+      "updated_at": "2026-12-22T05:23:18.315084+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/cloudinary"
-    },
-    "20_Minuten": {
-      "slug": "20_Minuten",
-      "name": "20 Minuten",
-      "url": "https://bugcrowd.com/engagements/twentyminuten",
-      "asset_source": "https://bugcrowd.com/engagements/twentyminuten",
-      "asset_count": 0,
-      "headers": [],
-      "assets": [],
-      "updated_at": "2026-12-22T03:39:03.379760+00:00",
-      "status": "failed",
-      "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/twentyminuten"
     },
     "Mastercard_Public_Bug_Bounty": {
       "slug": "Mastercard_Public_Bug_Bounty",
@@ -3359,7 +3347,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.379784+00:00",
+      "updated_at": "2026-12-22T05:23:18.315135+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/mastercard"
     },
@@ -3371,7 +3359,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.379800+00:00",
+      "updated_at": "2026-12-22T05:23:18.315225+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/decadisag"
     },
@@ -3383,7 +3371,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.379813+00:00",
+      "updated_at": "2026-12-22T05:23:18.315275+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/resolutionde"
     },
@@ -3395,7 +3383,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.379825+00:00",
+      "updated_at": "2026-12-22T05:23:18.315288+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/eazybi"
     },
@@ -3407,7 +3395,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.379838+00:00",
+      "updated_at": "2026-12-22T05:23:18.315298+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/arlo"
     },
@@ -3419,21 +3407,9 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.379973+00:00",
+      "updated_at": "2026-12-22T05:23:18.315360+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/thousandeyes-og"
-    },
-    "Majid_Al_Futtaim_Customer_Solutions": {
-      "slug": "Majid_Al_Futtaim_Customer_Solutions",
-      "name": "Majid Al Futtaim Customer Solutions",
-      "url": "https://bugcrowd.com/engagements/majidalfuttaim-loyalty",
-      "asset_source": "https://bugcrowd.com/engagements/majidalfuttaim-loyalty",
-      "asset_count": 0,
-      "headers": [],
-      "assets": [],
-      "updated_at": "2026-12-22T03:39:03.380023+00:00",
-      "status": "failed",
-      "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/majidalfuttaim-loyalty"
     },
     "Sky_Italy_Vulnerability_Disclosure_Program": {
       "slug": "Sky_Italy_Vulnerability_Disclosure_Program",
@@ -3443,7 +3419,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.380044+00:00",
+      "updated_at": "2026-12-22T05:23:18.315412+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/sky-plc-mbb-og1"
     },
@@ -3455,7 +3431,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.380088+00:00",
+      "updated_at": "2026-12-22T05:23:18.315469+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/backblaze"
     },
@@ -3467,7 +3443,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.380109+00:00",
+      "updated_at": "2026-12-22T05:23:18.315544+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/stiltsoft"
     },
@@ -3479,7 +3455,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.380125+00:00",
+      "updated_at": "2026-12-22T05:23:18.315573+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/excentia"
     },
@@ -3491,7 +3467,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.380140+00:00",
+      "updated_at": "2026-12-22T05:23:18.315586+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/linktree-mbb-og"
     },
@@ -3503,21 +3479,9 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.380152+00:00",
+      "updated_at": "2026-12-22T05:23:18.315595+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/canva"
-    },
-    "Intercom": {
-      "slug": "Intercom",
-      "name": "Intercom",
-      "url": "https://bugcrowd.com/engagements/intercom",
-      "asset_source": "https://bugcrowd.com/engagements/intercom",
-      "asset_count": 0,
-      "headers": [],
-      "assets": [],
-      "updated_at": "2026-12-22T03:39:03.380165+00:00",
-      "status": "failed",
-      "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/intercom"
     },
     "Wyze_Bug_Bounty": {
       "slug": "Wyze_Bug_Bounty",
@@ -3527,7 +3491,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.380179+00:00",
+      "updated_at": "2026-12-22T05:23:18.315604+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/wyze"
     },
@@ -3539,7 +3503,7 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.380249+00:00",
+      "updated_at": "2026-12-22T05:23:18.315614+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/marketplaceexpert"
     },
@@ -3551,9 +3515,45 @@
       "asset_count": 0,
       "headers": [],
       "assets": [],
-      "updated_at": "2026-12-22T03:39:03.380269+00:00",
+      "updated_at": "2026-12-22T05:23:18.315623+00:00",
       "status": "failed",
       "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/deviniti"
+    },
+    "Majid_Al_Futtaim_Customer_Solutions": {
+      "slug": "Majid_Al_Futtaim_Customer_Solutions",
+      "name": "Majid Al Futtaim Customer Solutions",
+      "url": "https://bugcrowd.com/engagements/majidalfuttaim-loyalty",
+      "asset_source": "https://bugcrowd.com/engagements/majidalfuttaim-loyalty",
+      "asset_count": 0,
+      "headers": [],
+      "assets": [],
+      "updated_at": "2026-12-22T05:23:18.315633+00:00",
+      "status": "failed",
+      "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/majidalfuttaim-loyalty"
+    },
+    "Intercom": {
+      "slug": "Intercom",
+      "name": "Intercom",
+      "url": "https://bugcrowd.com/engagements/intercom",
+      "asset_source": "https://bugcrowd.com/engagements/intercom",
+      "asset_count": 0,
+      "headers": [],
+      "assets": [],
+      "updated_at": "2026-12-22T05:23:18.315686+00:00",
+      "status": "failed",
+      "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/intercom"
+    },
+    "20_Minuten": {
+      "slug": "20_Minuten",
+      "name": "20 Minuten",
+      "url": "https://bugcrowd.com/engagements/twentyminuten",
+      "asset_source": "https://bugcrowd.com/engagements/twentyminuten",
+      "asset_count": 0,
+      "headers": [],
+      "assets": [],
+      "updated_at": "2026-12-22T05:23:18.315701+00:00",
+      "status": "failed",
+      "error": "No asset table returned for Bugcrowd program https://bugcrowd.com/engagements/twentyminuten"
     }
   }
 }

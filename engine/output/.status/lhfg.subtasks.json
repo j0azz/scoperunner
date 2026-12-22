@@ -1,7 +1,27 @@
 {
+  "subfinder": {
+    "status": "done",
+    "task": "subfinder: done; enumerated *.elastic.co; found 1022 in-scope subdomain(s)",
+    "updated_at": "2026-12-22T02:30:24.481980"
+  },
   "assets": {
     "status": "running",
     "task": "monitoring asset copies",
-    "updated_at": "2026-12-22T01:31:18.236813"
+    "updated_at": "2026-12-22T02:28:38.384978"
+  },
+  "httpx": {
+    "status": "done",
+    "task": "httpx: done; probing HTTP services on securepay.onlineaccount-payments.com",
+    "updated_at": "2026-12-22T02:29:41.520299"
+  },
+  "dnsx": {
+    "status": "done",
+    "task": "dnsx: done; resolving DNS for 220-m1.onlineaccount.net",
+    "updated_at": "2026-12-22T02:29:37.021705"
+  },
+  "nuclei": {
+    "status": "running",
+    "task": "nuclei: running; running vulnerability templates against www.onlineaccount.net",
+    "updated_at": "2026-12-22T02:31:08.887209"
   }
 }

@@ -1,0 +1,23 @@
+{
+  "command": [
+    "httpx",
+    "-l",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/httpx-a14fc56c8b0edde9.txt",
+    "-silent",
+    "-json",
+    "-o",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/httpx/httpx-a14fc56c8b0edde9.txt"
+  ],
+  "exit_code": 0,
+  "stdout": "{\"timestamp\":\"2026-12-22T02:24:55.383107467-03:00\",\"cdn_name\":\"cloudflare\",\"cdn_type\":\"waf\",\"port\":\"443\",\"url\":\"https://suspended.epik.com/\",\"input\":\"https://suspended.epik.com/\",\"title\":\"This site is suspended\",\"scheme\":\"https\",\"webserver\":\"cloudflare\",\"content_type\":\"text/html\",\"method\":\"GET\",\"host\":\"suspended.epik.com\",\"host_ip\":\"172.66.44.69\",\"path\":\"/\",\"time\":\"263.099697ms\",\"a\":[\"172.66.47.187\",\"172.66.44.69\"],\"aaaa\":[\"2606:4700:310c::ac42:2fbb\",\"2606:4700:310c::ac42:2c45\"],\"cname\":[\"suspended-site.pages.dev\"],\"tech\":[\"Cloudflare\",\"HTTP/3\"],\"words\":2506,\"lines\":260,\"status_code\":200,\"content_length\":8891,\"failed\":false,\"cdn\":true,\"knowledgebase\":{\"pHash\":0},\"resolvers\":[\"1.1.1.1:53\",\"1.0.0.1:53\"]}\n",
+  "stderr": "",
+  "status": "done",
+  "tool": "httpx",
+  "targets": [
+    "suspended.epik.com",
+    "suspended.epik.com"
+  ],
+  "target_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/httpx-a14fc56c8b0edde9.txt",
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/httpx/httpx-a14fc56c8b0edde9.txt",
+  "updated_at": "2026-12-22T02:24:55.410609"
+}

@@ -1,0 +1,23 @@
+{
+  "command": [
+    "httpx",
+    "-l",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/httpx-fe8725f561ebc28b.txt",
+    "-silent",
+    "-json",
+    "-o",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/httpx/httpx-fe8725f561ebc28b.txt"
+  ],
+  "exit_code": 0,
+  "stdout": "{\"timestamp\":\"2026-12-22T02:24:35.696017468-03:00\",\"cdn_name\":\"cloudflare\",\"cdn_type\":\"waf\",\"port\":\"443\",\"url\":\"https://my.epik.com/\",\"input\":\"https://my.epik.com/\",\"title\":\"Welcome to nginx!\",\"scheme\":\"https\",\"webserver\":\"cloudflare\",\"content_type\":\"text/html\",\"method\":\"GET\",\"host\":\"my.epik.com\",\"host_ip\":\"104.18.3.159\",\"path\":\"/\",\"time\":\"698.023891ms\",\"a\":[\"104.18.3.159\",\"104.18.2.159\"],\"aaaa\":[\"2606:4700::6812:29f\",\"2606:4700::6812:39f\"],\"tech\":[\"Cloudflare\",\"HTTP/3\"],\"words\":91,\"lines\":25,\"status_code\":200,\"content_length\":1726,\"failed\":false,\"cdn\":true,\"knowledgebase\":{\"pHash\":0},\"resolvers\":[\"1.1.1.1:53\",\"1.0.0.1:53\"]}\n",
+  "stderr": "",
+  "status": "done",
+  "tool": "httpx",
+  "targets": [
+    "my.epik.com",
+    "my.epik.com"
+  ],
+  "target_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/httpx-fe8725f561ebc28b.txt",
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/httpx/httpx-fe8725f561ebc28b.txt",
+  "updated_at": "2026-12-22T02:24:35.733312"
+}

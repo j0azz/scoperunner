@@ -1,0 +1,22 @@
+{
+  "command": [
+    "httpx",
+    "-l",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/httpx-f47d41e30ff31d81.txt",
+    "-silent",
+    "-json",
+    "-o",
+    "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/httpx/httpx-f47d41e30ff31d81.txt"
+  ],
+  "exit_code": 0,
+  "stdout": "{\"timestamp\":\"2026-12-22T02:23:59.308503407-03:00\",\"cdn_name\":\"aws\",\"cdn_type\":\"cloud\",\"port\":\"443\",\"url\":\"https://corp-appointment-scheduling.com/\",\"input\":\"https://corp-appointment-scheduling.com/\",\"scheme\":\"https\",\"content_type\":\"text/html\",\"method\":\"GET\",\"host\":\"corp-appointment-scheduling.com\",\"host_ip\":\"3.16.94.201\",\"path\":\"/\",\"time\":\"1.075221983s\",\"a\":[\"3.16.192.82\",\"3.16.94.201\",\"3.23.217.229\"],\"words\":0,\"lines\":0,\"status_code\":404,\"content_length\":0,\"failed\":false,\"knowledgebase\":{\"pHash\":0},\"resolvers\":[\"1.1.1.1:53\",\"1.0.0.1:53\"]}\n",
+  "stderr": "",
+  "status": "done",
+  "tool": "httpx",
+  "targets": [
+    "corp-appointment-scheduling.com"
+  ],
+  "target_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/inputs/httpx-f47d41e30ff31d81.txt",
+  "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/httpx/httpx-f47d41e30ff31d81.txt",
+  "updated_at": "2026-12-22T02:23:59.331759"
+}

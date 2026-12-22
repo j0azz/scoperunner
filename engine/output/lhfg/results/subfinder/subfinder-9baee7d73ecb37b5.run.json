@@ -6,11 +6,15 @@
     "-silent",
     "-all"
   ],
-  "status": "running",
+  "status": "done",
   "tool": "subfinder",
   "targets": [
     "*.amplitude-game.com"
   ],
   "output_file": "/mnt/c/Users/joasb/Desktop/CODE/bountyflow/start/engine/output/lhfg/results/subfinder/subfinder-9baee7d73ecb37b5.txt",
-  "started_at": "2026-12-22T01:27:07.879788"
+  "started_at": "2026-12-22T02:01:47.154736",
+  "exit_code": 0,
+  "stdout": "fls.amplitude-game.com\nakamai.csd.amplitude-game.com\nen3.amplitude-game.com\ncobrowse.amplitude-game.com\naa.amplitude-game.com\naws.amplitude-game.com\ncorp.amplitude-game.com\nramstein.amplitude-game.com\n3.www.amplitude-game.com\ncollect.amplitude-game.com\nplatforms.amplitude-game.com\n227.amplitude-game.com\neo.amplitude-game.com\ndatabase.amplitude-game.com\nstage.amplitude-game.com\nint.amplitude-game.com\ncf2.amplitude-game.com\ncsc.amplitude-game.com\ncs.amplitude-game.com\nwww.amplitude-game.com\norg.cdn.amplitude-game.com\nlog.amplitude-game.com\np.amplitude-game.com\ncf25.amplitude-game.com\nfna.amplitude-game.com\ndyn.amplitude-game.com\ncsde.amplitude-game.com\ncf1.amplitude-game.com\neu3.amplitude-game.com\ndemo.amplitude-game.com\ncloudapp.amplitude-game.com\n0.www.amplitude-game.com\napi.amplitude-game.com\n21.amplitude-game.com\ngq15.amplitude-game.com\nbastion.amplitude-game.com\ncdn.amplitude-game.com\nqa.amplitude-game.com\nhome.amplitude-game.com\nslac.amplitude-game.com\nbulk.amplitude-game.com\napp.amplitude-game.com\ncsd.amplitude-game.com\nwww3.amplitude-game.com\nfr.amplitude-game.com\nadc.amplitude-game.com\ncdnc.amplitude-game.com\ncloud.amplitude-game.com\name.amplitude-game.com\nfls7.amplitude-game.com\n0.amplitude-game.com\nfna5.amplitude-game.com\nmail.amplitude-game.com\ndsl.amplitude-game.com\nvs.amplitude-game.com\ncust.amplitude-game.com\nfr3.amplitude-game.com\n07.amplitude-game.com\namew.amplitude-game.com\neu.amplitude-game.com\nbeta.amplitude-game.com\ntest.cloud.amplitude-game.com\naccess.amplitude-game.com\napi3.amplitude-game.com\nfiles.amplitude-game.com\n3.amplitude-game.com\nc.amplitude-game.com\nblog.amplitude-game.com\ncobrowsei.amplitude-game.com\npnt-blkhst.amplitude-game.com\n37.amplitude-game.com\ncertificate-managerk.test.cloud.amplitude-game.com\neo3.amplitude-game.com\ncore.amplitude-game.com\nam.amplitude-game.com\ndsle.amplitude-game.com\napp5.amplitude-game.com\ncf15.amplitude-game.com\n2.amplitude-game.com\nmgh.amplitude-game.com\n2c1isombj5neqveiwuaf7hpkyb4j3zwyglfp90lg.amplitude-game.com\nchso.spawar.amplitude-game.com\neiakzciux07ovzdphwsuambf1fk6rlglt4nbmwyc.amplitude-game.com\nbf15.amplitude-game.com\n229.amplitude-game.com\napps.amplitude-game.com\n222.amplitude-game.com\ncom.amplitude-game.com\na.amplitude-game.com\nen.amplitude-game.com\ndev.amplitude-game.com\ns3.amplitude-game.com\nhq.amplitude-game.com\n236.amplitude-game.com\nbf1.amplitude-game.com\ncom7.amplitude-game.com\nghs.amplitude-game.com\nspawar.amplitude-game.com\nbbcust.amplitude-game.com\nmed.amplitude-game.com\naltervistas.org.cdn.amplitude-game.com\nghsc.amplitude-game.com\nbulkhost.amplitude-game.com\ncable.amplitude-game.com\nad.amplitude-game.com\ngq1.amplitude-game.com\n",
+  "stderr": "",
+  "updated_at": "2026-12-22T02:05:07.569842"
 }

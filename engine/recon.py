@@ -604,7 +604,7 @@ def cmd_run(args: str):
                     lambda name=tool_name, values=candidates:
                     _run_recon_tool(name, values),
                 ))
-        failures = run_parallel_tools(jobs)
+        failures = run_parallel_tools(jobs, stage="recon")
         for tool_name, error in failures.items():
             message = f"tool queue failed: {error}"
             set_subtask(tool_name, "failed", message)
